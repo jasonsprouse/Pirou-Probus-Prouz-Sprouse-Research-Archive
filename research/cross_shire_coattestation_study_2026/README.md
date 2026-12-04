@@ -12,7 +12,7 @@
 
 ---
 
-## Tier 1 — Primary Peer-Review Apparatus (`visualizers/`, Figures 1–5)
+## Tier 1 — Primary Peer-Review Apparatus (`visualizers/`, Figures 1–6)
 | Figure | File | Scholarly Role |
 | :---: | :--- | :--- |
 | **Fig. 1** | [`cotentin_corridor_pipe_roll_explorer.html`](./visualizers/cotentin_corridor_pipe_roll_explorer.html) | **7-Corridor Pipe Roll & Cartulary Explorer** — Cross-shire primary record concordance (`1056–1355`). |
@@ -20,6 +20,7 @@
 | **Fig. 3** | [`holographic_kinship_fan_viewer.html`](./visualizers/holographic_kinship_fan_viewer.html) | **3D Holographic Kinship Fan Viewer** — Scribal surname orthography (`de Pirou`, `Probus`, `le Pruz`, `Prouz`, `Prouse`, `Sprouse`) and archival horizons. |
 | **Fig. 4** | [`totnes_nonant_fougeres_vieuxpont_network.html`](./visualizers/totnes_nonant_fougeres_vieuxpont_network.html) | **Totnes–Nonant / Fougères / Vieuxpont 5-Bridge Network (`H1b`)** — Vector prosopographical graph (`0` direct hops, `5` verified 1–2 hop bridges). |
 | **Fig. 5** | [`peer_review_argument_evaluator.html`](./visualizers/peer_review_argument_evaluator.html) | **Evidentiary Rubric & Sensitivity Matrix** — 8-pillar scoring, strict 0-hop toggles, 9 negative controls (incl. `Britavilla` toponym control), 18-entry Regal/Ducal Audit Ledger (`1015–1398`), and Markdown peer-review export. |
+| **Fig. 6** | [`britavilla_richard_ii_probo_visual.html`](./visualizers/britavilla_richard_ii_probo_visual.html) | **Why the `Britavilla / Bretevilla` Attestation Matters (`≤ 996–1204`)** — Interactive 4-layer evidentiary plate, `1133–38` Totnes Deed V vs. `1204` Plympton surety comparison, Richard II / Gunnor `CDF` `702–703` top-down link, and `Odon` vs. `Ay` toponym firewall (with SVG export, deep-link `#tool=britavilla`). |
 
 ---
 

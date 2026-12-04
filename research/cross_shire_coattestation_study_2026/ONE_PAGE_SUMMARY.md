@@ -1,6 +1,6 @@
 # Pirou · Probus · Prous · Prouz · Prouse · Sprouse — Executive Abstract & One-Page Summary (1056–1355)
 
-**Full Monograph:** [pomeroy_brewer_de_la_haye_coattestation_paper.md](./pomeroy_brewer_de_la_haye_coattestation_paper.md) · **Genealogical Register:** [ancestral_chart_william_prouz_chagford_to_turstin_haldup.md](./ancestral_chart_william_prouz_chagford_to_turstin_haldup.md) · **Primary Apparatus:** Figures 1–5 (`visualizers/`)
+**Full Monograph:** [pomeroy_brewer_de_la_haye_coattestation_paper.md](./pomeroy_brewer_de_la_haye_coattestation_paper.md) · **Genealogical Register:** [ancestral_chart_william_prouz_chagford_to_turstin_haldup.md](./ancestral_chart_william_prouz_chagford_to_turstin_haldup.md) · **Primary Apparatus:** Figures 1–6 (`visualizers/`)
 
 ---
 
