@@ -3,7 +3,7 @@
 > [!WARNING]
 > **Editorial & Peer-Review Notice (Non-Peer-Review Interpretive Companion):** This thematic essay (`1066–1880`) is provided as a **Bonus Read** separate from the ocularly audited **Tier 1 Primary Monograph (`1056–1355`, 42 records)**. Readers reviewing primary medieval evidence should consult the main monograph for explicit ocular corrections regarding Upper Norman `de Préaux` vs. Cotentin `de Pirou` / Devon `Probus`, the `1166` William de Tracy *Carta* (`0` Piro fees on scan), the Orderic Vitalis `1120` White Ship casualty discrepancy, `Alice Brewer`, and the distinction between archival tenure evidence and cultural/esoteric interpretation (*Newport Tower*, latitudinal migration axis, `Briewer → Brewster` etymology).
 
-**Spatial Atlas & Primary Cross-Links:** [Fig. 6 — `Britavilla` Attestation Visual](#tool=britavilla) · [Fig. 7 — Interactive Heritage Atlas KML v3.0.1 (`186` pins / `29` arcs)](#tool=kmlatlas) · [Download KML v3.0.1 ↓](./Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.1.kml) · [Bonus Read I (Ed. 2.0 + AOMOL Audit)](#doc=bonus1)
+**Spatial Atlas & Primary Cross-Links:** [VII. Master Wills Report (`W-01`–`W-26`)](#doc=corpus) · [Fig. 6 — `Britavilla` Attestation Visual](#tool=britavilla) · [Fig. 7 — Interactive Heritage Atlas KML v3.0.2 (`210` pins / `35` arcs)](#tool=kmlatlas) · [Download KML v3.0.2 ↓](./Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.2.kml) · [Bonus Read I (Ed. 2.1 + `PROB 11/110/359` & AOMOL Audit)](#doc=bonus1)
 
 ---
 

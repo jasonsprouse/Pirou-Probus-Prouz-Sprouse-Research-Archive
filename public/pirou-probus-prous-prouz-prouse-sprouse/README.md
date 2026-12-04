@@ -5,10 +5,11 @@
 ---
 
 ## Written Scholarly Corpus
-1. **[Digital Monograph & Archival Apparatus (`index.html`)](./index.html)** — Academic vellum reader (with Night Study toggle, Chicago citation copy, print-to-PDF CSS, live GFM Markdown & Mermaid SVG rendering, and deep-links `#doc=summary`, `#doc=paper`, `#doc=ancestral`, `#diagrams`, `#tool=corridor`, `#tool=vr`).
+1. **[Digital Monograph & Archival Apparatus (`index.html`)](./index.html)** — Academic vellum reader (with Night Study toggle, Chicago citation copy, print-to-PDF CSS, live GFM Markdown & Mermaid SVG rendering, and deep-links `#doc=summary`, `#doc=paper`, `#doc=ancestral`, `#doc=corpus`, `#diagrams`, `#tool=corridor`, `#tool=vr`, `#tool=kmlatlas`).
 2. **[I. Executive Abstract (`ONE_PAGE_SUMMARY.md`)](./ONE_PAGE_SUMMARY.md)** — One-page peer-review summary of findings and negative controls.
 3. **[II. Full 42-Record Monograph (`pomeroy_brewer_de_la_haye_coattestation_paper.md`)](./pomeroy_brewer_de_la_haye_coattestation_paper.md)** — Complete primary-source study preserving exact manuscript orthography and archival call numbers.
 4. **[III. Evidence-Tiered Genealogical Register (`ancestral_chart_william_prouz_chagford_to_turstin_haldup.md`)](./ancestral_chart_william_prouz_chagford_to_turstin_haldup.md)** — Separates primary-proved vertical descents from the Open Pre-1212 Archival Bridge.
+5. **[VII. Master Probate, Charter & Lineage Report (`master_probate_charter_lineage_report.md`, `#doc=corpus`)](./master_probate_charter_lineage_report.md)** — Cohesive 8-part edition (`≤ 996–1880 · Ed. 1.0`) uniting all **13 unique original TNA `PROB 11` wills (`W-01`–`W-13`)**, **7 local manuscript/printed scans**, **5 embedded Maryland primary manuscript clippings**, *AOMOL* `1642–1679` records, consolidated errata & negative controls (`W-01`–`W-26`), and full `176`-site coordinate concordance.
 
 ---
 
@@ -21,7 +22,7 @@
 | **Fig. 4** | [`totnes_nonant_fougeres_vieuxpont_network.html`](./visualizers/totnes_nonant_fougeres_vieuxpont_network.html) | **Totnes–Nonant / Fougères / Vieuxpont 5-Bridge Network (`H1b`)** — Vector prosopographical graph (`0` direct hops, `5` verified 1–2 hop bridges). |
 | **Fig. 5** | [`peer_review_argument_evaluator.html`](./visualizers/peer_review_argument_evaluator.html) | **Evidentiary Rubric & Sensitivity Matrix** — 8-pillar scoring, strict 0-hop toggles, 9 negative controls (incl. `Britavilla` toponym control), 18-entry Regal/Ducal Audit Ledger (`1015–1398`), and Markdown peer-review export. |
 | **Fig. 6** | [`britavilla_richard_ii_probo_visual.html`](./visualizers/britavilla_richard_ii_probo_visual.html) | **Why the `Britavilla / Bretevilla` Attestation Matters (`≤ 996–1204`)** — Interactive 4-layer evidentiary plate, `1133–38` Totnes Deed V vs. `1204` Plympton surety comparison, Richard II / Gunnor `CDF` `702–703` top-down link, and `Odon` vs. `Ay` toponym firewall (with SVG export, deep-link `#tool=britavilla`). |
-| **Fig. 7** | [`kml_heritage_atlas_viewer.html`](./visualizers/kml_heritage_atlas_viewer.html) | **Interactive Heritage Atlas KML v3.0.1 Viewer (`≤ 996–1880`)** — Live browser Leaflet/KML 2.2 parse of [`Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.1.kml`](./Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.1.kml) (`186` individual property pins across `66` holder profiles, `29` geodesic arcs, `8` layer toggles, clickable per-person portfolios, CSV export, local `.kml` loader & direct download, deep-link `#tool=kmlatlas`). |
+| **Fig. 7** | [`kml_heritage_atlas_viewer.html`](./visualizers/kml_heritage_atlas_viewer.html) | **Interactive Heritage Atlas KML v3.0.2 Viewer (`≤ 996–1880`)** — Live browser Leaflet/KML 2.2 parse of [`Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.2.kml`](./Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.2.kml) (`210` individual property pins across `73` holder profiles, `176` unique sites, `35` geodesic arcs, `8` layer toggles, clickable per-person portfolios, CSV export, local `.kml` loader & direct download, deep-link `#tool=kmlatlas`). |
 
 ---
 
@@ -33,11 +34,11 @@ Retained intact inside the collapsible Supplementary Appendix on `index.html`:
 * **App. D:** [`common_command_network_visualizer.html`](./visualizers/common_command_network_visualizer.html) — Common Command Architecture (`1056–1355`).
 * **App. E:** [`lineage_halo_graphic_visualizer.html`](./visualizers/lineage_halo_graphic_visualizer.html) — Concentric Halo-Graphic Lineage Diagram.
 * **App. F:** [`vr_holographic_probus_auxiliary_presentation.html`](./visualizers/vr_holographic_probus_auxiliary_presentation.html) — 6-Act Narrative Synthesis Presentation.
-* **GIS / Google Earth Export:** [`Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.1.kml`](./Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.1.kml) — Primary-audited spatial KML (`v3.0.1`, `≤ 996–1880`): `8` top-level layers (`7` tiered site folders + `29` geodesic arcs), individual property coordinates per holder, per-person property portfolios, `<ExtendedData>` attributes, and negative-control homonym firewalls.
+* **GIS / Google Earth Export:** [`Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.2.kml`](./Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.2.kml) — Primary-audited spatial KML (`v3.0.2`, `≤ 996–1880`): `8` top-level layers (`7` tiered site folders + `35` geodesic arcs; `210` property pins across `73` profiles), individual property coordinates per holder, per-person property portfolios, `<ExtendedData>` attributes, and negative-control homonym firewalls.
 
 ### Bonus Read — Interpretive Long-Arc Essays (`≤ 996–1880`, Non-Peer-Review Companion)
 Held strictly separate from the ocularly audited `1056–1355` monograph (each prefaced with explicit archival errata and homonym firewalls):
-* **Bonus I (`#doc=bonus1`):** [`bonus_eye_of_providence_synthesis.md`](./bonus_eye_of_providence_synthesis.md) — *The Eye of Providence: Ducal, Geopolitical & Transatlantic Synthesis (`≤ 996–1880`, Edition 2.0)* (10 era Mermaid diagrams + 4 historical plates + colonization & `Edward Cotton` audit table).
+* **Bonus I (`#doc=bonus1`):** [`bonus_eye_of_providence_synthesis.md`](./bonus_eye_of_providence_synthesis.md) — *The Eye of Providence: Ducal, Geopolitical & Transatlantic Synthesis (`≤ 996–1880`, Edition 2.1)* (10 era Mermaid diagrams + 4 historical plates + colonization, `TNA PROB 11/110/359` & `Edward Cotton` audit table).
 * **Bonus II (`#doc=bonus2`):** [`bonus_eye_of_providence_esoteric_statecraft.md`](./bonus_eye_of_providence_esoteric_statecraft.md) — *The Eye of Providence: Esoteric Statecraft, Guild Transmission & Transatlantic Networks (`1066–1880`)* (7 Mermaid diagrams).
 
 ---

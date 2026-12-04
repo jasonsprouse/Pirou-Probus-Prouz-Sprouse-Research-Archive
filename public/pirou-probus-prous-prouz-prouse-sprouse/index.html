@@ -316,6 +316,7 @@
         <button data-view="diagrams" class="nav-tab px-3.5 py-2.5">IV. Mermaid Diagrams</button>
         <button data-view="workbench" class="nav-tab active px-3.5 py-2.5">V. Interactive Apparatus (Figs. 1–7)</button>
         <button data-view="doc" data-doc="readme" class="nav-tab px-3.5 py-2.5">VI. Editorial &amp; Falsification Note</button>
+        <button data-view="doc" data-doc="corpus" class="nav-tab px-3.5 py-2.5">VII. Master Wills Report</button>
       </nav>
     </header>
 
@@ -380,9 +381,9 @@
             <h2 id="active-title" class="font-serif-title text-xl md:text-2xl font-bold text-[var(--ink)]">Figure 1. 7-Corridor Pipe Roll &amp; Cartulary Explorer (1056–1355)</h2>
           </div>
           <div class="no-print flex flex-wrap items-center gap-2">
-            <a href="./Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.1.kml" download="Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.1.kml"
+            <a href="./Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.2.kml" download="Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.2.kml"
                class="px-3 py-1.5 rounded border border-[var(--rule-strong)] bg-[var(--surface-alt)] hover:border-[var(--crimson)] text-xs font-semibold text-[var(--crimson)]">
-              Download KML v3.0.1 ↓
+              Download KML v3.0.2 ↓
             </a>
             <a id="open-full" href="./visualizers/cotentin_corridor_pipe_roll_explorer.html" target="_blank" rel="noopener"
                class="px-3 py-1.5 rounded border border-[var(--rule-strong)] bg-[var(--surface-alt)] hover:border-[var(--navy)] text-xs font-semibold text-[var(--navy)]">
@@ -411,8 +412,8 @@
           <button data-key="britavilla" data-src="./visualizers/britavilla_richard_ii_probo_visual.html" data-h="1160" data-title="Figure 6. Why the Britavilla / Bretevilla Attestation Matters (≤ 996–1204)" class="fig-tab px-3.5 py-2 rounded-md">
             Fig. 6 — Britavilla Attestation Visual
           </button>
-          <button data-key="kmlatlas" data-src="./visualizers/kml_heritage_atlas_viewer.html" data-h="790" data-title="Figure 7. Interactive Heritage Atlas KML Viewer (v3.0.1 · 186 Property Pins &amp; 29 Arcs, ≤ 996–1880)" class="fig-tab px-3.5 py-2 rounded-md">
-            Fig. 7 — Heritage Atlas KML v3.0.1
+          <button data-key="kmlatlas" data-src="./visualizers/kml_heritage_atlas_viewer.html" data-h="790" data-title="Figure 7. Interactive Heritage Atlas KML Viewer (v3.0.2 · 210 Property Pins &amp; 35 Arcs, ≤ 996–1880)" class="fig-tab px-3.5 py-2 rounded-md">
+            Fig. 7 — Heritage Atlas KML v3.0.2
           </button>
         </div>
 
@@ -449,8 +450,8 @@
             <button data-key="halovr" data-src="./visualizers/vr_holographic_probus_auxiliary_presentation.html" data-h="760" data-title="Appendix F. 6-Act Narrative Synthesis Presentation (Auxiliary Orbit Case)" class="fig-tab px-3 py-1.5 rounded-md">
               App. F — 6-Act Narrative Synthesis
             </button>
-            <a href="./Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.1.kml" download="Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.1.kml" class="fig-tab px-3 py-1.5 rounded-md inline-flex items-center gap-1 no-underline">
-              Download Heritage Atlas KML v3.0.1 (Google Earth / GIS) ↓
+            <a href="./Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.2.kml" download="Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.2.kml" class="fig-tab px-3 py-1.5 rounded-md inline-flex items-center gap-1 no-underline">
+              Download Heritage Atlas KML v3.0.2 (Google Earth / GIS) ↓
             </a>
           </div>
         </details>
@@ -521,7 +522,8 @@
     paper:     { file: './pomeroy_brewer_de_la_haye_coattestation_paper.md', title: 'II. Full 42-Record Cross-Shire Co-Attestation Monograph (1056–1355)' },
     ancestral: { file: './ancestral_chart_william_prouz_chagford_to_turstin_haldup.md', title: 'III. Evidence-Tiered Genealogical Register (0a. Turstin Haldup ↔ 16. William le Prouz)' },
     readme:    { file: './README.md', title: 'VI. Editorial Note, Apparatus Index & Falsification Protocol' },
-    bonus1:    { file: './bonus_eye_of_providence_synthesis.md', title: 'Bonus Read I — The Eye of Providence: Ducal, Geopolitical & Transatlantic Synthesis (≤ 996–1880 · Ed. 2.0)' },
+    corpus:    { file: './master_probate_charter_lineage_report.md', title: 'VII. Master Probate, Charter & Lineage Report (≤ 996–1880 · Ed. 1.0)' },
+    bonus1:    { file: './bonus_eye_of_providence_synthesis.md', title: 'Bonus Read I — The Eye of Providence: Ducal, Geopolitical & Transatlantic Synthesis (≤ 996–1880 · Ed. 2.1)' },
     bonus2:    { file: './bonus_eye_of_providence_esoteric_statecraft.md', title: 'Bonus Read II — The Eye of Providence: Esoteric Statecraft, Guilds & Transatlantic Networks (1066–1880)' }
   };
 
@@ -696,6 +698,9 @@
       } else if (href.includes('README.md')) {
         a.href = '#doc=readme';
         a.addEventListener('click', e => { e.preventDefault(); openDocument('readme'); });
+      } else if (href.includes('master_probate_charter_lineage_report.md')) {
+        a.href = '#doc=corpus';
+        a.addEventListener('click', e => { e.preventDefault(); openDocument('corpus'); });
       }
     });
   }

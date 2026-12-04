@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Figure 7. Interactive Heritage Atlas KML Viewer (v3.0.1 · ≤ 996–1880)</title>
+  <title>Figure 7. Interactive Heritage Atlas KML Viewer (v3.0.2 · ≤ 996–1880)</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -158,22 +158,22 @@
         <div class="flex flex-wrap items-center gap-2 font-mono-ref text-[10px] uppercase tracking-wider font-bold">
           <span style="color: var(--crimson);">Figure 7 · Embedded KML 2.2 Spatial Atlas</span>
           <span class="opacity-40">|</span>
-          <span id="stat-summary" style="color: var(--navy);">Loading KML v3.0.1…</span>
+          <span id="stat-summary" style="color: var(--navy);">Loading KML v3.0.2…</span>
         </div>
         <h1 class="font-title text-lg md:text-2xl font-bold leading-tight">
-          Sprouse–Prouse–Prous–Prouz–Pirou Heritage &amp; Feudal Atlas <span class="font-mono-ref text-xs font-semibold opacity-75">(v3.0.1 · ≤ 996–1880)</span>
+          Sprouse–Prouse–Prous–Prouz–Pirou Heritage &amp; Feudal Atlas <span class="font-mono-ref text-xs font-semibold opacity-75">(v3.0.2 · ≤ 996–1880)</span>
         </h1>
         <p class="text-[12px] leading-snug" style="color: var(--ink-muted);">
-          Live browser parse of <code class="font-mono-ref text-[11px]">Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.1.kml</code> — individual property coordinates per holder, manuscript orthography, per-person estate portfolios, geodesic arcs &amp; strict negative-control firewalls.
+          Live browser parse of <code class="font-mono-ref text-[11px]">Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.2.kml</code> — individual property coordinates per holder, manuscript orthography, per-person estate portfolios, geodesic arcs &amp; strict negative-control firewalls.
         </p>
       </div>
       <div class="flex flex-wrap items-center gap-1.5 text-[11px] font-sans shrink-0">
         <a id="btn-download-kml"
-           href="../Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.1.kml"
-           download="Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.1.kml"
+           href="../Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.2.kml"
+           download="Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.2.kml"
            class="px-3 py-1.5 rounded font-semibold inline-flex items-center gap-1.5 no-underline"
            style="background: #0c2340; color: #f6d88c; border: 1px solid #c5a059;">
-          Download KML v3.0.1 ↓
+          Download KML v3.0.2 ↓
         </a>
         <button id="btn-export-csv" type="button" class="chip px-2.5 py-1.5 rounded font-semibold">
           Export Visible CSV
@@ -255,7 +255,7 @@
              style="position:absolute; inset:0; z-index:600; background: var(--surface); opacity:0.95;">
           <div class="space-y-2 max-w-sm">
             <div class="font-mono-ref text-xs uppercase font-bold" style="color: var(--gold);">Parsing KML 2.2 Dataset…</div>
-            <div id="loading-msg" class="text-xs" style="color: var(--ink-muted);">Fetching Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.1.kml (1.65 MB)</div>
+            <div id="loading-msg" class="text-xs" style="color: var(--ink-muted);">Fetching Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.2.kml (1.90 MB)</div>
           </div>
         </div>
       </div>
@@ -273,7 +273,7 @@
               Click any marker on the map or pick a person in the <strong>Holders</strong> tab to inspect exact manuscript orthography, canonical decimal &amp; KML coordinates, tenure/fee, overlord, primary archival citations, and their <strong>complete property portfolio</strong>.
             </p>
             <div class="panel-alt rounded p-2.5 space-y-1.5 text-[11px] font-sans">
-              <div class="font-mono-ref text-[10px] uppercase font-bold" style="color: var(--gold);">Key Guardrails Built Into v3.0.1</div>
+              <div class="font-mono-ref text-[10px] uppercase font-bold" style="color: var(--gold);">Key Guardrails Built Into v3.0.2</div>
               <ul class="list-disc pl-4 space-y-1" style="color: var(--ink-muted);">
                 <li><strong>Toponym Firewall:</strong> <em>Bretteville-sur-Odon</em> (<code>PA00111825</code>) vs. <em>Bretteville-sur-Ay</em> (Cotentin control).</li>
                 <li><strong>House Firewall:</strong> <em>de Préaux</em> (Roumois) &amp; <em>Eudo de Rie</em> isolated in Folder 07.</li>
@@ -306,8 +306,8 @@
 (() => {
   'use strict';
 
-  const DEFAULT_KML_URL = '../Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.1.kml';
-  const LIVE_PUBLIC_KML = 'https://jasonsprouse.github.io/Pirou-Probus-Prouz-Sprouse-Research-Archive/pirou-probus-prous-prouz-prouse-sprouse/Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.1.kml';
+  const DEFAULT_KML_URL = '../Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.2.kml';
+  const LIVE_PUBLIC_KML = 'https://jasonsprouse.github.io/Pirou-Probus-Prouz-Sprouse-Research-Archive/pirou-probus-prous-prouz-prouse-sprouse/Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.2.kml';
 
   const STYLE_PALETTE = {
     '#st_ducal':       { color: '#e6a817', stroke: '#3a2600', shape: 'star',     short: 'Ducal Normandy' },
@@ -432,7 +432,7 @@
     haloGroup: null,
     markersGroup: null,
     arcsGroup: null,
-    fileName: 'Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.1.kml',
+    fileName: 'Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.2.kml',
   };
 
   function directChildrenByTag(parent, tag) {
@@ -754,7 +754,7 @@
           ${srcHtml}
         </div>
 
-        ${pin.audit ? `<div class="p-1.5 rounded text-[10px] font-sans" style="background:var(--surface-alt); color:var(--ink-muted);"><strong>v3.0.1 Audit:</strong> ${esc(pin.audit)}</div>` : ''}
+        ${pin.audit ? `<div class="p-1.5 rounded text-[10px] font-sans" style="background:var(--surface-alt); color:var(--ink-muted);"><strong>v3.0.2 Audit:</strong> ${esc(pin.audit)}</div>` : ''}
         ${linkBtn}
       </div>
     `;
@@ -941,7 +941,7 @@
     const blob = new Blob([lines.join('\r\n')], { type: 'text/csv;charset=utf-8;' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `Heritage_Atlas_v3.0.1_Visible_${rows.length}_Pins.csv`;
+    a.download = `Heritage_Atlas_v3.0.2_Visible_${rows.length}_Pins.csv`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1500);
   }
@@ -949,7 +949,7 @@
   // Init Leaflet map
   function initMap() {
     if (typeof L === 'undefined') {
-      document.getElementById('loading-msg').textContent = 'Leaflet library failed to load (offline?). You can still download the KML v3.0.1 file using the button above.';
+      document.getElementById('loading-msg').textContent = 'Leaflet library failed to load (offline?). You can still download the KML v3.0.2 file using the button above.';
       return false;
     }
     map = L.map('map', { zoomControl: true, preferCanvas: true, worldCopyJump: false }).setView([50.55, -2.2], 6);
@@ -1043,7 +1043,7 @@
       ev.target.textContent = 'Copied!';
       setTimeout(() => ev.target.textContent = old, 1600);
     } catch (_) {
-      window.prompt('Copy direct KML v3.0.1 URL:', LIVE_PUBLIC_KML);
+      window.prompt('Copy direct KML v3.0.2 URL:', LIVE_PUBLIC_KML);
     }
   });
 
