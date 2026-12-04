@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Anglo-Norman Archival VR Atlas (1091–1355) — Spatial Primary Records & NPEs</title>
+  <title>Anglo-Norman Archival VR Atlas (1015–1355) — Spatial Primary Records & NPEs</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     * { box-sizing: border-box; }
@@ -94,10 +94,10 @@
         <div class="min-w-0">
           <div class="flex items-center gap-2">
             <span class="inline-block w-2.5 h-2.5 rounded-full bg-amber-400 animate-pulse"></span>
-            <h1 class="text-sm font-bold tracking-tight truncate">Anglo-Norman Archival VR Atlas (1056–1355)</h1>
+            <h1 class="text-sm font-bold tracking-tight truncate">Anglo-Norman Archival VR Atlas (1015–1355)</h1>
           </div>
           <p id="header-stats" class="text-xs text-[var(--muted-foreground)] truncate">
-            21 Primary Sites · 42 Audited Records · Click any avatar or walk with <kbd class="px-1 py-0.5 rounded bg-black/20 font-mono text-[11px]">WASD</kbd>
+            28 Primary Sites · 42 Audited Records · Click any avatar or walk with <kbd class="px-1 py-0.5 rounded bg-black/20 font-mono text-[11px]">WASD</kbd>
           </p>
         </div>
       </div>
@@ -210,8 +210,8 @@
           ▶ Play Era
         </button>
         <div class="flex-1 min-w-[140px] flex items-center gap-2.5">
-          <span class="text-xs font-mono text-[var(--muted-foreground)]">1056</span>
-          <input id="year-slider" type="range" min="1056" max="1355" value="1355" step="1" class="flex-1 accent-amber-400 cursor-pointer" />
+          <span class="text-xs font-mono text-[var(--muted-foreground)]">1015</span>
+          <input id="year-slider" type="range" min="1015" max="1355" value="1355" step="1" class="flex-1 accent-amber-400 cursor-pointer" />
           <span id="year-readout" class="text-xs font-mono font-bold text-amber-400 w-16 text-right">≤ 1355</span>
         </div>
         <div id="hover-status" class="text-xs text-[var(--muted-foreground)] hidden md:block truncate max-w-xs">
@@ -754,6 +754,40 @@
       npes: [
         { id: 'humph_bohun_en', name: 'Humphrey de Bohun (Trowbridge)', house: 'totnes', role: 'Lord of Trowbridge & Tatterford; #1 on Totnes Deed V', quote: 'From our Wiltshire caput at Trowbridge and Norfolk seat at Tatterford, we stood at Winchester (1123) and Totnes (1133).' }
       ]
+    },
+    {
+      id: 'bretteville_sur_odon',
+      name: 'Bretteville-sur-Odon (Britavilla)',
+      region: 'Calvados, Normandy (PA00111825)',
+      lat: 49.170, lon: -0.414,
+      yearStart: 1015, yearEnd: 1172,
+      monument: 'manor',
+      orbit: 'Ducal dower allod (Britavilla) granted with Domjean (Manche) by Duke Richard I (d. 996) to Duchess Gunnor, donated by Gunnor to Mont-Saint-Michel (c. 1015, CDF 703 / RADN 17), and confirmed by Duke Richard II (c. 1022–26, CDF 702 / RADN 49)—the paternal grandparents & father of Turstin Haldup’s wife Emma under the 1398 Parlement Arrêt. Standing 13th-c. Ferme de la Baronnerie (PA00111825). TOPONYM CONTROL: Served by collective monastic vavasseurs in 1172; not proved as the specific seat of Devon’s Wido/Guido de Brettevill̃ (compare Bretteville-sur-Ay, Manche).',
+      records: [
+        { year: 1015, ref: 'CDF No. 703 (pp. 249–280); Fauroux RADN No. 17; Avranches BM MS 210 fols. 23v–25r', text: 'Duchess Gunnor (widow of Duke Richard I, d. 996) grants her dower allods of Britavilla (Bretteville-sur-Odon) and Domjean (donnum Johannem) to the Abbey of Mont-Saint-Michel (Abbot Hildebert I, 1009–1017).' },
+        { year: 1024, ref: 'CDF No. 702 (pp. 249–280); Fauroux RADN No. 49; Base Mérimée PA00111825', text: 'Duke Richard II confirms his mother Gunnor’s dower gift of Britavilla to Mont-Saint-Michel (c. 1022–1026). Standing monastic grange/manor: Ferme de la Baronnerie (inscrit 1990, classé 1993). Epithet Bretevilla Sancti Michaelis (1161, via Hippeau 1883) quarantined pending direct scan.' }
+      ],
+      npes: [
+        { id: 'duchess_gunnor', name: 'Duchess Gunnor (Gonnor)', house: 'lahaye', role: 'Dowager Duchess of Normandy (d. c. 1031); donor of Britavilla & Domjean', quote: 'From the dower given me by Duke Richard I (d. 996), I granted the allods of Britavilla and Domjean to Mont-Saint-Michel (c. 1015, CDF 703).' },
+        { id: 'duke_richard_ii', name: 'Duke Richard II of Normandy', house: 'lahaye', role: 'Duke (r. 996–1026); confirmed Britavilla; father of Emma (1398 Arrêt)', quote: 'I confirmed my mother Gunnor’s gift of Britavilla to Mont-Saint-Michel (CDF 702 / RADN 49); note our strict toponym control separating Odon from unassigned Devon knights.' }
+      ]
+    },
+    {
+      id: 'bretteville_sur_ay',
+      name: 'Bretteville-sur-Ay (Cotentin Control)',
+      region: 'Cotentin, Manche (Ay Estuary)',
+      lat: 49.236, lon: -1.625,
+      yearStart: 1056, yearEnd: 1204,
+      monument: 'manor',
+      orbit: 'Coastal Cotentin parish directly across the Ay estuary from Abbaye de Lessay and Château de Pirou, inside the core territory of Turstin Haldup, Robert de la Haye, and William de Pirou. Competing Norman homonym control alongside Bretteville-sur-Odon (Calvados) and 10+ other Bretteville communes: neither Loyd (1951) nor Keats-Rohan pins Devon’s Wido/Guido de Brettevill̃ (1133 Totnes Deed V #3, 1166 5 South Hams fees, 1204 Plympton 20m. co-surety beside Adā Ꝑb⁹) to one specific parish.',
+      records: [
+        { year: 1187, ref: 'CDF Nos. 928–929 (pp. 331–332, Lessay / Boxgrove cluster)', text: 'Sylvester de Brittevilla attests within the Lessay/Boxgrove charter cluster of Robert de la Haye’s grandsons William and Robert de St. John.' },
+        { year: 1204, ref: 'TNA C 60/2 m. 8d / Rot. Obl. pp. 235–236, 274 (11 Dec. 1204)', text: 'Guido de Brettevill̃ (20m.) stands directly beside Adā Pb’ [Adam Probus] (5m.) among 13 Devon sureties for Earl William de Redvers’s Plympton fine under Co-Sheriffs William Brewer & William de Montagu.' }
+      ],
+      npes: [
+        { id: 'sylv_brit_ay', name: 'Sylvester de Brittevilla', house: 'totnes', role: 'Witness in 1187 Lessay/Boxgrove St. John cluster (CDF 928–929)', quote: 'Bretteville-sur-Ay lies right beside Lessay & Pirou—making exact parish attribution between Manche and Calvados a mandatory control.' },
+        { id: 'guido_brettevill_1204', name: 'Guido de Brettevill̃ (1204)', house: 'totnes', role: 'Devon Plympton surety (20m.) beside Adā Ꝑb⁹ (5m.)', quote: 'Seventy years after Wido de Britavilla stood beside Richardus probo at Totnes, I pledged 20 marks beside Adam Probus at Plympton (11 Dec. 1204).' }
+      ]
     }
   ];
 
@@ -761,6 +795,9 @@
   // 3. VERIFIED CROSS-CHANNEL & INTER-SHIRE ARCHIVAL ARCS
   // =========================================================================
   const ARCS = [
+    { from: 'bretteville_sur_odon', to: 'lessay',     house: 'lahaye',  year: 1024, label: 'Richard II & Gunnor Britavilla (CDF 702–703) → Emma m. Haldup (1398 Arrêt)' },
+    { from: 'bretteville_sur_ay',   to: 'lessay',     house: 'totnes',  year: 1080, label: 'Ay Estuary Neighbour: Bretteville-sur-Ay ↔ Lessay & Pirou (1187 CDF 928–929)' },
+    { from: 'bretteville_sur_ay',   to: 'south_hams_fees', house: 'totnes', year: 1133, label: 'Toponym Control: Unassigned Norman Bretteville ↔ Devon Wido/Guido (5 Fees)' },
     { from: 'lessay',     to: 'lahaye',          house: 'lahaye',  year: 1056, label: '1056–1098 Lessay Abbey (Haldup / Eudo au Capel) ↔ La Haye-du-Puits' },
     { from: 'lessay',     to: 'pirou',           house: 'lahaye',  year: 1080, label: 'Lessay Abbey ↔ Château de Pirou (CDF 922–923)' },
     { from: 'lessay',     to: 'bohon',           house: 'totnes',  year: 1113, label: 'Cotentin Neighbours: Lessay / La Haye ↔ Bohon (Humphrey de Bohun)' },
@@ -1898,7 +1935,7 @@
 
   document.getElementById('btn-play-timeline').onclick = function() {
     state.playing = !state.playing;
-    if (state.playing && state.maxYear >= 1350) state.maxYear = 1056;
+    if (state.playing && state.maxYear >= 1350) state.maxYear = 1015;
     this.textContent = state.playing ? '⏸ Pause' : '▶ Play Era';
   };
 
