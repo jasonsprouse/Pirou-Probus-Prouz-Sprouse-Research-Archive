@@ -1,113 +1,178 @@
-# Bonus Read I — The Eye of Providence: A Geopolitical and Prosopographical Synthesis (1066–1880)
+# Bonus Read I — The Eye of Providence: A Geopolitical, Ducal & Transatlantic Synthesis (≤ 996–1880)
 
 > [!WARNING]
-> **Editorial & Peer-Review Notice (Non-Peer-Review Interpretive Companion):** This long-arc essay (`1066–1880`) is included strictly as an **exploratory Bonus Read**, walled off from the ocularly audited **Tier 1 Primary Monograph (`1056–1355`, 42 records)**. Subsequent primary-source audits documented in the main monograph explicitly corrected or separated several earlier working assumptions that appear in this interpretive draft:
-> 1. **Upper Norman `de Préaux` (`de Pratellis` / Eudo Dapifer / Peter de Préaux)** is legally and genealogically distinct from Cotentin `de Pirou` (`Manche`) and Devon `Probus / le Prouz`.
-> 2. **`Red Book` I:254–255 (`1166` William de Tracy *Carta*)** contains **zero** `"Piro, j militem"` entry (earlier notes spliced Norfolk `p. 396` / Essex `p. 350`).
-> 3. **Forged `"Giles de Gidlegh"` (`BL Add. MS. 5485, f. 101`)** and the chronologically misplaced **`Sir Walter le Prouz × Sarah de Dinham`** generation are disproved; `Willelmus Probus` already held Gidleigh at `72s. 1d.` in `1212` (*BoF* I:98), preceded by `1210–12` `Walterus Probus` (*Red Book* II:559).
-> 4. **`Alice Brewer` (`Alicia de Mohun`)** did not marry `Sir William I le Prouz`, and `Briewer → Brewster` remains an unproven etymological hypothesis.
-> 5. **Orderic Vitalis (`1120` White Ship):** Orderic listed `William de Pirou, dapifer` among casualties, creating a documented discrepancy with `1122–23` charters (*RRAN* II:1339, 1391).
-> 6. **Esoteric / Astrological Framing** (*Newport Tower*, *"Straight Astrological Settlement Axis"*) is presented strictly as speculative cultural interpretation, not primary archival proof.
+> **Editorial & Peer-Review Notice (Revised Edition 2.0 · Non-Peer-Review Interpretive Companion):** This long-arc essay (`≤ 996–1880`) is held strictly separate from the ocularly audited **Tier 1 Primary Monograph (`1056–1355`, 42 records)**. **Edition 2.0** integrates our verified **Ducal Normandy (`≤ 996–1056`)** and **`Britavilla / Bretteville` (`1133–1204`)** findings alongside audited **17th-century colonization records** (*Charles Hill*, *Robert Prous*, *Ruth Brewster*, *Virginia Company*, *Exeter Merchant Adventurers*, and the *Edward Cotton* & *Alford* controls), while enforcing **eight explicit archival firewalls**:
+> 1. **`de Préaux` & `de Rie` ≠ `de Pirou` / `Probus`:** Upper Norman `de Préaux` (`de Pratellis`) and `Eudo Dapifer` (**Eudo de Rie**, `d. 1120`, son of `Hubert de Rie` — earlier draft erroneously styled him `"Eudo de Préaux"`) are distinct houses from Cotentin `de Pirou` (`Manche`) and Devon `Probus / le Prouz`.
+> 2. **`Red Book` I:254–255 (`1166` William de Tracy *Carta*):** Contains **zero** `"Piro, j militem"` entry (earlier notes spliced Norfolk `p. 396` / Essex `p. 350`).
+> 3. **Norman `Britavilla` Toponym Firewall:** Duchess Gunnor & Duke Richard II's `Britavilla` (**Bretteville-sur-Odon**, Calvados, `PA00111825`, *CDF* `702–703`) is kept unassigned relative to Devon's `Wido / Guido de Brettevill̃` (`1133–1204`) because Normandy contains 12+ `Bretteville` parishes (including **`Bretteville-sur-Ay`**, Manche, right beside Lessay & Pirou). The `1161` label *`Bretevilla Sancti Michaelis`* (Hippeau `1883`) remains quarantined pending direct ocular scan.
+> 4. **Disproved Devon Traditions & `1185` Templar Correction:** Forged `"Giles de Gidlegh"` (`BL Add. MS. 5485, f. 101`), misplaced `Sir Walter le Prouz × Sarah de Dinham`, and `Alice Brewer` (`Alicia de Mohun`) as wife of `Sir William I` are excluded. `1185` `Samson Foliot`'s unlocated `3s.` Templar rent at `Walle` was held by **`Ricardus presbiter`** (*Lees* `p. 60`, correcting Dugdale's `"Ricardus Probus"`), strictly separate from the `1254` `50m.` commercial purchase of Throwleigh (*Devon FoF* I `543/475`).
+> 5. **Orderic Vitalis (`1120` White Ship):** Named `William de Pirou, dapifer` among casualties, creating a documented discrepancy with `1122–23` charters (*RRAN* II:1339, 1391).
+> 6. **Post-1066 `Briwerre / Brewer` ≠ Colonial `Brewster` Bloodline:** Baron William Brewer's male line went extinct on the death `s.p.` of son `William Brewer Jr.` (`1232/33`, barony partitioned among co-heiresses). Furthermore, Norman **`Briwerre`** (OFr. *bruyère*, *"heath/briar"*) is etymologically distinct from English occupational **`Brewster`** (OE *brēowestre*, *"female brewer"*). The post-1066 → Americas arc is **institutional & typological**, not a proven biological pedigree.
+> 7. **Three-Way `Edward Cotton` Homonym Firewall (`1647` vs. `1653` vs. `1675`):** Maryland testator **`Edward Cotten`** (`d. Apr. 1653`, Roman Catholic founder of the Newtowne school, St. Mary's Co.) is **not** `Ven. Edward Cotton`, Archdeacon of Totnes (`d. 8 Oct. 1647`, Devon), and **not** his eldest son `Ven. Edward Cotton D.D.`, Archdeacon of Cornwall & Treasurer of Exeter (`d. 2 Nov. 1675`, Exeter Cathedral).
+> 8. **Quarantined User-Tree Call Numbers & Esoteric Framing:** `George Hill` (`PROB 11/220`), exact PCC piece `PROB 11/110` for `Richard Prouze` (`d. Nov. 1607`, will confirmed via `exeter.ac.uk`), `Edward Cotton` folio `fo. 46` vs. `fo. 50` (and manuscript `Prouse` vs. `Sprouse` orthography), and Talbot Co. `Mary Alford`'s alleged Devon origin require direct archive-image audits. Esoteric/astrological motifs remain speculative cultural interpretation.
+
+**Cross-Links to Tier 1 Audited Apparatus:** [Fig. 1 — Pipe Roll Explorer](#tool=corridor) · [Fig. 2 — 28-Site 3D/VR Atlas](#tool=vr) · [Fig. 4 — 5-Bridge H1b Graph](#tool=totnesnet) · [Fig. 5 — Peer-Review Scorecard](#tool=evaluator) · [Fig. 6 — `Britavilla` Attestation Visual](#tool=britavilla) · [Primary Mermaid Plates I–III](#diagrams)
 
 ---
 
-## Executive Summary: The "Eye of Providence" Hypothesis
+## Executive Summary: Institutional Gravity Across Nine Centuries
 
-The history of the **de Préaux (`Pratellis`)** and **de Pirou (`Sprouse/Prouse`)** family network is traditionally analyzed through localized genealogical lenses—as Norman barons, Devonshire gentry, Tudor civic governors, or Chesapeake tobacco planters. However, when evaluated against broader geopolitical shifts, a striking structural pattern emerges: **The Eye of Providence Hypothesis**.
+Earlier drafts of **The Eye of Providence Hypothesis** asked whether an extended gentry network survived eight centuries as a single unbroken syndicate from `1066` to `1880`. Tested against primary charters, Pipe Rolls, Chancery rolls, and colonial court books, a sharper and far stronger structural pattern emerges: **Institutional & Curial Gravity**.
 
-Across eight centuries, this extended interpretive model explores how interconnected gentry circles operated at the intersection of **Papal statecraft**, **Reformation dynastic cycles**, **Lockean revolutionary philosophy**, **celestial navigation**, **guild trade skills**, and **Enlightenment scientific networks**—aligning with sovereign legal offices, monastic and civic institutions (Chancery, Stannary Courts, Merchant Adventurers), and international commercial networks.
+Across nearly nine centuries (`≤ 996–1880`), **legally distinct families** operating inside shared regional ecosystems repeatedly preserved capital, status, and mobility by embedding within the same types of sovereign institutions:
+1. **Ducal & Monastic Foundations (`≤ 996–1196`):** *Mont-Saint-Michel* (`Bretteville-sur-Odon`, `PA00111825`), *Abbaye Sainte-Trinité de Lessay* (`PA00110438`, pioneering stone rib vaults `c. 1064–1098`), *Savigny*, *Montacute*, *Totnes*, and *Torre Abbey*.
+2. **Crown Legal, Shrieval & Stannary Offices (`1100–1400`):** Royal *dapiferi*, Norman Constables, High Sheriffs of Devon & Somerset (`Brewer`, `Montagu`, `Vieuxpont`, `Sir William II le Pruz`), royal forest inquests, and Chagford Stannary jurisdiction.
+3. **Chartered Mercantile Guilds & Joint-Stock Colonization (`1559–1696`):** *Exeter's Society of Merchant Adventurers* (`Richard Prouze`, Mayor & MP), the *Virginia Company of London*, the **New London ↔ Charles County, Maryland coastal trade** (`1666` `Charles Hill` & `Robert Prous`, *Archives of Maryland* `60:18–20`), and *Eastern Shore tobacco landings* (`Prouse's Park`).
+4. **Enlightenment Science, Lockean Transition & Frontier Mechanics (`1689–1880`):** *1769 Transit of Venus* (`Ewing–Franklin` letter naming `Thomas Coombs Sr. & Jr.`), Maryland's `1776` constitutional handover, `1839` patent mechanics, and Illinois frontier surveying.
 
 ---
 
-## 100-Year Interval Visual FAN Network Diagrams (1066–1850)
+## Visual Evidence-Tier Key (Applied Across All 10 Era Diagrams)
+* **`Solid Arrows (━━▶)`**: Direct primary-record relationship (charter, Pipe Roll, Fine Roll, Court Book, or official probate/muster).
+* **`Dashed Arrows (- - ▶)`**: Corroborated tradition (`GND` silent), institutional/typological parallel, open seam, or **explicit homonym / toponym firewall** (non-blood link).
 
-### Era I: 1066 — The Norman Conquest & Papal Investiture
+---
+
+## Era-by-Era Visual FAN Network Diagrams (≤ 996–1880 · 10 Plates)
+
+### Era 0: ≤ 996–1056 — Ducal Normandy, Mont-Saint-Michel & Lessay Abbey *(New in Edition 2.0)*
 
 ```mermaid
 graph TD
-    subgraph Papal_Jurisdiction["Rome & The Holy See (Pope Alexander II / Hildebrand)"]
-        PB["Papal Banner (Vexillum Sancti Petri)"]
+    subgraph Ducal_House["Ducal House of Normandy (Late 10th – Early 11th c.)"]
+        R1G["Duke Richard I (d. 996) & Duchess Gunnor · Dower Grant ≤ 996 [Primary]"]
+        R2J["Duke Richard II (r. 996–1026) & Judith of Brittany [Primary]"]
     end
 
-    subgraph Conqueror_Inner_Circle["Royal Household of William I"]
-        HR["Hubert de Rie — Saved Duke William at Val-es-Dunes (1047)"]
-        ED["Eudo de Preaux (Eudo Dapifer, d. 1120)<br/>Royal Dapifer, Builder of Colchester Castle"]
-        AR["Adam de Rie — Domesday Commissioner (1086)"]
+    subgraph Monastic_Architecture["Monastic & Architectural Anchors"]
+        MSM["Abbey of Mont-Saint-Michel · Avranches BM MS 210 fols. 23v–25r [Primary]"]
+        ODON["Britavilla: Bretteville-sur-Odon (Calvados) · PA00111825 · Ferme de la Baronnerie (+ Domjean) [Primary]"]
+        LESS["Abbaye Sainte-Trinité de Lessay (c. 1056–1098) · PA00110438 · Pioneering Rib Vaults [Primary]"]
     end
 
-    subgraph Cotentin_Vanguard["Cotentin Maritime Power"]
-        WP1["William de Pirou I (fl. 1066-1123)<br/>Lord of Chateau de Pirou, Royal Dapifer"]
+    subgraph Cotentin_Triangle["6 km Cotentin Coastal Core (Manche)"]
+        TH["0a. Turstin Haldup & Wife Emma / Anna · Barons of La Haye-du-Puits [Primary]"]
+        EA["0b. Eudo au Capel (d. 3 Feb. 1098) · Styled 'genus regum' [Primary]"]
+        PIR["Château de Pirou · Held sub honore de Haya [Primary]"]
+        AY["Bretteville-sur-Ay (Manche) · Across Ay Estuary from Lessay [Toponym Control]"]
     end
 
-    subgraph Allied_Aristocracy["Baronial Alliances"]
-        RC["Richard FitzGilbert / House of Clare"]
-        RDC["Rohais de Clare (m. Eudo de Preaux)"]
+    R1G -->|"son & heir"| R2J
+    R1G -->|"c. 1015 CDF 703 / RADN 17 (Abbot Hildebert I)"| MSM
+    MSM -->|"Barony (1172 ~20 collective vavasseurs)"| ODON
+    R2J -->|"c. 1022–26 CDF 702 / RADN 49 confirmation"| ODON
+    R2J -.->|"Emma: 1398 Parlement Arrêt (4 desiderata; GND silent)"| TH
+    TH -->|"Founded c. 1056; conf. 1080 CDF 919"| LESS
+    TH --> EA
+    EA -->|"Buried in choir 1098"| LESS
+    TH -.->|"Paramount suzerainty"| PIR
+    TH -.->|"Adjacent parish (non-conflated)"| AY
+```
+
+### Era I: 1066–1131 — The Cotentin Royal Stewards & Parallel Household Houses *(Revised)*
+
+```mermaid
+graph TD
+    subgraph Papal_Crown["Papal & Anglo-Norman Royal Curia"]
+        PB["Papal Banner (1066) · King William I & King Henry I"]
+        EX["15 Apr. 1123 Winchester / Exeter Restoration · RRAN II:1391 (names Probus)"]
     end
 
-    PB -->|"Sanctions 1066 Invasion"| HR
+    subgraph Cotentin_Stewards["Core Cotentin Royal Dapiferi [Primary]"]
+        RLH["0d. Robert de la Haye, dapifer (fl. 1080–1135) · Boxgrove consanguineo eius · 7 Lincs. manors"]
+        WP1["1. William de Pirou I, dapifer (fl. 1108–1123) · White Ship 1120 discrepancy noted"]
+        BIG["Robert Bigot & Emma (1091 Pirou, CDF 659) · Hugh Bigod (East Anglian pivot)"]
+        POM["Henry & Jocelyn de Pomeroy · 1122 Dunstable (RRAN II:1339) · 1131 Arques"]
+    end
+
+    subgraph Parallel_Distinct["Parallel Royal Household (Distinct Lineages — Non-Blood)"]
+        HR["Hubert de Rie (Val-es-Dunes 1047)"]
+        ED["Eudo Dapifer (Eudo de Rie, d. 1120) · Colchester Castle · NOT 'de Préaux'"]
+        RDC["Rohais de Clare (m. Eudo de Rie)"]
+    end
+
+    PB --> RLH
+    PB --> WP1
+    RLH -.->|"Pirou sub honore de Haya"| WP1
+    WP1 -->|"1113 Savigny (CDF 792) + 1122–23"| POM
+    RLH -->|"1129–31 RRAN II:1584, 1693 (CDF 373)"| POM
+    WP1 -->|"Witness #13"| EX
+    POM -->|"Witness #31 (+ Guy de Nonant & Bohun)"| EX
+    BIG -.->|"1091 Pirou → 1166 Norfolk Pirnhow"| WP1
     HR --> ED
-    ED -->|"Marries"| RDC
-    RC --> RDC
-    ED -->|"Co-Governs East England"| AR
-    WP1 -->|"Royal Household Peer"| ED
+    ED --> RDC
+    WP1 -.->|"Curial peers only (distinct families)"| ED
 ```
 
-### Era II: 1166 — The Angevin Realm & Templar Custody
+### Era II: 1133–1204 — The 5 `H1b` Bridges, Templar Audit & 70-Year `Britavilla` Lock *(Revised)*
 
 ```mermaid
 graph TD
-    subgraph Angevin_Crown["Plantagenet Court (Henry II)"]
-        H2["King Henry II"]
-        Gisors["Castle of Gisors — Royal Border Fortress"]
+    subgraph Crown_Templar["Angevin Crown, Templar & Crusader Anchors [Primary]"]
+        H2["King Henry II · Gisors Custody (Robert de Pirou, 1160–61)"]
+        TI["1185 Templar Inquest (Lees pp. 60, 62) · Nonant 8s. Clistone vs. Foliot Walle = Ricardus presbiter"]
+        CRUS["1196–1200 Torre Cart. (TNA E 164/19) · Leticia de Pirro (fo. 64b) + Crusader Will̃s (fo. 96)"]
     end
 
-    subgraph Pirou_Templar_Branch["Pirou Cross-Channel Network"]
-        RP["Robert de Pirou (fl. 1160-1172)<br/>Castellan of Gisors, Knight Templar"]
-        WP2["William de Pirou (fl. 1166)<br/>Norfolk Pirnhow (1 fee of Bigod) / Audit Note on Tracy"]
-        AP["Alexander de Pirou (fl. 1166)<br/>Chedzoy Manor, m. Alice (wid. Richard de Montagu)"]
+    subgraph Norman_Fork["Toponym Firewall · Parish Unassigned [Control]"]
+        OD["Bretteville-sur-Odon (Calvados, PA00111825)"]
+        AY2["Bretteville-sur-Ay (Manche) + 1187 Sylvester de Brittevilla (CDF 928–929)"]
     end
 
-    subgraph Feudal_Overlords["Baronial Overlords"]
-        WT["William de Tracy — Honour of Barnstaple (0 Piro fees on audited scan)"]
-        MNT["Montagu Barony of Somerset"]
-        KT["Knights Templar Inquest (1185)"]
+    subgraph Devon_Somerset["Totnes, Gidleigh & Chedzoy Convergence [Primary]"]
+        DV["1133–38 Totnes Deed V · #3 Wido de Britavilla + #9 Richardus probo (+ Buzun, Reigny, Bohun, Suhard)"]
+        GID["1158–86 Gidleigh · Sim̃ de Gedelega (12 Bizanciis, 72s. 1d.) -> Osbertus (same roll as Sheepwash)"]
+        CHED["Chedzoy (Som.) · Alexander de Pirou m. Alice (wid. Richard de Montagu, Bruton 105)"]
+        BIG2["East Anglian Control · 1166 Wm. de Pirou at Pirnhow (Red Book I:396; 0 Tracy fees)"]
     end
 
-    H2 -->|"Entrusts Gisors Guard 1160"| RP
-    H2 -->|"Grants Stoneleigh / Warminster"| RP
-    RP -->|"Reversion"| KT
-    WP2 -.->|"Earlier Working Note (Corrected in Main Monograph)"| WT
-    AP -->|"Marital Alliance"| MNT
+    subgraph Lock_1204["11 Dec. 1204 Plympton Co-Shrievalty Lock (TNA C 60/2 m. 8d)"]
+        SH["Co-Sheriffs: Wm. Brewer (Devon 250m.) & Wm. de Montagu (Som. 250m.)"]
+        PAIR["Guido de Brettevill̃ (20m.) + Adā Pb' [Adam Probus] (5m.) · 70-Yr Repeat"]
+    end
+
+    H2 --> TI
+    OD -.->|"Toponym Firewall (12+ Brettevilles)"| DV
+    AY2 -.->|"Toponym Firewall · 1187 St. John mirror"| DV
+    DV -->|"1166: Vidua de Britaville 5 fees; Vieuxpont 8 fees"| GID
+    DV -->|"70-yr repeating pair (1133 -> 1204)"| PAIR
+    GID --> CRUS
+    CHED -->|"1199–1216 Sale to Brewer (DL 25/199–202)"| SH
+    SH --> PAIR
+    CHED -.->|"Separate branch"| BIG2
 ```
 
-### Era III: 1266 — Post-Partition Devonshire & The Gidleigh Keep
+### Era III: 1199–1316 — Capital Preservation, Brewer Extinction & Gidleigh Keep *(Revised)*
 
 ```mermaid
 graph TD
-    subgraph English_Crown["English Crown & Papal Arbitration"]
-        H3["King Henry III"]
-        RC1["Richard, 1st Earl of Cornwall<br/>Elected King of the Romans (1256)"]
+    subgraph Crown_Baronial["Crown & Baronial Framework [Primary]"]
+        H3["King Henry III & Richard, 1st Earl of Cornwall (King of the Romans 1256)"]
+        BRW_EXT["Baron Wm. Brewer (d. 1226) -> Son d. s.p. 1232/33 (Male line extinct; 5 co-heiresses)"]
+        VXP["Sheriff Robert de Vieuxpont (1210–16) · Bequeathed Temple Wycombe 1227"]
     end
 
-    subgraph Devon_Feudal_Syndicate["Devonshire Feudal Syndicate"]
-        W2P["Sir William II le Pruz (d. 1270)<br/>High Sheriff of Devon (1269)"]
-        W3P["Sir William III le Prouz (1245-1316)<br/>Builder of Gidleigh Keep (c. 1300)"]
-        NA["Nicholas Avenel — Peer Forest Commissioner (1234)"]
+    subgraph Devon_Spine["Verified Gidleigh le Prouz Spine [Primary]"]
+        W1P["11. Sir William I le Prouz (fl. 1212–1242+) · 1212 BoF I:98 (72s. 1d.)"]
+        W2P["13. Sir William II le Pruz (d. 1270) · High Sheriff of Devon (1269) · m. Alice de Widworthy"]
+        W3P["14. Sir William III le Prouz (1245–1316) · Gidleigh Granite Keep (c. 1300) · m. Alice de Reigny"]
     end
 
-    subgraph Local_Gentry_Alliances["Dartmoor & Regional Alliances"]
-        HDT["Henry de Tracy — Honour of Barnstaple"]
-        SD["Antiquarian Dinham Note (Corrected in Main Monograph)"]
-        BRW["Briewer / Brewer Administrative Network"]
+    subgraph Transactions["Verified Estate & Commission Anchors"]
+        AV["20–24 Jul. 1234 Forest Commission · w/ Nicholaus Avenel (de Pirou Kilve co-heir)"]
+        DART["1240 Dartmoor Perambulation · Dunneworth' (Berry Pomeroy, BoF II:791)"]
+        THRO["10 May 1254 Throwleigh Purchase · 50 marks from Fulk de Ferrariis & Lucy Foliot (FoF I:543/475)"]
     end
 
+    VXP -->|"Presided 1212 inquest"| W1P
+    W1P --> AV
+    H3 --> DART
+    W1P --> DART
+    W1P --> W2P
     H3 -->|"Appoints Sheriff 1269"| W2P
-    RC1 -->|"Dartmoor Perambulation 1240"| W2P
-    W2P -->|"Crown Forest Commission"| NA
-    W2P -->|"Devon Regional Ties"| HDT
+    W2P -->|"Commercial purchase (NOT 1185 Walle)"| THRO
+    W2P -->|"3 Dec. 1242 Crediton wit. for Bp. Wm. Briwere"| BRW_EXT
     W2P --> W3P
-    W2P -.->|"Disproved Chronology (See Prefatory Note)"| SD
-    W2P -->|"Brewer & Crediton (1242)"| BRW
 ```
 
 ### Era IV: 1366 — Chagford Stannaries & Way Barton Guilds
@@ -119,8 +184,8 @@ graph TD
     end
 
     subgraph Chagford_Cadet_Line["Prouz of Chagford & Way Barton"]
-        WP_C["William le Prouz of Chagford<br/>Holds Manor of Waye / Way Barton"]
-        JP1["John le Prouz of Chagford<br/>1333 Buckfast Commission & 1355 Close Roll"]
+        WP_C["16. William le Prouz of Chagford · Manor of Waye / Way Barton"]
+        JP1["17. John le Prouz of Chagford · 1333 Buckfast, 1341 CPR & 4 Jul. 1355 CCR (w/ Pomeray)"]
     end
 
     subgraph Guild_Trade_Skills["Stone Masons & Stannary Smiths"]
@@ -141,7 +206,7 @@ graph TD
     subgraph North_Devon_Gentry["North Devon Agricultural Alliance"]
         JP2["John Prouz of Chagford (b. c. 1410)"]
         JO["John Orchard of Combe Martin"]
-        WCM["West Challacombe Manor<br/>Grade II* Listed Seat"]
+        WCM["West Challacombe Manor · Grade II* Listed Seat"]
     end
 
     subgraph Escutcheon_Heraldry["Carved Stone Porch Heraldry"]
@@ -155,55 +220,77 @@ graph TD
     WCM --> H2
 ```
 
-### Era VI: 1566–1603 — Tudor/Stuart Dynastic Shifts & Exeter Guilds
+### Era VI: 1559–1621 — Exeter Merchant Adventurers, Richard Prouze & Bishop William Cotton *(Revised — Anachronism Removed)*
 
 ```mermaid
 graph TD
-    subgraph Tudor_Stuart_Monarchy["Protestant & Royal Alliances"]
-        H8["Henry VIII / Anne of Cleves (1540)"]
-        J1["James I / Anne of Denmark (dau. of Frederick II)"]
-        SV["Stephen Vaughan (c. 1502-1549)<br/>Royal Agent in Antwerp"]
+    subgraph Crown_Guild["Elizabethan Crown, Antwerp & Exeter Guild"]
+        SV["Stephen Vaughan (c. 1502–1549) · Royal Agent in Antwerp"]
+        EMA["Exeter Society of Merchant Adventurers · W. Cotton (1873) [Primary]"]
+        ALF_EX["Devon / Exeter Alford Civic & Mercantile Entries [Needs Direct Link Audit]"]
     end
 
-    subgraph Exeter_Municipal_Dynasty["Exeter Civic Oligarchy"]
-        LP["Lawrence Prouse (1480-1548)<br/>1st Sword Bearer of Exeter"]
-        RP_EX["Richard Prouse (1535-1607)<br/>Mayor of Exeter, MP, Merchant Adventurer"]
-        CH["Charles Hill — London Merchant Partner"]
+    subgraph Exeter_Civic["Exeter Civic Oligarchy (1563–1607) [Primary]"]
+        LP["Lawrence Prouse (1480–1548) · Exeter Civic Officer"]
+        RP_EX["Richard Prouze / Prowse (d. Nov. 1607) · Mayor 1578, 1589, 1600 · MP 1584 · Broadhempston Almshouses"]
+        AV["Anne Vaughan Locke (2nd Wife) · Calvinist Translator & Knox Correspondent"]
     end
 
-    subgraph Marital_Alliances["Strategic Marriages"]
-        RV["Richord Vincent (1st Wife)"]
-        AV["Anne Vaughan (2nd Wife, dau. of Stephen Vaughan)"]
-        BW["Brewster Alliance (m. Charles Hill)"]
+    subgraph Exeter_Diocese["Anglican Bishopric & Totnes Archdeaconry (1598–1675) [Primary]"]
+        BWC["Bishop William Cotton of Exeter (1598–1621) · Silverton Residence"]
+        WC2["Ven. William Cotton · Rector of Silverton & Precentor"]
+        EC1["Ven. Edward Cotton (c. 1586 – d. 8 Oct. 1647) · Archdeacon of Totnes & Rector of Shobrooke"]
+        EC2["Ven. Edward Cotton D.D. (1616 – d. 2 Nov. 1675) · Archdeacon of Cornwall & Treasurer of Exeter"]
     end
 
-    SV -->|"Diplomatic & Loan Negotiations"| H8
-    LP --> RP_EX
-    RP_EX -->|"First Marriage"| RV
-    RP_EX -->|"Second Marriage"| AV
     SV --> AV
-    RP_EX -->|"Merchant Trading Partnership"| CH
-    CH -->|"Marries into Brewster Line"| BW
-    J1 -->|"Grants Merchant Charters"| RP_EX
+    LP --> RP_EX
+    RP_EX --> AV
+    RP_EX -->|"Merchant Adventurer & Draper"| EMA
+    ALF_EX -.->|"Regional guild milieu"| EMA
+    RP_EX -.->|"1598–1607 Civic/Puritan overlap (3rd mayoralty 1600)"| BWC
+    BWC --> WC2
+    BWC --> EC1
+    EC1 -->|"Eldest son (died in Exeter, NOT Maryland!)"| EC2
 ```
 
-### Era VII: 1666 — Chesapeake Crossing & The Latitudinal Corridor
+### Era VII: 1618–1696 — Dual-Corridor Colonization: `Brewer/Brewster`, `Prous–Hill` (`1666`) & `Edward Cotton` Firewall *(Revised)*
 
 ```mermaid
 graph TD
-    subgraph Latitudinal_Corridor["Exeter (Devon) -> Talbot (MD) Route"]
-        LC["Interpretive Latitudinal Migration Axis"]
+    subgraph Institutional_Arc["A. Institutional Parallel (Non-Blood) · Virginia Company (1618–1636)"]
+        BRW_TYP["Medieval Briwerre (OFr. bruyère, male line extinct 1233) [Typological Parallel Only]"]
+        JB["John Brewer (d. c. 1635) · Stanley Hundred / VA Burgess & Council [VMHB / Cavaliers]"]
+        EB["Capt. Edward Brewster · Virginia Co. Officer (Kingsbury Court Books) [Primary]"]
+        VA_PR["Early VA Entries: George Prowse (planter) & Richard Alford (age 26, 1624/25 muster)"]
     end
 
-    subgraph Chesapeake_Planter_Enclave["St. Mary's & Talbot County, MD"]
-        EC["Edward Cotton (d. 1653)<br/>St. Mary's County Planter"]
-        GP2["George Prouse II (1642-1696)<br/>Patented Prouse's Park (1664)"]
-        GS1["George Sprouse (fl. 1653)<br/>Labor Bequest in Cotton Will"]
+    subgraph Prous_Hill_Nexus["B. Verified 1666–1668 New London ↔ Maryland Nexus [Primary]"]
+        WB["Elder William Brewster (Mayflower) -> Jonathan Brewster (OE brēowestre)"]
+        RB["Ruth (Brewster) Picket (1631–1677) · wid. John Picket (d. 1667)"]
+        CH["Charles Hill (d. 1684) · New London Town Recorder (1670–84) & Merchant"]
+        RPR["Robert Prous / Prouse · New England / Charles Co. MD Merchant"]
+        GUIFT["'The Guift' (300 ac., Chingamuckson, Charles Co. MD) · 19 Apr. 1666 from George Thompson"]
     end
 
-    LC --> GP2
-    EC -->|"1653 Will Bequeaths Labor & Calf"| GS1
-    GS1 --> GP2
+    subgraph Cotton_Talbot["C. 1653 Edward Cotton Firewall & Talbot Co. MD [Control]"]
+        TOT_FW["HOMONYM FIREWALL: Totnes Archdeacon (d. 1647) & Exeter D.D. (d. 1675) ≠ MD Testator"]
+        EC_MD["Edward Cotten (d. Apr. 1653) · Newtowne, St. Mary's Co. · Catholic School Will (Lib. 1 fo. 50/46)"]
+        GP_53["Legatee: George Prouse [verify Prouse vs. Sprouse on MSA scan]"]
+        GP_TAL["Talbot Co.: George Prouse · 'Prouse's Park' (Eastern Shore)"]
+        MA["Mary Alford (m. George Prouse; John & Mathias Alford) [Verify Devon link]"]
+    end
+
+    BRW_TYP -.->|"Institutional model ONLY (no bloodline)"| JB
+    BRW_TYP -.->|"Distinct etymology (NOT Briwerre)"| WB
+    WB --> RB
+    CH -->|"Married July 1668 (Caulkins, New London)"| RB
+    CH -->|"19 Apr. 1666 joint deed (Arch. MD 60:18–20; 53:542)"| GUIFT
+    RPR -->|"Co-grantee + Hill's Letter of Attorney"| GUIFT
+    TOT_FW -.->|"No primary link (Catholic MD vs. Anglican Devon)"| EC_MD
+    EC_MD -->|"Will signed 4 Apr. 1653; proved 22 Apr. 1653"| GP_53
+    GP_53 -.->|"Verify identity before conflating"| GP_TAL
+    MA -.->|"Talbot Co. (verify probate bond)"| GP_TAL
 ```
 
 ### Era VIII: 1766–1776 — Transit of Venus, Locke, & Maryland Independence
@@ -212,7 +299,7 @@ graph TD
 graph TD
     subgraph Global_Enlightenment["1769 Transit of Venus Scientific Network"]
         BF["Benjamin Franklin — Philadelphia Observatory"]
-        JE["John Ewing — Letter (4 Jan 1770)"]
+        JE["John Ewing — Letter (4 Jan. 1770)"]
         TC["Thomas Coombs Sr. & Thomas Coombs Jr."]
     end
 
@@ -238,13 +325,13 @@ graph TD
 ```mermaid
 graph TD
     subgraph Illinois_Militia_Politics["Illinois Frontier & Congressional Circle"]
-        AL["Captain Abraham Lincoln<br/>4th Regt IL Mounted Volunteers"]
-        TLH["Thomas Langrell Harris (1816-1858)<br/>US Congressman & Lincoln Associate"]
+        AL["Captain Abraham Lincoln · 4th Regt IL Mounted Volunteers"]
+        TLH["Thomas Langrell Harris (1816–1858) · US Congressman & Lincoln Associate"]
     end
 
     subgraph Sprouse_Hill_Kinship["Sprouse - Hill - Coombs Kinship Loop"]
-        GS_REV["George Sprouse (1757-1845)<br/>m. Margaret Appleton (Glover Press Line)"]
-        WTS1["William T. Sprouse (1802-1880)<br/>m. Martha Coombs (Transit of Venus Line)"]
+        GS_REV["George Sprouse (1757–1845) · m. Margaret Appleton (Glover Press Line)"]
+        WTS1["William T. Sprouse (1802–1880) · m. Martha Coombs (Transit of Venus Line)"]
         GFS["George F. Sprouse (b. c. 1835)"]
         EH_OH["Elizabeth Hill (born in Ohio)"]
         SH["Squire Hill (Brother of Elizabeth, 1880 Census)"]
@@ -252,7 +339,7 @@ graph TD
 
     subgraph Frontier_Technological_Assets["Guild Mechanics, Patents & Surveying"]
         OP["Occidental Plow Patent #0006179 / #1293 (1839)"]
-        SPP["Petersburg Plat Survey (April 1840)<br/>Chain-men: Robert Sprouse & John Arnold"]
+        SPP["Petersburg Plat Survey (April 1840) · Chain-men: Robert Sprouse & John Arnold"]
     end
 
     GS_REV --> WTS1
@@ -267,39 +354,62 @@ graph TD
 
 ---
 
-## Episode 1: The Cross-Channel Shield & Papal Geopolitics (1066–1204)
+## Episode 0: Ducal Normandy, `Britavilla` & The Architecture of Lessay (≤ 996–1056) *(New)*
 
-### Historical & Geopolitical Synthesis
+Before the first ship sailed from Normandy in `1066`, the Cotentin network of `La Haye-du-Puits` and `Pirou` took shape directly within the orbit of the **Ducal House of Normandy**:
 
-The emergence of the senior **de Préaux (`de Pratellis`)** and **de Pirou** families during the eleventh and twelfth centuries occurred within a precise Papal geopolitical framework. When William the Conqueror launched the invasion of England in 1066, he did so under the **consecrated Papal Banner (*Vexillum Sancti Petri*)** sent by Pope Alexander II at the instigation of Archdeacon Hildebrand (later Pope Gregory VII). Simultaneously, under the Treaty of Melfi (1059), Pope Nicholas II invested Robert Guiscard and Roger I of Hauteville in Southern Italy and Sicily.
+1. **Late-10th-Century Dower of Duchess Gunnor (`≤ 996`):** Duke **Richard I (`r. 942–996`)** granted the allods of **`Britavilla`** (**Bretteville-sur-Odon**, Calvados, west of Caen) and **`Domjean`** (*`donnum Johannem`*, Manche) as dower (*dotalitium*) to his wife **Duchess Gunnor (`Gonnor`)**. Following Richard's death (`996`), Gunnor donated both estates to the **Abbey of Mont-Saint-Michel** (*c.* `1015`, Abbot Hildebert I `1009–1017`: *CDF* No. `703`, pp. `249–280`; Fauroux *RADN* No. `17`; illuminated on **Avranches BM MS 210**, fols. `23v–25r`).
+2. **Duke Richard II's Confirmation (`c. 1022–1026`):** Their son **Duke Richard II** formally confirmed his mother's gift of `Britavilla` (*CDF* No. `702`; *RADN* No. `49`). Its 13th-century monastic manorial estate—the ***Ferme de la Baronnerie*** (*Domaine de la Baronnie*)—still stands in Bretteville-sur-Odon (**Base Mérimée `PA00111825`**, *inscrit* `26 Apr. 1990`, *classé* `15 Mar. 1993`). *(In `1172`, Mont-Saint-Michel's Odon & Verson barony owed knight service through ~20 collective vavasseurs; Mont-Saint-Michel also held major Devon alien estates including `Otterton Priory`, `Sidmouth`, and `Yarcombe`.)*
+3. **Lessay Abbey & the `1398` Ducal Kinship Finding (`c. 1056–1098`):** Inspecting the 11th-century foundation muniments of **Abbaye Sainte-Trinité de Lessay** (**`PA00110438`**, pioneered early stone rib vaults `c. 1064–1098`), the Parlement de Paris recorded in `1398` that Lessay founder **`Turstin Haldup`** married **`Emma / Anna`**, daughter of **Duke Richard II & Judith of Brittany**—making Duchess Gunnor her paternal grandmother. Four independent 11th/12th-century records corroborate the link (`consanguineo eius`, *`Eudo genus regum`*, `RRAN` II:1441, `RADN` `167`), with the honest caveat that *Gesta Normannorum Ducum* (`GND` V.13/VIII.36) is silent on the marriage.
+
+---
+
+## Episode 1: The Cross-Channel Shield, `Britavilla` & Royal Stewards (1066–1204) *(Revised)*
+
+When William the Conqueror sailed in `1066` under the consecrated **Papal Banner (*Vexillum Sancti Petri*)** sent by Pope Alexander II, the Cotentin stewards moved directly into the Anglo-Norman royal household—distinct from Upper Norman **`de Préaux`** and **`Eudo Dapifer` (`Eudo de Rie`, `d. 1120`)**, who served beside them as royal peers:
 
 ![Papal Banner & Norman Conquest](./bonus_plates/papal_norman_banner_1785432722219.jpg)
 *Figure 1: Consecrated Papal Banner (Vexillum Sancti Petri) and Norman Keep Construction (reconstructive illustration).*
 
-1. **Eudo de Préaux (`Eudo Dapifer`, d. 1120):** Son of Hubert de Rie (Val-ès-Dunes 1047); Royal Seneschal to William I, William Rufus, and Henry I; builder of **Colchester Castle keep** over the Roman Temple of Claudius and founder with **Rohais de Clare** of St. John's Abbey, Colchester (1096). *(Distinct Upper Norman family from Cotentin `de Pirou`.)*
-2. **William de Pirou (`fl. 1110–1123`):** Lord of Château de Pirou in the Cotentin peninsula and Royal Steward (*dapifer*) to Henry I. Witnessed the `1113` Savigny Abbey charter (*CDF* 792). Named by Orderic Vitalis on the `1120` White Ship casualty list, yet a `Willielmus Pirou, dapifer` attested Henry I's `1122–23` acts (*RRAN* II:1339, 1391).
-3. **Robert de Pirou (`c. 1100–aft. 1172`):** Held custody of **Gisors** border fortress (`1160–61`, Hoveden I:215–218) and Warminster / Kilve holdings.
-4. **Peter de Préaux (`d. 1212`) & John de Préaux:** Warden of the Channel Islands (`1200`), defender of Rouen (`1204`), married **Mary de Vernon**, daughter of the 5th Earl of Devon; brother John retained continental Préaux under Philip Augustus.
+1. **Robert de la Haye (`fl. 1080–1135`) & William de Pirou (`fl. 1108–1123`):** Royal *dapiferi* under Henry I. `Robert de la Haye` held paramount suzerainty over `Château de Pirou` (*CDF* `922–923`), founded Boxgrove Priory (`1105`), and acquired `7` Lincolnshire manors via `Muriel`; `William de Pirou` attested `1113` Savigny (*CDF* `792`), `1122` Dunstable (*RRAN* II:1339), and `15 Apr. 1123` Exeter/St. Probus (*RRAN* II:1391) beside `Pomeroy`, `Guy de Nonant`, and `Bohun` *(White Ship `1120` discrepancy with Orderic Vitalis noted)*.
+2. **Parallel Household Houses (Distinct Lineages):** **`Eudo Dapifer` (`Eudo de Rie`, `d. 1120`)**, son of Hubert de Rie (Val-ès-Dunes `1047`), built Colchester Castle and married Rohais de Clare; later, **`Peter de Préaux` (`d. 1212`)** held the Channel Islands (`1200`) and married `Mary de Vernon`, daughter of the 5th Earl of Devon.
+3. **Byzantine Bezants, Templar Custody & Crusaders (`1158–1200`):** `Robert de Pirou` held custody of **Gisors** (`1160–61`); `Sim̃ de Gedelega` paid `20s.` for **`12 Bizanciis`** (`5 Hen II`, `1158–59`, sole gold-bezant settlement on that Pipe Roll); in `1185` `Roger de Nonant` granted `8s.` in `Clistone` mill to the Templars (while `Samson Foliot`'s unlocated `3s.` `Walle` rent was held by **`Ricardus presbiter`**, *Lees* `p. 60`); and Baron Brewer's **Torre Abbey Cartulary (`TNA E 164/19`)** records *both* `Leticia de Pirro` (`fols. 64b–65`) and `Osberto Probo`, brother `Michael`, and **Crusader third brother `Will̃s`** (*`"ad Ierusalem profectus est"`*, `fo. 96`).
+4. **The 70-Year `Britavilla ↔ Probo` Lock (`1133 → 1204`) & Toponym Firewall:** `#3 Wido de Britavilla` attested Totnes Priory Deed V (`1133–38`, Watkin I:28, 32) six slots above **`#9 Richardus probo`**; in `1166` `Vidua de Britaville` held `5` South Hams Totnes fees (*Red Book* I:257–258); in `1187` `Sylvester de Brittevilla` attested in the Lessay/Boxgrove St. John cluster (*CDF* `928–929`); and on **`11 Dec. 1204`** (`TNA C 60/2 m. 8d` / *Rot. Obl.* p. `274`), **`Guido de Brettevill̃` (`20m.`)** co-pledged beside **`Adā Pb'` (`Adam Probus`, `5m.`)** under Co-Sheriffs **William Brewer** (Devon) and **William de Montagu** (Somerset). See **[Interactive Figure 6](#tool=britavilla)** for the strict toponym firewall separating `Bretteville-sur-Odon` (`PA00111825`) from `Bretteville-sur-Ay` (Manche).
 
 ---
 
-## Episode 2: The 1204 Partition, Gidleigh Seisin, & The King of the Romans (1204–1316)
+## Episode 2: The 1204 Partition, `Brewer`'s Administrative Model & Gidleigh Keep (1199–1316) *(Revised)*
 
-Following King John's surrender of England and Ireland to Pope Innocent III in May 1213 as Papal fiefs, his son **Richard, 1st Earl of Cornwall (1209–1272)** was elected **King of the Romans (*Rex Romanorum*)** in 1256 and crowned at Aachen Cathedral on May 17, 1257—two years before Henry III signed the **Treaty of Paris (1259)** renouncing mainland Normandy.
+Following the loss of Normandy (`1204`) and King John's submission to Pope Innocent III (`1213`), his son **Richard, 1st Earl of Cornwall (1209–1272)** was elected **King of the Romans (*Rex Romanorum*)** in `1256` and crowned at Aachen on `17 May 1257`—two years before the **Treaty of Paris (`1259`)** renounced mainland Normandy.
 
 ![Coronation of Richard of Cornwall](./bonus_plates/richard_cornwall_coronation_1785432733472.jpg)
 *Figure 2: Coronation of Richard, 1st Earl of Cornwall, as King of the Romans at Aachen, 1257 (reconstructive illustration).*
 
-In Devonshire, **Sir William I le Prouz** led the `1240` Dartmoor Perambulation for Earl Richard and served on the `1234` Crown Forest Commission alongside `Nicholaus Avenel`; his son **Sir William II le Pruz (d. 1270)** served as High Sheriff of Devon (`1269`) and purchased Throwleigh from `Fulk de Ferrariis` & `Lucy [Foliot]` (`1254`); and **Sir William III le Prouz (1245–1316)** constructed the standing granite fortified manor keep at Gidleigh (`c. 1300`).
+- **The Norman–Plantagenet `Brewer` Administrative Archetype (`1175–1244`):** Rather than a blood ancestor of colonial `Brewster`s, **Baron William Brewer (`d. 1226`)**—together with his nephew **Bishop William Briwere of Exeter (`d. 1244`)**—models the **curial frontier administrator**: simultaneously acquiring `Chedzoy` from `William` & `Richard de Pirou` (`TNA DL 25/199–202`, sealing `DE·PIROV` / `DEPIROIO`), licensing **Bridgwater Castle** & port borough (`1200`), taking over the Somerset/Dorset shrievalty from `William de Montagu` (`3 Dec. 1207`, *RLC* I:97), founding *Torre Abbey* (`1196`), and sitting across royal charters with Lincolnshire's `de la Haye` heir (`Gerard de Camville`) and `Robert de Vieuxpont` (who bequeathed `Temple Wycombe` to the Templars in `1227`). When Baron William's son died `s.p.` (`1232/33`), the male line ended and five co-heiresses partitioned the barony—illustrating why post-1066 administrative lineages must be traced *institutionally*, not assumed intact by surname across four centuries.
+- **Devonshire Capital Preservation (`1212–1316`):** **`Sir William I le Prouz`** (`1212` *BoF* I:98, `72s. 1d.`) served on the `1234` Crown Forest Commission beside `de Pirou` Kilve co-heir `Nicholaus Avenel` and led the `1240` Dartmoor Perambulation; **`Sir William II le Pruz` (`d. 1270`)** attested `3 Dec. 1242` at Crediton for Bishop Briwere, **purchased Throwleigh** from `Fulk de Ferrariis` & `Lucy [Foliot]` for **`50 marks` of silver** (`10 May 1254`, *Devon FoF* I `543/475` — distinct from `1185` `Walle`!), and served as High Sheriff of Devon (`1269`); and **`Sir William III le Prouz` (`1245–1316`)** built the standing granite fortified manor keep at **Gidleigh (`c. 1300`)**.
 
 ---
 
-## Episode 3: Lockean Revolutionary Philosophy & Maryland Statecraft (1316–1776)
+## Episode 3: Exeter Merchant Adventurers, Colonization Audit & Lockean Statecraft (1559–1776) *(Revised)*
 
-In the *First Treatise of Government* (`1689`), **John Locke** dismantled Sir Robert Filmer's *Patriarcha* (`1680`) and "Adam's Title to Sovereignty," grounding constitutional government in the consent of the governed. In June 1776, Maryland executed a legalistic transition of sovereignty when last Royal Governor **Sir Robert Eden** yielded authority to **Thomas Johnson** (1st elected Governor of Maryland), whose kinsman **Tilghman Johnson** later administered the Talbot/Caroline County Sprouse estate (*FamilySearch `3Q9M-CS7Q-378C`*).
+Between the Tudor chartering of Exeter's overseas guild and the Chesapeake land patents of the 1660s, four distinct strands of primary records intersect—and **must be evaluated separately** so genuine links stand clean of homonym errors:
 
 ![Stephen Vaughan & Richard Prouse](./bonus_plates/stephen_vaughan_tudor_1785432743259.jpg)
 *Figure 3: Royal Agent Stephen Vaughan and Richard Prouse, Mayor of Exeter (reconstructive illustration).*
+
+### 3.1 Forensic Evaluation Matrix: Tudor Exeter → Colonization of the Americas (`1559–1696`)
+
+| Cluster / Claim | Status | Exact Verified Primary Evidence | Strict Boundary / What Requires Further Audit |
+| :--- | :--- | :--- | :--- |
+| **`Richard Prouze / Prowse` (`d. Nov. 1607`) & Exeter Guild** | **Verified** | Prominent Puritan draper, Exeter Merchant Adventurer (W. Cotton, *An Elizabethan Guild of the City of Exeter*, `1873`), 3× **Mayor of Exeter** (`1578, 1589, 1600`), **MP (`1584`)**; m. 2nd Calvinist translator **Anne Vaughan Locke** (dau. of Antwerp royal agent Stephen Vaughan); will endowed **Broadhempston almshouses** (`exeter.ac.uk`). | Exact PCC piece `PROB 11/110` flagged pending direct TNA Discovery inspection. Earlier draft's pairing of `Richard Prouse (d. 1607)` directly with `Charles Hill (d. 1684)` was a **60-year anachronism** (corrected below). |
+| **Bishop `William Cotton` of Exeter (`1598–1621`)** | **Verified Overlap** | Bishop of Exeter (`1598–1621`, residing at Silverton); overlapped **`Richard Prouze`'s third mayoralty (`1600`)**. Note the **confessional contrast**: Bishop Cotton actively confronted Exeter Puritans (`1598–1607`). | Civic–episcopal proximity in Exeter only — zero known marital or mercantile partnership between Bishop Cotton and `Richard Prouze`. |
+| **Post-1066 `Briwerre / Brewer` → Colonial `Brewer` & `Brewster`** | **Institutional Parallel (Not Blood)** | Colonial Virginia preserves **`Capt. Edward Brewster`** (De La Warr officer, Kingsbury *Records of the Virginia Company*) and **`John Brewer`** (`d. c. 1635`, *Stanley Hundred*, VA Burgess & Council, *VMHB* / *Cavaliers and Pioneers*); Plymouth preserves **Elder `William Brewster`**. | Baron `William Briwerre`'s male line died out in **`1232/33`**. Surname **`Briwerre`** (OFr. *bruyère*, *"heath"*) ≠ **`Brewster`** (OE *brēowestre*, *"brewer"*). Connection is **typological** (royal-charter/port-town colonization), not bloodline. |
+| **`Robert Prous / Prouse` + `Charles Hill` + `Ruth Brewster` (`1666–1668`)** | **PRIMARY-PROVED** | On **`19 April 1666`**, `George Thompson` of Charles Co., MD conveyed **300 acres (`"The Guift"` at `Chingamuckson`)** to **`Charles Hill` & `Robert Prous` (`Prouse / Prowse`)**, **"New England Merchants"** (***Archives of Maryland*, Vol. 60, pp. `18–20`; Vol. 53, p. `542`**), plus `"Charles Hills letter of Attorney to Robert Prouse"`. In **July 1668**, `Charles Hill` (New London Town Recorder `1670–84`) married **`Ruth (Brewster) Picket`**, dau. of `Jonathan Brewster` & granddaughter of Mayflower Elder `William Brewster` (Caulkins, *History of New London*). | Proves an extraordinary **direct New England ↔ Chesapeake commercial partnership** linking `Robert Prous` to the husband of a Mayflower `Brewster` granddaughter! Does *not* prove `Robert Prous`'s exact Devon parentage or `George Hill`'s PCC ref `PROB 11/220` (quarantined pending TNA Discovery check). |
+| **`Edward Cotton` (`d. Apr. 1653`, MD) ↔ `Totnes` / `Exeter` Cottons** | **HOMONYM DISPROVED** | **`Edward Cotten`** of Newtowne, St. Mary's Co., MD (`will signed 4 Apr. 1653; proved 22 Apr. 1653`, *Md. Cal. Wills* Vol. I) was a **Roman Catholic planter** appointing Catholic executors `Thomas Matthews` & `Ralph Crouch` to endow **Newtowne's early Catholic school**, naming legatee **`George Prouse`**. | **NOT** `Ven. Edward Cotton`, **Archdeacon of Totnes** (`c. 1586 – d. 8 Oct. 1647`, sequestered Anglican Rector of Shobrooke) and **NOT** his eldest son **`Ven. Edward Cotton D.D.`** (`1616 – d. 2 Nov. 1675`, Archdeacon of Cornwall & Treasurer of Exeter, buried in Exeter Cathedral). Also verify `Liber 1 fo. 46` vs. `fo. 50` and manuscript `Prouse` vs. `Sprouse` directly on the MSA scan. |
+| **Early VA/MD `Prowse` & `Alford` Links (`1624–1696`)** | **Partial / Open Audit** | Early Virginia lists **`George Prowse`** (*VMHB* Council minutes) and **`Richard Alford`** (`age 26`, `1624/25` James City muster, Hotten). Eastern Shore MD records **`Prouse's Park`** (`George Prouse`) and Provincial Court commissioner **`John Alford`** (`msa.maryland.gov`). | `Mary Alford` (`m. George Prouse`, `1696` Talbot Co. estate security w/ `John` & `Mathias Alford`) and any exact bloodline back to **Exeter / Totnes `Alford`** merchants remain **open pending direct MSA Talbot probate & Exeter Guild ocular scans**. |
+
+### 3.2 Lockean Revolutionary Transition (`1689–1776`)
+In the *First Treatise of Government* (`1689`), **John Locke** dismantled Sir Robert Filmer's *Patriarcha* (`1680`) and "Adam's Title to Sovereignty," grounding constitutional authority in consent of the governed. In June 1776, Maryland executed a legalistic transition when last Royal Governor **Sir Robert Eden** yielded power to **Thomas Johnson** (1st elected Governor of Maryland), whose kinsman **Tilghman Johnson** later administered the Talbot/Caroline County Sprouse estate (*FamilySearch `3Q9M-CS7Q-378C`*).
 
 ---
 
@@ -312,15 +422,19 @@ In an official letter from astronomer **John Ewing to Benjamin Franklin** dated 
 
 ---
 
-## Selected Bibliography (Bonus Synthesis)
-1. **Savigny Charter (1113):** *CDF* No. 792; *RRAN* II:1015.
-2. **Henry I Royal Charters (`1122–1123`):** *RRAN* II Nos. 1339 & 1391.
-3. **Locke, John (1689):** *Two Treatises of Government*.
-4. **Close Rolls (`1234`):** 18 Henry III, m. 8 (`Willelmus le Pruz` & `Nicholaus Avenel`).
-5. **Edward Cotton Will (`1653`):** St. Mary's County Wills, Liber 1, fo. 46, Maryland State Archives.
-6. **Ewing to Franklin Letter (`4 Jan. 1770`):** National Archives *Founders Online* (`Thomas Coombs Sr. & Jr.`).
-7. **Black Hawk War Muster Rolls (`1832`):** National Archives (`William T. Sprouse` in Capt. A. Lincoln's Co.).
-8. **USPTO Patent (`1839`):** Occidental Plow (`#1293` / `#0006179`).
-9. **Petersburg Survey Plat (`Apr. 1840`):** FamilySearch `3Q9M-C3QY-L9C3-P` (`Robert Sprouse`, `John Arnold`).
-10. **Talbot Estate Administration:** FamilySearch `3Q9M-CS7Q-378C` (`Tilghman Johnson`).
-11. **1880 U.S. Census:** Household of `George F. Sprouse` & `Elizabeth Hill` (`Squire Hill`).
+## Selected Bibliography (Revised Edition 2.0)
+
+### Medieval Ducal & Anglo-Norman Primary Sources (`≤ 996–1355`)
+1. **Duchess Gunnor & Duke Richard II `Britavilla` Charters (`c. 1015–1026`):** Round, *CDF* Nos. `702–703` (pp. `249–280`, BHO); Fauroux, *RADN* Nos. `17` & `49` (1961); **Avranches BM MS 210**, fols. `23v–25r` (ed. Keats-Rohan, 2006); French Base Mérimée **`PA00111825`** (*Ferme de la Baronnerie*).
+2. **Lessay Abbey & Ducal Kinship (`c. 1056–1398`):** *CDF* Nos. `919–923`, `928–929` (pp. `331–332`, `Sylvester de Brittevilla`), `1432` (`1074` Suhard); Fauroux *RADN* No. `167`; Base Mérimée **`PA00110438`**; `1398` Parlement de Paris *Arrêt*.
+3. **Cotentin & Royal Stewards (`1091–1131`):** *CDF* No. `659` (`1091` Bigot at Pirou); *CDF* No. `792` (`1113` Savigny); *RRAN* II Nos. `1339`, `1391`, `1441`, `1584`, `1693`.
+4. **Totnes, Templar, Torre & Plympton Rolls (`1133–1254`):** Watkin, *Totnes Priory* Vol. I, pp. `28, 32`; *Red Book* I:257–258, 396; *PRS* 1 (`5 Hen II`, `12 Bizanciis`); Lees, *Records of the Templars in England* (`1935`), pp. `60, 62`; `TNA E 164/19` fols. `64b–65, 96` (Torre Cartulary); `TNA DL 25/199–202` (Chedzoy seals); `TNA C 60/2 m. 8d` (*Rot. Obl.* pp. `235–236, 274`, `11 Dec. 1204`); *Close Rolls* II:576, 578 (`1234`); *Devon FoF* I Nos. `345`, `543/475` (`1238, 1254` Throwleigh).
+
+### Early Modern, Colonization & American Primary Sources (`1559–1880`)
+5. **Exeter Guild & Clerical Records (`1559–1675`):** William Cotton, *An Elizabethan Guild of the City of Exeter* (1873, Archive.org); `exeter.ac.uk` (`Richard Prouze`, Broadhempston almshouses); Walker's *Sufferings of the Clergy* (`Ven. Edward Cotton`, d. 1647); Exeter Cathedral & Oxford registers (`Ven. Edward Cotton D.D.`, d. 1675).
+6. **Virginia Company & Early Musters (`1618–1625`):** Susan Myra Kingsbury, *The Records of the Virginia Company of London* (`Capt. Edward Brewster`); *Virginia Magazine of History and Biography* (`John Brewer`, `George Prowse`); Hotten, *Original Lists of Persons of Quality* (`Richard Alford`, `1624/25`).
+7. **Maryland–New London `Prous / Hill / Brewster` Records (`1666–1668`):** ***Archives of Maryland*, Vol. 60, pp. `18–20`** & **Vol. 53, p. `542`** (`msa.maryland.gov` — `19 Apr. 1666`, `"The Guift"` at `Chingamuckson`); Frances Manwaring Caulkins, *History of New London, Connecticut* (`Charles Hill` m. `Ruth [Brewster] Picket`, July `1668`).
+8. **Edward Cotton Will (`1653`):** Jane Baldwin Cotton, *The Maryland Calendar of Wills*, Vol. I (`4 / 22 Apr. 1653`, Newtowne, St. Mary's Co., MD — `Liber 1`, folio `50` / p. `46`, audit pending on original MSA image).
+9. **Locke, John (`1689`):** *Two Treatises of Government*.
+10. **Ewing to Franklin Letter (`4 Jan. 1770`):** National Archives *Founders Online* (`Thomas Coombs Sr. & Jr.`).
+11. **U.S. Frontier & Census Records (`1832–1880`):** Black Hawk War Muster Rolls (`1832`); USPTO Patent (`1839`, `#1293` / `#0006179`); Petersburg Survey Plat (`Apr. 1840`, FamilySearch `3Q9M-C3QY-L9C3-P`); Talbot Estate Administration (`3Q9M-CS7Q-378C`); `1880` U.S. Census (`George F. Sprouse`, `Elizabeth Hill`, `Squire Hill`).

@@ -60,8 +60,8 @@ graph LR
 
 ```mermaid
 graph TD
-    Briewer["13th C. Briewer / Brewer Orbit<br/>(See Main Monograph Audit Note)"] -.->|"Interpretive Hypothesis"| Merchant["16th C. London Merchant Alliance<br/>(Robert Prouse & Charles Hill)"]
-    Merchant --> Brewster["Charles Hill m. Brewster"]
+    Briewer["13th C. Briwerre / Brewer Orbit (male line extinct 1232/33 · OFr. bruyère)"] -.->|"Institutional Parallel Only (NOT blood)"| Merchant["17th C. New London ↔ MD Alliance (19 Apr. 1666: Robert Prous & Charles Hill, Arch. MD 60:18–20)"]
+    Merchant -->|"July 1668 (Caulkins)"| Brewster["Charles Hill m. Ruth (Brewster) Picket (granddau. Elder Wm. Brewster · OE brēowestre)"]
     Brewster --> Appleton["Brewster / Hill -> Appleton"]
     Appleton --> Sprouse["Margaret Appleton m. George Sprouse (1757-1845)"]
     Sprouse --> Frontier["George F. Sprouse m. Elizabeth Hill (Ohio)<br/>1880 U.S. Census: Squire Hill in Household"]
