@@ -32,6 +32,7 @@ Retained intact inside the collapsible Supplementary Appendix on `index.html`:
 * **App. D:** [`common_command_network_visualizer.html`](./visualizers/common_command_network_visualizer.html) — Common Command Architecture (`1056–1355`).
 * **App. E:** [`lineage_halo_graphic_visualizer.html`](./visualizers/lineage_halo_graphic_visualizer.html) — Concentric Halo-Graphic Lineage Diagram.
 * **App. F:** [`vr_holographic_probus_auxiliary_presentation.html`](./visualizers/vr_holographic_probus_auxiliary_presentation.html) — 6-Act Narrative Synthesis Presentation.
+* **GIS / Google Earth Export:** [`Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.0.kml`](./Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.0.kml) — Primary-audited spatial KML (`v3.0.0`, `≤ 996–1880`): `8` top-level layers (`7` tiered site folders + `28` geodesic arcs), individual property coordinates per holder, per-person property portfolios, `<ExtendedData>` attributes, and negative-control homonym firewalls.
 
 ### Bonus Read — Interpretive Long-Arc Essays (`≤ 996–1880`, Non-Peer-Review Companion)
 Held strictly separate from the ocularly audited `1056–1355` monograph (each prefaced with explicit archival errata and homonym firewalls):
