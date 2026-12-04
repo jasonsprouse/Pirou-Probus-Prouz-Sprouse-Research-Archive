@@ -82,8 +82,14 @@
     #map {
       width: 100%;
       height: 100%;
-      min-height: 540px;
+      min-height: 500px;
       background: var(--map-bg);
+    }
+    .tile-archival-light {
+      filter: sepia(0.26) saturate(0.58) brightness(1.04) contrast(0.93);
+    }
+    .tile-archival-dark {
+      filter: invert(1) hue-rotate(180deg) brightness(0.84) contrast(0.95) saturate(0.38);
     }
     .kml-pin-icon {
       background: transparent;
@@ -209,7 +215,7 @@
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-2.5 items-stretch">
 
       <!-- Left Explorer Sidebar (Layers + Person/Property Tree) -->
-      <aside class="panel rounded-lg lg:col-span-3 flex flex-col overflow-hidden" style="height: 600px;">
+      <aside class="panel rounded-lg lg:col-span-3 flex flex-col overflow-hidden" style="height: 550px;">
         <div class="p-2.5 border-b space-y-2" style="border-color: var(--rule);">
           <input id="search-box" type="text" placeholder="Search person, manor, call no.…"
                  class="w-full px-2.5 py-1.5 rounded text-xs font-sans focus:outline-none"
@@ -238,7 +244,7 @@
       </aside>
 
       <!-- Center Map Canvas -->
-      <div class="panel rounded-lg lg:col-span-6 relative overflow-hidden" style="height: 600px;">
+      <div class="panel rounded-lg lg:col-span-6 relative overflow-hidden" style="height: 550px;">
         <div id="map"></div>
         <!-- Compact Floating Legend Pill -->
         <div id="map-status" class="font-mono-ref text-[10px] px-2.5 py-1 rounded shadow pointer-events-none"
@@ -255,7 +261,7 @@
       </div>
 
       <!-- Right Archival Holding Inspector -->
-      <aside class="panel rounded-lg lg:col-span-3 flex flex-col overflow-hidden" style="height: 600px;">
+      <aside class="panel rounded-lg lg:col-span-3 flex flex-col overflow-hidden" style="height: 550px;">
         <div class="px-3 py-2 border-b flex items-center justify-between" style="border-color: var(--rule); background: var(--surface-alt);">
           <span class="font-mono-ref text-[10px] uppercase tracking-wider font-bold" style="color: var(--navy);">Archival Holding Inspector</span>
           <span id="insp-idx" class="font-mono-ref text-[10px]" style="color: var(--ink-muted);">Click a pin</span>
@@ -393,7 +399,7 @@
   function updateBasemap() {
     if (!map) return;
     if (activeTileLayer) map.removeLayer(activeTileLayer);
-    let url, attr, maxZ = 18;
+    let url, attr, maxZ = 18, cls = '';
     if (basemapMode === 'osm') {
       url = 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png';
       attr = '&copy; OpenStreetMap contributors';
@@ -402,13 +408,15 @@
       attr = 'Tiles &copy; Esri';
       maxZ = 17;
     } else if (currentTheme === 'light') {
-      url = 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png';
-      attr = '&copy; OpenStreetMap &copy; CARTO';
+      url = 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png';
+      attr = '&copy; OpenStreetMap contributors · Archival Vellum plate';
+      cls = 'tile-archival-light';
     } else {
-      url = 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png';
-      attr = '&copy; OpenStreetMap &copy; CARTO';
+      url = 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png';
+      attr = '&copy; OpenStreetMap contributors · Night Study plate';
+      cls = 'tile-archival-dark';
     }
-    activeTileLayer = L.tileLayer(url, { attribution: attr, maxZoom: maxZ }).addTo(map);
+    activeTileLayer = L.tileLayer(url, { attribution: attr, maxZoom: maxZ, className: cls }).addTo(map);
   }
 
   // State
@@ -703,6 +711,7 @@
       : '';
 
     const body = document.getElementById('inspector-body');
+    body.scrollTop = 0;
     body.innerHTML = `
       <div class="space-y-2.5">
         <div>
