@@ -3,6 +3,8 @@
 > [!WARNING]
 > **Editorial & Peer-Review Notice (Non-Peer-Review Interpretive Companion):** This thematic essay (`1066–1880`) is provided as a **Bonus Read** separate from the ocularly audited **Tier 1 Primary Monograph (`1056–1355`, 42 records)**. Readers reviewing primary medieval evidence should consult the main monograph for explicit ocular corrections regarding Upper Norman `de Préaux` vs. Cotentin `de Pirou` / Devon `Probus`, the `1166` William de Tracy *Carta* (`0` Piro fees on scan), the Orderic Vitalis `1120` White Ship casualty discrepancy, `Alice Brewer`, and the distinction between archival tenure evidence and cultural/esoteric interpretation (*Newport Tower*, latitudinal migration axis, `Briewer → Brewster` etymology).
 
+**Spatial Atlas & Primary Cross-Links:** [Fig. 6 — `Britavilla` Attestation Visual](#tool=britavilla) · [Fig. 7 — Interactive Heritage Atlas KML v3.0.1 (`186` pins / `29` arcs)](#tool=kmlatlas) · [Download KML v3.0.1 ↓](./Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.1.kml) · [Bonus Read I (Ed. 2.0 + AOMOL Audit)](#doc=bonus1)
+
 ---
 
 ## Abstract
@@ -54,7 +56,7 @@ graph LR
 1. **Medieval Stone Architecture:** Colchester Castle (`1087`), Château de Pirou, Gidleigh granite keep (`c. 1300`), and West Challacombe Manor (`c. 1450`).
 2. **Stannary Tin Courts:** Anchored at **Waye Barton** in Chagford along the River Teign.
 3. **The 1638 Printing Press Catalyst:** **Elizabeth Harris Glover** (widow of Rev. Josse Glover) brought British North America's first printing press to Massachusetts aboard the *John of London*, marrying **Henry Dunster**, 1st President of Harvard College; her daughter **Priscilla Glover** married **John Appleton** of Ipswich, linking to **Margaret Appleton (1771–c. 1807)**, wife of **George Sprouse (1757–1845)**.
-4. **Frontier Mechanics:** **William T. Sprouse (1802–1880)** served in Captain Abraham Lincoln's 1832 Black Hawk War company and patented the **Occidental Plow (`1839`)**; son **Robert Sprouse** served as chain-man on the April 1840 Petersburg survey plat (*FamilySearch `3Q9M-C3QY-L9C3-P`*).
+4. **Frontier Mechanics:** **William T. Sprouse (1802–1880)** settled **first in Springfield / Sangamon County, Illinois** (`m. 9 Sept. 1830`, enlisted `21 Apr. 1832` in Captain Abraham Lincoln's Black Hawk War company, promoted `2 May 1832` to regimental gunsmith, `1840` Sangamon Co. Census — *Papers of Abraham Lincoln*) before moving to **Petersburg, Menard County** (`1839` county split, `1850` Census, `1853` Warrant `#52182`); patented the **Occidental Plow (`#1293 / #0006179`)**; son **Robert Sprouse** served as chain-man on the April 1840 Petersburg survey plat (*FamilySearch `3Q9M-C3QY-L9C3-P`*).
 
 ### 2.2 The Long-Arc Hill / Brewster / Sprouse Marital Loop (Interpretive Model)
 
