@@ -154,7 +154,7 @@
         </span>
       </div>
       <div class="w-full overflow-x-auto" style="background:var(--svg-canvas)">
-        <svg id="brit-svg" viewBox="0 0 1120 470" class="w-full min-w-[820px] h-auto block" role="img" aria-label="Interactive Evidentiary Architecture of the Britavilla and Bretevilla Attestations (996 to 1204)">
+        <svg id="brit-svg" viewBox="0 0 1220 470" class="w-full min-w-[880px] h-auto block" role="img" aria-label="Interactive Evidentiary Architecture of the Britavilla and Bretevilla Attestations (996 to 1204)">
           <defs>
             <marker id="m-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
               <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--gold)" />
@@ -174,42 +174,43 @@
           </defs>
 
           <!-- Background Column Bands -->
-          <rect x="14"  y="12" width="246" height="444" rx="10" fill="none" stroke="var(--rule)" stroke-dasharray="4 4" />
-          <rect x="280" y="12" width="276" height="444" rx="10" fill="none" stroke="var(--rule)" stroke-dasharray="4 4" />
-          <rect x="576" y="12" width="248" height="444" rx="10" fill="none" stroke="var(--rule)" stroke-dasharray="4 4" />
-          <rect x="844" y="12" width="262" height="444" rx="10" fill="none" stroke="var(--rule)" stroke-dasharray="4 4" />
+          <rect x="12"  y="12" width="240" height="444" rx="10" fill="none" stroke="var(--rule)" stroke-dasharray="4 4" />
+          <rect x="312" y="12" width="276" height="444" rx="10" fill="none" stroke="var(--rule)" stroke-dasharray="4 4" />
+          <rect x="648" y="12" width="244" height="444" rx="10" fill="none" stroke="var(--rule)" stroke-dasharray="4 4" />
+          <rect x="948" y="12" width="260" height="444" rx="10" fill="none" stroke="var(--rule)" stroke-dasharray="4 4" />
 
           <!-- Column Headers -->
-          <g font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="var(--ink-muted)" letter-spacing="0.6">
-            <text x="137" y="32" text-anchor="middle">I. DUCAL NORMANDY (≤ 996–1056)</text>
-            <text x="418" y="32" text-anchor="middle">II. NORMAN HOMONYM FORK (1015–1187)</text>
-            <text x="700" y="32" text-anchor="middle">III. SOUTH DEVON COURT (1133–1166)</text>
-            <text x="975" y="32" text-anchor="middle">IV. 1204 CO-SHRIEVALTY LOCK</text>
+          <g font-family="JetBrains Mono, monospace" font-size="10.2" font-weight="700" fill="var(--ink-muted)" letter-spacing="0.5">
+            <text x="132"  y="32" text-anchor="middle">I. DUCAL NORMANDY (≤ 996–1056)</text>
+            <text x="450"  y="32" text-anchor="middle">II. NORMAN HOMONYM FORK (1015–1187)</text>
+            <text x="770"  y="32" text-anchor="middle">III. SOUTH DEVON COURT (1133–1166)</text>
+            <text x="1078" y="32" text-anchor="middle">IV. 1204 CO-SHRIEVALTY LOCK</text>
           </g>
 
           <!-- Explicit Dashed Toponym Firewall Strip inside Col II -->
           <g id="firewall-band">
-            <rect x="294" y="182" width="248" height="30" rx="6" fill="var(--firewall-bg)" stroke="var(--crimson)" stroke-width="1.3" stroke-dasharray="5 3" />
-            <text x="418" y="195" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.6" font-weight="700" fill="var(--crimson)">
+            <rect x="326" y="182" width="248" height="30" rx="6" fill="var(--firewall-bg)" stroke="var(--crimson)" stroke-width="1.3" stroke-dasharray="5 3" />
+            <text x="450" y="195" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.6" font-weight="700" fill="var(--crimson)">
               TOPONYM FIREWALL · 12+ BRETTEVILLES
             </text>
-            <text x="418" y="206" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.8" fill="var(--ink-muted)">
+            <text x="450" y="206" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.8" fill="var(--ink-muted)">
               No charter assigns Devon Wido/Guido to one parish
             </text>
           </g>
 
           <!-- Subtle 70-year Repeat Span Callout at Bottom of Cols III-IV -->
           <g id="span-callout">
-            <line x1="700" y1="418" x2="975" y2="418" stroke="var(--emerald)" stroke-width="2" stroke-dasharray="4 3" marker-start="url(#m-emerald)" marker-end="url(#m-emerald)" />
-            <rect x="760" y="405" width="155" height="25" rx="12" fill="var(--node-fill)" stroke="var(--emerald)" stroke-width="1.4" />
-            <text x="837" y="421" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.2" font-weight="700" fill="var(--emerald)">
+            <line x1="770" y1="418" x2="1078" y2="418" stroke="var(--emerald)" stroke-width="2" stroke-dasharray="4 3" marker-start="url(#m-emerald)" marker-end="url(#m-emerald)" />
+            <rect x="846" y="405" width="156" height="25" rx="12" fill="var(--node-fill)" stroke="var(--emerald)" stroke-width="1.4" />
+            <text x="924" y="421" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.2" font-weight="700" fill="var(--emerald)">
               70-YR REPEAT · 1133 → 1204
             </text>
           </g>
 
-          <!-- Dynamic Edges & Nodes -->
+          <!-- Dynamic Edges, Nodes, & Top-Layer Edge Label Pills -->
           <g id="svg-edges" fill="none"></g>
           <g id="svg-nodes"></g>
+          <g id="svg-edge-labels"></g>
         </svg>
       </div>
     </section>
@@ -255,11 +256,11 @@
       <!-- Right: 11 Dec. 1204 Plympton Surety Bar Chart -->
       <article class="panel rounded-xl p-4 space-y-2.5">
         <div class="flex items-center justify-between gap-2 border-b pb-2" style="border-color:var(--rule)">
-          <div>
-            <div class="font-mono-ref text-[10px] uppercase tracking-wider font-bold" style="color:var(--emerald)">Parchment II · 11 Dec. 1204</div>
-            <h3 class="font-title text-base font-bold">Plympton Castle Fine Pledges (<em>Rot. Obl.</em> p. 274 · <code>TNA C 60/2 m. 8d</code>)</h3>
+          <div class="min-w-0">
+            <div class="font-mono-ref text-[10px] uppercase tracking-wider font-bold" style="color:var(--emerald)">Parchment II · 11 Dec. 1204 · <code>TNA C 60/2 m. 8d</code></div>
+            <h3 class="font-title text-base font-bold">Plympton Castle Fine Pledges (<em>Rot. Obl.</em> p. 274)</h3>
           </div>
-          <span class="font-mono-ref text-[10px] px-2 py-0.5 rounded panel-alt">9 highlighted of 13</span>
+          <span class="font-mono-ref text-[10px] px-2 py-0.5 rounded panel-alt whitespace-nowrap shrink-0">9 of 13 pledges</span>
         </div>
         <div id="plympton-bars" class="space-y-1.5 font-mono-ref text-[10.5px]"></div>
         <p class="text-[11px] leading-relaxed pt-1" style="color:var(--ink-muted)">
@@ -342,7 +343,7 @@
   const NODES = [
     // Col I — Ducal Normandy
     {
-      id: 'ric1_gunnor', x: 137, y: 92, w: 214, h: 72, col: 'var(--gold)',
+      id: 'ric1_gunnor', x: 132, y: 92, w: 206, h: 72, col: 'var(--gold)',
       modes: ['all', 'ducal'],
       title: 'Duke Richard I & Duchess Gunnor',
       sub: '≤ 996 Dower → c. 1015 Donation\nCDF 703 · RADN 17 · MS 210',
@@ -354,7 +355,7 @@
       limit: 'Proves ducal ownership and monastic transfer of Bretteville-sur-Odon—not descent of an English knightly surname from the ducal abbey.'
     },
     {
-      id: 'ric2', x: 137, y: 205, w: 214, h: 72, col: 'var(--gold)',
+      id: 'ric2', x: 132, y: 205, w: 206, h: 72, col: 'var(--gold)',
       modes: ['all', 'ducal', 'lessay'],
       title: 'Duke Richard II of Normandy',
       sub: 'r. 996–1026 · m. Judith of Brittany\nConfirms Britavilla (CDF 702)',
@@ -366,7 +367,7 @@
       limit: 'Does not name a secular vassal lineage surnamed "de Britavilla" holding Odon as an independent barony.'
     },
     {
-      id: 'haldup', x: 137, y: 332, w: 214, h: 76, col: 'var(--sky)',
+      id: 'haldup', x: 132, y: 332, w: 206, h: 76, col: 'var(--sky)',
       modes: ['all', 'ducal', 'lessay'],
       title: '0a. Turstin Haldup & Emma',
       sub: 'c. 1056 Lessay Abbey (PA00110438)\nOverlords of Château de Pirou',
@@ -380,7 +381,7 @@
 
     // Col II — Norman Homonym Fork
     {
-      id: 'odon', x: 418, y: 112, w: 244, h: 102, col: 'var(--gold)',
+      id: 'odon', x: 450, y: 112, w: 242, h: 102, col: 'var(--gold)',
       modes: ['all', 'ducal'],
       title: 'Bretteville-sur-Odon (Britavilla)',
       sub: 'Calvados · West of Caen\nMont-Saint-Michel Barony\nFerme de la Baronnerie (PA00111825)',
@@ -392,7 +393,7 @@
       limit: 'In 1172, Odon & Verson owed knight service through ~20 collective vavasseurs—not a single Wido barony. 1161 epithet "Bretevilla Sancti Michaelis" (Hippeau 1883) requires direct ocular scan.'
     },
     {
-      id: 'ay', x: 418, y: 268, w: 244, h: 78, col: 'var(--sky)',
+      id: 'ay', x: 450, y: 268, w: 242, h: 78, col: 'var(--sky)',
       modes: ['all', 'ducal', 'lessay'],
       title: 'Bretteville-sur-Ay (Manche)',
       sub: 'Cotentin · Directly across Ay Estuary\nfrom Lessay Abbey & Château de Pirou',
@@ -404,7 +405,7 @@
       limit: 'Neither Loyd (1951) nor Keats-Rohan pins Devon’s Wido/Guido de Britavilla to Bretteville-sur-Ay either; both Odon and Ay remain competing possibilities.'
     },
     {
-      id: 'sylvester', x: 418, y: 382, w: 244, h: 68, col: 'var(--sky)',
+      id: 'sylvester', x: 450, y: 382, w: 242, h: 68, col: 'var(--sky)',
       modes: ['all', 'lessay'],
       title: 'Sylvester de Brittevilla (1187)',
       sub: 'Lessay / Boxgrove · Wm. & Rob. de St. John\n+ 1074 Radulfus Suhard w/ Eudo Haldub',
@@ -418,7 +419,7 @@
 
     // Col III — South Devon Court
     {
-      id: 'deed_v', x: 700, y: 152, w: 214, h: 102, col: 'var(--emerald)',
+      id: 'deed_v', x: 770, y: 152, w: 210, h: 102, col: 'var(--emerald)',
       modes: ['all', 'repeat', 'lessay'],
       title: 'Totnes Priory Deed V (1133–38)',
       sub: '#3 Wido de Britavilla\n+ #9 Richardus probo\n(#1 Bohun · #6/#8 Buzun · #17 Suhard)',
@@ -430,7 +431,7 @@
       limit: 'Contains 0 direct de la Haye, Pirou, Pomeroy, or Brewer witnesses; connects via 5 verified 1–2 hop bridges (H1b).'
     },
     {
-      id: 'carta_1166', x: 700, y: 312, w: 214, h: 86, col: 'var(--emerald)',
+      id: 'carta_1166', x: 770, y: 312, w: 210, h: 86, col: 'var(--emerald)',
       modes: ['all', 'repeat'],
       title: '1166 Totnes Carta · 5 Fees',
       sub: 'Vidua de Britaville (5 knights’ fees)\nIlton · Alston · Sowleigh\nRake · Portlemouth (South Hams)',
@@ -444,7 +445,7 @@
 
     // Col IV — 1204 Co-Shrievalty Lock
     {
-      id: 'redvers', x: 975, y: 92, w: 226, h: 66, col: 'var(--purple)',
+      id: 'redvers', x: 1078, y: 92, w: 230, h: 66, col: 'var(--purple)',
       modes: ['all', 'sheriffs'],
       title: 'Earl Wm. de Redvers · 500m. Fine',
       sub: 'Southampton · Plympton Castle\nSplit: 250m. Devon / 250m. Somerset',
@@ -456,7 +457,7 @@
       limit: 'This was a feudal relief/restoration fine for Plympton Castle and jurisdiction—not a marital settlement.'
     },
     {
-      id: 'sheriff_brewer', x: 912, y: 205, w: 106, h: 72, col: 'var(--purple)',
+      id: 'sheriff_brewer', x: 1015, y: 205, w: 108, h: 72, col: 'var(--purple)',
       modes: ['all', 'sheriffs'],
       title: 'Sheriff\nWm. Brewer',
       sub: 'Devon (250m.)\nChedzoy buyer',
@@ -468,7 +469,7 @@
       limit: 'Accounted for Gidleigh ex officio as Devon Sheriff; never owned Gidleigh in fee.'
     },
     {
-      id: 'sheriff_montagu', x: 1038, y: 205, w: 106, h: 72, col: 'var(--purple)',
+      id: 'sheriff_montagu', x: 1141, y: 205, w: 108, h: 72, col: 'var(--purple)',
       modes: ['all', 'sheriffs'],
       title: 'Sheriff Wm.\nde Montagu',
       sub: 'Somerset (250m.)\nPyro half-uncle',
@@ -480,7 +481,7 @@
       limit: 'Montagu held 0 lay fines in Devon FoF I; Rot. Obl. p. 274 does not repeat the sheriffs’ names on the Devon pledge leaf itself.'
     },
     {
-      id: 'plympton_pair', x: 975, y: 332, w: 226, h: 98, col: 'var(--emerald)',
+      id: 'plympton_pair', x: 1078, y: 332, w: 230, h: 98, col: 'var(--emerald)',
       modes: ['all', 'repeat', 'sheriffs'],
       highlight: true,
       title: 'Guido de Brettevill̃ (20m.)\n& Adā Ꝑb⁹ [Adam Probus] (5m.)',
@@ -518,7 +519,7 @@
     { slot: '#1',  name: 'Unfredus de Buhun',       note: 'Main charter · Bohon (Manche) · 1123 St. Probus', tag: 'COTENTIN', hi: false },
     { slot: '#3',  name: 'Wido de Britavilla',      note: 'Ancestor of 1204 co-surety Guido de Brettevill̃',  tag: 'KEY PAIR', hi: 'gold' },
     { slot: '#6',  name: 'Robertus Buzun',          note: '1125 Pomeroy (CDF 1455) & Bruton w/ Ralph de Pirou', tag: 'PIROU LINK', hi: false },
-    { slot: '#7',  name: 'Rogerius de Regne',       note: 'Reigny · future marriage house of Sir Wm. III le Prouz', tag: 'MARRIAGE', hi: false },
+    { slot: '#7',  name: 'Rogerius de Regne',       note: 'Reigny · Sir Wm. III marriage house',             tag: 'MARRIAGE', hi: false },
     { slot: '#8',  name: 'Rogerius Buzun',          note: 'Totnes co-tenant (½ + 1/12 fee, 1166)',           tag: 'TOTNES', hi: false },
     { slot: '#9',  name: 'Richardus probo',         note: 'Earliest datable Devon Probus (60 yrs pre-Amiot)', tag: 'KEY PAIR', hi: 'emerald' },
     { slot: '#17', name: 'Osbertus f. Suhardus',    note: 'Mirrors 1074 Radulfus Suhard beside Eudo Haldub', tag: 'HALDUP', hi: false }
@@ -539,6 +540,7 @@
   const nodeMap = new Map(NODES.map(n => [n.id, n]));
   const edgesG = document.getElementById('svg-edges');
   const nodesG = document.getElementById('svg-nodes');
+  const labelsG = document.getElementById('svg-edge-labels');
   let activeMode = 'all';
   let selectedId = 'plympton_pair';
 
@@ -577,6 +579,7 @@
   function renderSVG() {
     edgesG.innerHTML = '';
     nodesG.innerHTML = '';
+    labelsG.innerHTML = '';
 
     const fw = document.getElementById('firewall-band');
     fw.setAttribute('opacity', (activeMode === 'all' || activeMode === 'ducal' || activeMode === 'lessay') ? '1' : '0.22');
@@ -627,7 +630,7 @@
 
       const showDefaultLbl = (e.from === 'ric1_gunnor' && e.to === 'odon') || (e.from === 'ric2' && e.to === 'odon') || e.from === 'odon' || e.from === 'ay' || (e.from === 'deed_v' && e.to === 'plympton_pair');
       if (lit && e.lbl && (activeMode !== 'all' || showDefaultLbl)) {
-        const pw = Math.max(42, e.lbl.length * 4.8 + 8);
+        const pw = Math.max(40, e.lbl.length * 4.5 + 8);
         const pill = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
         pill.setAttribute('x', lx - pw / 2);
         pill.setAttribute('y', ly - 8.5);
@@ -635,19 +638,21 @@
         pill.setAttribute('height', '12');
         pill.setAttribute('rx', '4');
         pill.setAttribute('fill', 'var(--svg-canvas)');
-        pill.setAttribute('opacity', '0.92');
-        edgesG.appendChild(pill);
+        pill.setAttribute('stroke', 'var(--rule)');
+        pill.setAttribute('stroke-width', '0.6');
+        pill.setAttribute('opacity', '0.96');
+        labelsG.appendChild(pill);
 
         const bg = document.createElementNS('http://www.w3.org/2000/svg', 'text');
         bg.setAttribute('x', lx);
         bg.setAttribute('y', ly);
         bg.setAttribute('text-anchor', 'middle');
         bg.setAttribute('font-family', 'JetBrains Mono, monospace');
-        bg.setAttribute('font-size', '7.8');
+        bg.setAttribute('font-size', '7.4');
         bg.setAttribute('font-weight', '700');
         bg.setAttribute('fill', e.col);
         bg.textContent = e.lbl;
-        edgesG.appendChild(bg);
+        labelsG.appendChild(bg);
       }
     });
 
@@ -741,7 +746,7 @@
       <div class="flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-md" style="background:${bg}; border:1px solid ${bd}">
         <div class="flex items-center gap-2 min-w-0">
           <span class="font-bold w-8 shrink-0" style="color:${tc}">${r.slot}</span>
-          <span class="font-bold truncate">${r.name}</span>
+          <span class="font-bold shrink-0">${r.name}</span>
           <span class="hidden sm:inline text-[10px] truncate" style="color:var(--ink-muted)">— ${r.note}</span>
         </div>
         <span class="text-[9px] px-1.5 py-0.5 rounded font-bold shrink-0" style="color:${tc}; border:1px solid ${bd}">${r.tag}</span>
