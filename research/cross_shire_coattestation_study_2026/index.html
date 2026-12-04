@@ -278,7 +278,7 @@
           Cross-Shire Co-Attestation Networks Across Four Generations: Pomeroy, Brewer, Montagu, and the House of Robert de la Haye Around the Gidleigh <span class="italic">Probus</span>, Somerset <span class="italic">de Pirou</span>, and Lincolnshire <span class="italic">de la Haye</span> Estates (1056–1355)
         </h1>
         <p class="font-serif-body text-base text-[var(--ink-muted)] max-w-4xl leading-relaxed">
-          An ocularly audited primary-source investigation preserving exact manuscript orthography across The National Archives (TNA), <em>Regesta Regum Anglo-Normannorum</em>, <em>Calendar of Documents Preserved in France</em>, the <em>Red Book of the Exchequer</em>, Pipe Rolls, and <em>Book of Fees</em>—paired with six curated interactive archival figures and explicit falsification controls.
+          An ocularly audited primary-source investigation preserving exact manuscript orthography across The National Archives (TNA), <em>Regesta Regum Anglo-Normannorum</em>, <em>Calendar of Documents Preserved in France</em>, the <em>Red Book of the Exchequer</em>, Pipe Rolls, and <em>Book of Fees</em>—paired with seven curated interactive archival figures (including an embedded KML 2.2 spatial atlas) and explicit falsification controls.
         </p>
       </div>
 
@@ -314,7 +314,7 @@
         <button data-view="doc" data-doc="paper" class="nav-tab px-3.5 py-2.5">II. Full Monograph (42 Records)</button>
         <button data-view="doc" data-doc="ancestral" class="nav-tab px-3.5 py-2.5">III. Genealogical Register</button>
         <button data-view="diagrams" class="nav-tab px-3.5 py-2.5">IV. Mermaid Diagrams</button>
-        <button data-view="workbench" class="nav-tab active px-3.5 py-2.5">V. Interactive Apparatus (Figs. 1–6)</button>
+        <button data-view="workbench" class="nav-tab active px-3.5 py-2.5">V. Interactive Apparatus (Figs. 1–7)</button>
         <button data-view="doc" data-doc="readme" class="nav-tab px-3.5 py-2.5">VI. Editorial &amp; Falsification Note</button>
       </nav>
     </header>
@@ -335,7 +335,7 @@
               Source (.md)
             </a>
             <button id="btn-back-workbench" type="button" class="px-3 py-1.5 rounded bg-[var(--navy)] text-white font-semibold cursor-pointer">
-              View Figures 1–6
+              View Figures 1–7
             </button>
           </div>
         </div>
@@ -371,21 +371,27 @@
       </div>
     </section>
 
-    <!-- VIEW 3: CURATED 5-FIGURE PRIMARY APPARATUS + SUPPLEMENTARY APPENDIX -->
+    <!-- VIEW 3: CURATED 7-FIGURE PRIMARY APPARATUS + SUPPLEMENTARY APPENDIX -->
     <section id="view-workbench" class="space-y-6">
       <div class="paper-card rounded-lg p-5 md:p-6 space-y-4 shadow-sm">
         <div class="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <div class="text-[11px] font-mono-ref uppercase tracking-wider text-[var(--crimson)] font-semibold">Primary Peer-Review Apparatus (Figures 1–6)</div>
+            <div class="text-[11px] font-mono-ref uppercase tracking-wider text-[var(--crimson)] font-semibold">Primary Peer-Review Apparatus (Figures 1–7)</div>
             <h2 id="active-title" class="font-serif-title text-xl md:text-2xl font-bold text-[var(--ink)]">Figure 1. 7-Corridor Pipe Roll &amp; Cartulary Explorer (1056–1355)</h2>
           </div>
-          <a id="open-full" href="./visualizers/cotentin_corridor_pipe_roll_explorer.html" target="_blank" rel="noopener"
-             class="no-print px-3 py-1.5 rounded border border-[var(--rule-strong)] bg-[var(--surface-alt)] hover:border-[var(--navy)] text-xs font-semibold text-[var(--navy)]">
-            Open Fullscreen Plate ↗
-          </a>
+          <div class="no-print flex flex-wrap items-center gap-2">
+            <a href="./Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.0.kml" download="Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.0.kml"
+               class="px-3 py-1.5 rounded border border-[var(--rule-strong)] bg-[var(--surface-alt)] hover:border-[var(--crimson)] text-xs font-semibold text-[var(--crimson)]">
+              Download KML v3.0.0 ↓
+            </a>
+            <a id="open-full" href="./visualizers/cotentin_corridor_pipe_roll_explorer.html" target="_blank" rel="noopener"
+               class="px-3 py-1.5 rounded border border-[var(--rule-strong)] bg-[var(--surface-alt)] hover:border-[var(--navy)] text-xs font-semibold text-[var(--navy)]">
+              Open Fullscreen Plate ↗
+            </a>
+          </div>
         </div>
 
-        <!-- Tier 1: Curated 6 Primary Figures -->
+        <!-- Tier 1: Curated 7 Primary Figures -->
         <div id="tool-deck" class="no-print flex flex-wrap gap-2 text-xs">
           <button data-key="corridor" data-src="./visualizers/cotentin_corridor_pipe_roll_explorer.html" data-h="860" data-title="Figure 1. 7-Corridor Pipe Roll &amp; Cartulary Explorer (1056–1355)" class="fig-tab active px-3.5 py-2 rounded-md">
             Fig. 1 — 7-Corridor Pipe Roll Explorer
@@ -405,6 +411,9 @@
           <button data-key="britavilla" data-src="./visualizers/britavilla_richard_ii_probo_visual.html" data-h="1160" data-title="Figure 6. Why the Britavilla / Bretevilla Attestation Matters (≤ 996–1204)" class="fig-tab px-3.5 py-2 rounded-md">
             Fig. 6 — Britavilla Attestation Visual
           </button>
+          <button data-key="kmlatlas" data-src="./visualizers/kml_heritage_atlas_viewer.html" data-h="830" data-title="Figure 7. Interactive Heritage Atlas KML Viewer (v3.0.0 · 185 Property Pins &amp; 28 Arcs, ≤ 996–1880)" class="fig-tab px-3.5 py-2 rounded-md">
+            Fig. 7 — Heritage Atlas KML v3.0.0
+          </button>
         </div>
 
         <!-- Embedded Plate Stage -->
@@ -419,7 +428,7 @@
             Supplementary &amp; Exploratory Models (Appendices A–F) — Click to Expand
           </summary>
           <p class="text-xs text-[var(--ink-muted)] mt-2 mb-3 leading-relaxed">
-            The following six instruments are retained as supplementary pedagogical and exploratory models. They are separated from Figures 1–6 above so that exploratory paternity scoring, overlapping regional maps, and narrative synthesis presentations remain clearly distinguished from the primary peer-review apparatus.
+            The following six instruments are retained as supplementary pedagogical and exploratory models. They are separated from Figures 1–7 above so that exploratory paternity scoring, overlapping regional maps, and narrative synthesis presentations remain clearly distinguished from the primary peer-review apparatus.
           </p>
           <div id="appendix-deck" class="flex flex-wrap gap-2 text-xs">
             <button data-key="simspaternity" data-src="./visualizers/pre1212_sims_paternity_vr_lab.html" data-h="780" data-title="Appendix A. Exploratory Pre-1212 Paternity Deduction Lab (7 Lots / 17 Figures)" class="fig-tab px-3 py-1.5 rounded-md">
@@ -788,7 +797,8 @@
   }
 
   function selectTool(btn, updateHash = true) {
-    document.querySelectorAll('#tool-deck .fig-tab, #appendix-deck .fig-tab').forEach(b => b.classList.remove('active'));
+    if (!btn || !btn.dataset.src) return;
+    document.querySelectorAll('#tool-deck button.fig-tab[data-src], #appendix-deck button.fig-tab[data-src]').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
     const src = btn.dataset.src;
     frame.style.height = (btn.dataset.h || 760) + 'px';
@@ -819,7 +829,7 @@
   document.getElementById('btn-diagrams-to-paper').addEventListener('click', () => openDocument('paper'));
   document.getElementById('btn-diagrams-to-fig6').addEventListener('click', () => openWorkbench('britavilla'));
 
-  document.querySelectorAll('#tool-deck .fig-tab, #appendix-deck .fig-tab').forEach(btn => {
+  document.querySelectorAll('#tool-deck button.fig-tab[data-src], #appendix-deck button.fig-tab[data-src]').forEach(btn => {
     btn.addEventListener('click', () => selectTool(btn));
   });
 

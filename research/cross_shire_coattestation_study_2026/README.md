@@ -12,7 +12,7 @@
 
 ---
 
-## Tier 1 — Primary Peer-Review Apparatus (`visualizers/`, Figures 1–6)
+## Tier 1 — Primary Peer-Review Apparatus (`visualizers/`, Figures 1–7)
 | Figure | File | Scholarly Role |
 | :---: | :--- | :--- |
 | **Fig. 1** | [`cotentin_corridor_pipe_roll_explorer.html`](./visualizers/cotentin_corridor_pipe_roll_explorer.html) | **7-Corridor Pipe Roll & Cartulary Explorer** — Cross-shire primary record concordance (`1056–1355`). |
@@ -21,6 +21,7 @@
 | **Fig. 4** | [`totnes_nonant_fougeres_vieuxpont_network.html`](./visualizers/totnes_nonant_fougeres_vieuxpont_network.html) | **Totnes–Nonant / Fougères / Vieuxpont 5-Bridge Network (`H1b`)** — Vector prosopographical graph (`0` direct hops, `5` verified 1–2 hop bridges). |
 | **Fig. 5** | [`peer_review_argument_evaluator.html`](./visualizers/peer_review_argument_evaluator.html) | **Evidentiary Rubric & Sensitivity Matrix** — 8-pillar scoring, strict 0-hop toggles, 9 negative controls (incl. `Britavilla` toponym control), 18-entry Regal/Ducal Audit Ledger (`1015–1398`), and Markdown peer-review export. |
 | **Fig. 6** | [`britavilla_richard_ii_probo_visual.html`](./visualizers/britavilla_richard_ii_probo_visual.html) | **Why the `Britavilla / Bretevilla` Attestation Matters (`≤ 996–1204`)** — Interactive 4-layer evidentiary plate, `1133–38` Totnes Deed V vs. `1204` Plympton surety comparison, Richard II / Gunnor `CDF` `702–703` top-down link, and `Odon` vs. `Ay` toponym firewall (with SVG export, deep-link `#tool=britavilla`). |
+| **Fig. 7** | [`kml_heritage_atlas_viewer.html`](./visualizers/kml_heritage_atlas_viewer.html) | **Interactive Heritage Atlas KML v3.0.0 Viewer (`≤ 996–1880`)** — Live browser Leaflet/KML 2.2 parse of [`Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.0.kml`](./Sprouse-Prouse-Prous-Prouz-Pirou_Family_Heritage_Map_v3.0.0.kml) (`185` individual property pins across `66` holder profiles, `28` geodesic arcs, `8` layer toggles, clickable per-person portfolios, CSV export, local `.kml` loader & direct download, deep-link `#tool=kmlatlas`). |
 
 ---
 
