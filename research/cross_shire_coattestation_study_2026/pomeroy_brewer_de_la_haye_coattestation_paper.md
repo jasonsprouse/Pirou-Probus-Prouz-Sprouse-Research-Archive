@@ -25,11 +25,13 @@ When the primary rolls of **Normandy (`Manche / Calvados / Orne`)**, **Lincolnsh
 
 ```mermaid
 flowchart TD
-    subgraph COT["1. COTENTIN & NORMANDY HUB (1056–1185)"]
-        TH["0a. Turstin Haldup (c. 1056) -> 0c. Ranulf the Seneschal (Mortain)"]
+    subgraph COT["1. DUCAL, COTENTIN & NORMANDY HUB (≤ 996–1187)"]
+        DUC["Duke Richard I (d. 996) & Duchess Gunnor -> Duke Richard II (r. 996–1026) · Britavilla CDF 702–703"]
+        TH["0a. Turstin Haldup + Emma (c. 1056 Lessay) -> 0c. Ranulf the Seneschal (Mortain)"]
         RLH["0d. Robert de la Haye, dapifer (fl. 1080–1135) · Suzerain of Pirou + Montacute No. 9"]
         WP1["1. William de Pirou I, dapifer (fl. 1108–1123) · + 1091 Bigot/Pirou (CDF 659)"]
         RICH["Richard de la Haye (d. 1169) · Constable of Normandy & Lincoln"]
+        BR_NORM["Norman Britavilla Fork: Bretteville-sur-Odon (Calvados, PA00111825) vs. Bretteville-sur-Ay (Manche) + 1187 Sylvester de Brittevilla (CDF 928–929)"]
     end
 
     subgraph LINC["2. LINCOLNSHIRE DE LA HAYE BARONY (1115–1230)"]
@@ -41,6 +43,7 @@ flowchart TD
         POM["HOUSE OF BERRY POMEROY (Henry, Jocelyn, Roheis, Henry II, Nicholas de la Pomeray)"]
         BREW["BARON WILLIAM BREWER (d. 1226) & BP. WILLIAM BRIWERE (d. 1244) · + Rob. de Vieuxpont"]
         MONT["HOUSE OF MONTAGU (Drogo, Richard, William, Simon de Monte Acuto) · Mortain, Chedzoy & Wonford"]
+        BRIT["HOUSE OF BRITAVILLA / BRETTEVILL (1133 Wido · 1166 Vidua 5 Totnes Fees · 1204 Guido 20m.)"]
     end
 
     subgraph SOM["3. SOMERSET DE PIROU CLUSTER (1140s–1298)"]
@@ -54,9 +57,14 @@ flowchart TD
         GID3["1254–1355: Sir Wm. II & III -> 1292 Shaplegh (Hugh & Richard/Margaret) -> Gatcombe -> 1341–55 Chagford John Prouz"]
     end
 
+    DUC -.->|"Emma (1398 Arrêt; GND silent)"| TH
+    DUC -->|"c. 1015–26 RADN 17 & 49 (Odon)"| BR_NORM
     TH --> RLH
+    TH -.->|"Ay estuary adj. (Bretteville-sur-Ay)"| BR_NORM
     RLH --> RICH
     RLH -.->|"Pirou sub honore de Haya"| WP1
+    RLH -->|"1187 St. John heirs: CDF 928–929"| BR_NORM
+    BR_NORM -.->|"Toponym Firewall: Parish Unassigned (12+ Brettevilles)"| BRIT
     RICH --> NICH
     RICH -->|"1166 & 1212 Fillingham fee"| BARD
 
@@ -70,6 +78,7 @@ flowchart TD
     POM -->|"1198–1206 Bradworthy, Dunkeswell & co-attestations (Rot. Chart. 42, 130b)"| BREW
     POM -->|"1130 Cornwall PR p.160 + 1225 Dychenestone (Plea 1472)"| MONT
     MONT -->|"1204 Co-shrievalty, 1207 RLC 97 handover, 1216 RLC 252b Cheddesye"| BREW
+    BRIT -->|"11 Dec. 1204 Plympton 20m. pledge (Devon Sheriff roll)"| BREW
 
     CHED -->|"1199–1216 Sale of Chedzoy (TNA DL 25/199–202)"| BREW
     CHED -->|"Alice de Piro m. Rich. de Montagu (Bruton 105, Athelney 33) + 1199 Obl. 8"| MONT
@@ -77,6 +86,8 @@ flowchart TD
     KILVE -->|"Montacute Nos. 11, 13, 14 (Cantoc/Melecumb witnessed by Wm. de Montagu)"| MONT
     BREW -->|"1179–1204 Devon Sheriff, Torre Abbey (E 164/19), 1204 Plympton, 1242 Crediton"| GID1
     BREW --> GID2
+    BRIT -->|"1133–38 Totnes Deed V (#3 Wido beside #9 Richardus probo)"| GID1
+    BRIT -->|"11 Dec. 1204 Plympton (Guido 20m. beside Adā Pb' 5m., 70-yr repeat)"| GID2
     MONT -->|"1242 Devon Mortain (Malherbe/Matford) & 1319–20 Wynforde (Courtenay)"| GID3
     POM -->|"1175 PR 22 Hen II (+ Roheis), 1180s Credia, 1242 Dunneworth/Oddeworth, 1292 Shaplegh/Heanok, 1306 Gatcombe, 1341–55"| GID2
     POM --> GID3
@@ -214,6 +225,60 @@ Auditing the complete witness lists of Totnes Deeds V, XXII, and XXI alongside t
        - **`Bretteville-sur-Odon` (Calvados, west of Caen — Ducal Dower & Mont-Saint-Michel Barony):** Granted as dower (*dotalitium*) alongside **`Domjean`** (*`donnum Johannem`*, Manche) by **Duke Richard I (`d. 996`, late 10th c. — *not* early 11th c.)** to **Duchess Gunnor (`Gonnor`)**. Following Richard I's death, Gunnor donated both allods to the **Abbey of Mont-Saint-Michel** for the souls of her husband, herself, and their sons (incl. Count Richard II and Archbishop Robert) (*c.* `1015`, Abbot Hildebert I `1009–1017`: Round [*CDF* No. `703`, pp. `249–280`](https://www.british-history.ac.uk/cal-state-papers/france/918-1206/pp249-280); Fauroux *RADN* No. `17`; **Avranches BM MS 210**, fols. `23v–25r`, illumination of Gunnor's donation; ed. Keats-Rohan `2006`). Around **`1022–1026`**, their son **Duke Richard II** formally confirmed his mother's dower gift of `Britavilla` to the abbey ([*CDF* No. `702`, pp. `249–280`](https://www.british-history.ac.uk/cal-state-papers/france/918-1206/pp249-280); Fauroux *RADN* No. `49`). Its standing 13th-century monastic manorial complex—the ***Ferme de la Baronnerie*** (*Domaine de la Baronnie*)—is listed in France's Base Mérimée under **`PA00111825`** (*inscrit* `26 Apr. 1990`; *classé* `15 Mar. 1993`). *(Notes: Mont-Saint-Michel held `Bretteville-sur-Odon` & `Verson` through collective vavasseurs in the `1172` Norman inquest, and also held major Devon alien estates including `Otterton Priory`, `Sidmouth`, and `Yarcombe`; the epithet `Bretevilla Sancti Michaelis`—secondary-attributed to a `1161` Saint-Étienne de Caen charter via Hippeau `1883`—remains quarantined pending direct ocular scan verification.)*
        - **`Bretteville-sur-Ay` (Manche, Cotentin — Direct Lessay–Pirou Neighbour):** Situated immediately across the Ay estuary from **Lessay Abbey** and **Château de Pirou** inside the baronial core of `Turstin Haldup`, `Robert de la Haye`, and `William de Pirou`—alongside over a dozen additional Norman homonyms (`Bretteville-en-Saire`, `Bretteville-l'Orgueilleuse`, `Bretteville-sur-Laize`, `Bretteville-le-Rabet`, `Bretteville-sur-Dives`, `Bretteville-du-Grand-Caux`, `Bretteville-Saint-Laurent`). Because standard Anglo-Norman prosopographies (Loyd `1951`; Keats-Rohan) isolate **no single commune** for Totnes/Plympton's `Wido / Guido de Britavilla`, this study records **both** anchors and keeps the Devon family's exact continental parish **unassigned** (see §10.7).
   5. **`1166` Totnes *Carta* (*Red Book* I, `pp. 257–258`) — `Robertus de Veteriponte` (`8` Fees):** Under `Roger de Nonant`, the second-largest tenant in the Honour of Totnes (**`8` fees**) was **`Robertus de Veteriponte`** (elder `Robert de Vieuxpont`, sitting immediately above `Sim̃ de Gedelega` on `5 Hen II` *PRS* 1 `pp. 41–42`, and grandfather of `1210–16` Devon Sheriff `Robert de Vieuxpont` over `Willelmus Probus`), alongside `Willelmus` & `Rogerus Buzun` (`9½`+ fees), `Vidua de Britaville` (`5` fees), and `Willelmus de Reyngni` (`2½`+ fees).
+
+```mermaid
+flowchart LR
+    subgraph DUCAL["I. DUCAL NORMANDY (≤ 996–1056)"]
+        R1G["Duke Richard I (d. 996) & Duchess Gunnor · Dower ≤ 996"]
+        R2["Duke Richard II (r. 996–1026) & Judith of Brittany"]
+        HAL["0a. Turstin Haldup & Emma · c. 1056 Lessay (PA00110438)"]
+        PIR["Château de Pirou (sub honore de Haya)"]
+    end
+
+    subgraph FORK["II. NORMAN HOMONYM FORK (1015–1187)"]
+        ODON["Candidate A: Bretteville-sur-Odon (Calvados) · Mont-St-Michel · PA00111825 · 1172 ~20 vavasseurs"]
+        FW["TOPONYM FIREWALL: 12+ Norman Brettevilles · Parish Unassigned (Loyd 1951)"]
+        AY["Candidate B: Bretteville-sur-Ay (Manche) · Across Ay Estuary from Lessay & Pirou"]
+        SYLV["1187 Sylvester de Brittevilla (Lessay/Boxgrove, CDF 928–929) + 1074 Suhard (CDF 1432)"]
+        QUAR["Quarantined: 1161 Bretevilla Sancti Michaelis (Hippeau 1883 — scan pending)"]
+    end
+
+    subgraph TOT["III. SOUTH DEVON COURT (1133–1166)"]
+        DV["1133–38 Totnes Deed V · #3 Wido de Britavilla + #9 Richardus probo (Watkin I:28, 32)"]
+        C1166["1166 Totnes Carta · Vidua de Britaville: 5 Fees (Ilton, Alston, Sowleigh, Rake, Portlemouth)"]
+    end
+
+    subgraph LOCK["IV. 11 DEC. 1204 CO-SHRIEVALTY LOCK"]
+        REDV["Earl Wm. de Redvers · 500m. Plympton Fine (250m. Devon / 250m. Som.)"]
+        SBR["Sheriff Wm. Brewer (Devon · Chedzoy buyer DL 25/199 · Torre Cart.)"]
+        SMT["Sheriff Wm. de Montagu (Somerset · half-uncle of Richard de Pyro)"]
+        PAIR["Guido de Brettevill (20m.) + Adā Pb' / Adam Probus (5m.) · TNA C 60/2 m. 8d (Rot. Obl. 274)"]
+    end
+
+    R1G -->|"son & heir"| R2
+    R1G -->|"c. 1015 CDF 703 / RADN 17 (+ Domjean)"| ODON
+    R2 -->|"c. 1022–26 CDF 702 / RADN 49"| ODON
+    ODON -.-> QUAR
+    R2 -.->|"Emma (1398 Arrêt; GND silent)"| HAL
+    HAL -.->|"paramount overlord"| PIR
+    HAL -->|"Ay estuary adj."| AY
+    HAL -->|"1187 Wm. & Rob. de St. John"| SYLV
+
+    ODON -.->|"unproved?"| DV
+    AY -.->|"unproved?"| DV
+    FW -.-> DV
+    SYLV -.->|"Deed V #3 & #17 mirror"| DV
+
+    DV -->|"5 Totnes fees"| C1166
+    DV -->|"70-yr repeating pair (1133 -> 1204)"| PAIR
+    C1166 -->|"heir / line"| PAIR
+
+    REDV -->|"250m."| SBR
+    REDV -->|"250m."| SMT
+    SBR -.->|"3 Dec. 1207 RLC I:97 handover"| SMT
+    SBR -->|"Devon surety roll"| PAIR
+    SMT -.->|"Pirou Chedzoy loop"| PAIR
+```
 
 ### 5.3 Thirteenth- & Fourteenth-Century Continuity (`1204–1355`) — Including `Foliot → Ferrers → Prouz` at Throwleigh
 - **`12 May 1204` & `9 March 1206` (*Rot. Chart.* pp. `130b, 163`):** **`Willo Briewerr'`** directly co-attested with **`Henr' de Pomer'`** (`p. 130b`, seven days after Brewer and `Robert de Vieuxpont` witnessed Queen Isabella's dower charter on `p. 128`) and witnessed King John's confirmation of `Henr' de Pomereia`'s Cornish church of St. Madern (`p. 163`).

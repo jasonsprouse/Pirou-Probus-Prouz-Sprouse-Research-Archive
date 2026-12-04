@@ -12,11 +12,23 @@
 
 ```mermaid
 flowchart TD
+    subgraph GD_DUC["Ducal Predecessors — Normandy (≤ 996–1026)"]
+        MR1["Duke Richard I (d. 996) + Duchess Gunnor · Britavilla & Domjean (CDF 703 / RADN 17)"]
+        MR2["Duke Richard II (r. 996–1026) + Judith of Brittany · Confirms Britavilla (CDF 702 / RADN 49)"]
+    end
+
     subgraph G0["Generation 0 — Pre-Conquest Cotentin & La Haye-du-Puits (c. 1020-1098)"]
         M0a["0a. Turstin Haldup (fl. c. 1040-1080) + Wife: Emma / Anna"]
         M0b["0b. Eudo au Capel (d. 1098 s.p.) + Wife: Muriel"]
         M0c["0c. Ranulf the Seneschal (d. ante 1098) + Wife: Unrecorded (trad. Emma de Saint-Sauveur)"]
         M0d["0d. Robert de la Haye (fl. 1080-1135) + Wife: Muriel (Colswein/Picot heiress)"]
+    end
+
+    subgraph GBRIT["Parallel Britavilla / Brettevill Witness House — Non-Blood Control"]
+        BN["Norman Fork: Bretteville-sur-Odon (PA00111825) vs. Bretteville-sur-Ay (Manche — Parish Unassigned)"]
+        BS["1187 Sylvester de Brittevilla (Lessay/Boxgrove, CDF 928–929)"]
+        BW["1133–38 #3 Wido de Britavilla & 1166 Vidua (5 Totnes Fees)"]
+        BG["11 Dec. 1204 Guido de Brettevill (20m. Plympton Surety, TNA C 60/2 m. 8d)"]
     end
 
     subgraph G1["Generation I — Château de Pirou Co-Lords (c. 1066-1140)"]
@@ -56,9 +68,21 @@ flowchart TD
         M16["16. William le Prouz of Chagford (b. c. 1280-90) + Wife: Anstice / Eustachia Wadacott"]
     end
 
+    MR1 --> MR2
+    MR2 -.->|"Emma (1398 Arrêt; GND silent)"| M0a
+    MR1 -.->|"c. 1015 dower (Odon)"| BN
+    MR2 -.->|"c. 1022–26 conf. (Odon)"| BN
+    M0a -.->|"Ay estuary adj."| BN
+
     M0a --> M0b
     M0a --> M0c
     M0c --> M0d
+    M0d -.->|"St. John grandsons (witness)"| BS
+    BN -.->|"Toponym Firewall (unproved)"| BW
+    BW -->|"line / 5 fees"| BG
+    BW -.->|"Co-witness · Totnes Deed V (not blood)"| MD1
+    BG -.->|"Co-surety · 1204 Plympton (70-yr repeat)"| MD3
+
     M0c -.->|"Pirou held sub honore de Haya"| M1
     M0c -.->|"Pirou held sub honore de Haya"| M2
     M2 -.-> M7

@@ -358,9 +358,14 @@
             <div class="text-[11px] font-mono-ref uppercase tracking-wider text-[var(--crimson)] font-semibold">Vector Plates · Zoomable &amp; Exportable SVG</div>
             <h2 class="font-serif-title text-xl font-bold text-[var(--ink)]">Primary Prosopographical &amp; Genealogical Mermaid Plates</h2>
           </div>
-          <button id="btn-diagrams-to-paper" type="button" class="px-3 py-1.5 rounded border border-[var(--rule-strong)] bg-[var(--surface-alt)] hover:border-[var(--navy)] text-xs text-[var(--navy)] font-semibold cursor-pointer">
-            Return to Full Monograph
-          </button>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="btn-diagrams-to-fig6" type="button" class="px-3 py-1.5 rounded border border-[var(--rule-strong)] bg-[var(--surface-alt)] hover:border-[var(--crimson)] text-xs text-[var(--crimson)] font-semibold cursor-pointer">
+              Open Interactive Fig. 6 (Britavilla) →
+            </button>
+            <button id="btn-diagrams-to-paper" type="button" class="px-3 py-1.5 rounded border border-[var(--rule-strong)] bg-[var(--surface-alt)] hover:border-[var(--navy)] text-xs text-[var(--navy)] font-semibold cursor-pointer">
+              Return to Full Monograph
+            </button>
+          </div>
         </div>
         <div id="diagrams-gallery" class="space-y-6"></div>
       </div>
@@ -744,8 +749,19 @@
     diagramsGallery.innerHTML = '<div class="text-xs opacity-70 py-6">Rendering vector Mermaid SVG plates...</div>';
 
     const sources = [
-      { key: 'paper', label: 'Plate I — Four-Cornered Prosopographical Diamond (42-Record Monograph, 1056–1355)' },
-      { key: 'ancestral', label: 'Plate II — Coupled Husband-and-Wife Pedigree Diagram (0a. Turstin Haldup ↔ 16. William le Prouz)' }
+      {
+        key: 'paper',
+        labels: [
+          'Plate I — Four-Cornered Prosopographical Diamond (with Britavilla / Brettevill Links, ≤ 996–1355)',
+          'Plate II — Britavilla / Bretteville Attestation & Ducal Toponym Firewall (≤ 996–1204)'
+        ]
+      },
+      {
+        key: 'ancestral',
+        labels: [
+          'Plate III — Coupled Husband-and-Wife Pedigree Diagram (Richard I & Gunnor → 0a. Turstin Haldup ↔ 16. William le Prouz, w/ Britavilla Control)'
+        ]
+      }
     ];
 
     const frag = document.createDocumentFragment();
@@ -753,8 +769,9 @@
       try {
         const md = await fetchMarkdown(DOCS[src.key].file);
         const matches = [...md.matchAll(/```mermaid\r?\n([\s\S]*?)```/g)];
-        for (const m of matches) {
-          frag.appendChild(await buildMermaidCard(m[1], src.label));
+        for (let i = 0; i < matches.length; i++) {
+          const caption = (src.labels && src.labels[i]) || `Plate ${i + 1}`;
+          frag.appendChild(await buildMermaidCard(matches[i][1], caption));
         }
       } catch (err) {
         const div = document.createElement('div');
@@ -797,6 +814,7 @@
 
   document.getElementById('btn-back-workbench').addEventListener('click', () => openWorkbench());
   document.getElementById('btn-diagrams-to-paper').addEventListener('click', () => openDocument('paper'));
+  document.getElementById('btn-diagrams-to-fig6').addEventListener('click', () => openWorkbench('britavilla'));
 
   document.querySelectorAll('#tool-deck .fig-tab, #appendix-deck .fig-tab').forEach(btn => {
     btn.addEventListener('click', () => selectTool(btn));
