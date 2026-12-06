@@ -230,26 +230,35 @@ graph TD
         ALF_EX["Devon / Exeter Alford Civic & Mercantile Entries [Needs Direct Link Audit]"]
     end
 
-    subgraph Exeter_Civic["Exeter Civic Oligarchy (1563–1607) [Primary]"]
+    subgraph Exeter_Civic["Exeter Civic Oligarchy & Calvert Bridge (1563–1622) [Primary]"]
         LP["Lawrence Prouse (1480–1548) · Exeter Civic Officer"]
         RP_EX["Richard Prouze / Prowse (d. Nov. 1607) · Mayor 1578, 1589, 1600 · MP 1584 · Broadhempston Almshouses"]
         AV["Anne Vaughan Locke (2nd Wife) · Calvinist Translator & Knox Correspondent"]
+        JP_EX["John Prouz (Mayor/MP) · Nov. 1615 L. 171 to Bp. Cotton (Mr. John Hazard)"]
+        WP_EX["William Prous (London Agent) · June–July 1622 L. 226/229 w/ Cosen Hakewell"]
+        CALV["Sir George Calvert ('Mr. Secretarie Calverte') · Future 1st Baron Baltimore (MD)"]
     end
 
     subgraph Exeter_Diocese["Anglican Bishopric & Totnes Archdeaconry (1598–1675) [Primary]"]
         BWC["Bishop William Cotton of Exeter (1598–1621) · Silverton Residence"]
+        BVC["Bishop Valentine Cary (1621–1626) · 1622 Charter Dispute"]
         WC2["Ven. William Cotton · Rector of Silverton & Precentor"]
         EC1["Ven. Edward Cotton (c. 1588 – d. 8 Oct. 1647) · Archdeacon of Totnes & Rector of Shobrooke"]
-        EC2["Gen 3a: Ven. Edward Cotton D.D. (1616 – d. 2 Nov. 1675) · Treasurer of Exeter, FRS"]
+        EC2["Gen 3a: Ven. Edward Cotton D.D. (1616 – d. 11 Nov. 1675) · Treasurer of Exeter, FRS"]
         EC3b["Gen 3b: Edward Cotton (b. c. 1620, age 9 mos. in 1621 Visitation) · ~32-33 in Apr. 1653 · OPEN"]
     end
 
     SV --> AV
     LP -.->|"Unlinked in 1620 Visitation p. 224"| RP_EX
     RP_EX --> AV
+    RP_EX --> JP_EX
+    RP_EX --> WP_EX
     RP_EX -->|"Merchant Adventurer & Draper"| EMA
     ALF_EX -.->|"Regional guild milieu"| EMA
     RP_EX -.->|"1598–1607 Civic/Puritan overlap (3rd mayoralty 1600)"| BWC
+    JP_EX -->|"Nov. 1615 civic letter (HMC Vol. 73, L. 171)"| BWC
+    WP_EX -->|"Private audience June–July 1622 (HMC Vol. 73, L. 226/229)"| CALV
+    WP_EX -.->|"Defending Exeter charter privileges"| BVC
     BWC --> WC2
     BWC --> EC1
     WC2 -->|"Son (Exeter Cathedral epitaph: filius Guilielmi Precentoris)"| EC2
@@ -272,7 +281,7 @@ graph TD
         RB["Ruth (Brewster) Picket (1631–1677) · wid. John Picket (d. 1667)"]
         CH["Charles Hill (d. 1684) · New London Town Recorder (1670–84) & Merchant"]
         RPR["Robert Prous / Prouse · New England / Charles Co. MD Merchant"]
-        GUIFT["'The Guift' (300 ac., Chingamuckson, Charles Co. MD) · 19 Apr. 1666 from George Thompson"]
+        GUIFT["'The Guift' (300 ac., Chingamuckson, Charles Co. MD) · 19 Apr. 1666 · Manor of Zakia (6s./yr)"]
     end
 
     subgraph Cotton_Talbot["C. Unmerged MD Streams: Edward Cotton (1653 Will) vs. Edward Cottam (1642–49)"]
@@ -280,7 +289,7 @@ graph TD
         EC_COTTAM["CONTROL: Edward Cottam / Edw: Cotten (1642–1649, AOMOL 1/3/4) · Carpenter/Tradesman"]
         EC_MD["Edward Cotton (Will 4 Apr. / Codicil 8 Apr. / pr. 22 Apr. 1653, Libr B pp. 46–49) · 450 ac. · 8/8 Cotton"]
         GP_53["BOTH George Prouse (p. 47) & George Sprouse (p. 48) in same 1653 hand"]
-        GP_TAL["Talbot Co.: George Prouse · 'Prouse Parke' (300 ac., 1667)"]
+        GP_TAL["Talbot Co.: George Prouse · 'Prouse's Point' (1665, St. Michaels) & 'Prouse Parke' (1667)"]
         MA["Mary Alford (m. George Prouse; John & Mathias Alford) [Verify Devon link]"]
     end
 
@@ -409,11 +418,11 @@ Between the Tudor chartering of Exeter's overseas guild and the Chesapeake land 
 | Cluster / Claim | Status | Exact Verified Primary Evidence | Strict Boundary / What Requires Further Audit |
 | :--- | :--- | :--- | :--- |
 | **`Richard Prouze` (`d. 1607`) & Exeter Guild** | **PRIMARY-VERIFIED (`PROB 11/110/359`)** | Prominent Puritan draper, Exeter Merchant Adventurer (W. Cotton, `1873`), 3× **Mayor of Exeter** (`1578, 1589, 1600`), **MP (`1584`)**; m. (1) Richord Vincent, (2) **Anne Vaughan Locke** (dau. of Antwerp royal agent Stephen Vaughan). **Quarantine lifted:** 5-page ocular scan of **`TNA PROB 11/110/359`** (`20 May / 10 Nov. 1607`, fos. `282r–284r`, [see `W-08`](#doc=corpus)) confirms `Courte Bargon` & **Three Almshouses** in **`Brodhempston`** (`23s. 4d.` annual rent-charge), **`Bowhill`** (`St. Thomas`), `St. Trinitie`, `St. Martins`, and all **4 sons** (incl. omitted 4th son `Richarde Prouze Jr.`, d. 1650). | Descent from `Laurence Prouz` (`d. 1548`) remains dashed (1620 Visitation p. 224 omits father; 1589 differenced arms). Earlier draft's pairing of `Richard Prouze (d. 1607)` directly with `Charles Hill (d. 1684)` was a **60-year anachronism** (corrected below). |
-| **Bishop `William Cotton` of Exeter (`1598–1621`)** | **Verified Overlap** | Bishop of Exeter (`1598–1621`, residing at Silverton); overlapped **`Richard Prouze`'s third mayoralty (`1600`)**. Note the **confessional contrast**: Bishop Cotton actively confronted Exeter Puritans (`1598–1607`). | Civic–episcopal proximity in Exeter only — zero known marital or mercantile partnership between Bishop Cotton and `Richard Prouze`. |
+| **Bishop `William Cotton` (`1598–1621`) & `Secretarie Calverte` (`1622`)** | **PRIMARY-VERIFIED (`HMC Vol. 73`)** | Bishop Cotton overlapped `Richard Prouze`'s 3rd mayoralty (`1600`). Two official letters in ***HMC Vol. 73: Records of the City of Exeter*** (`1916`) document direct civic links: **(1) `L. 171` (`Nov. 1615`)** — `John Periam`, **`John Prouz`**, & 14 others wrote to **Bishop `William Cotton`** nominating **`Mr. John Hazard`** as Bodley preacher (`£20/yr` stipend); **(2) `L. 226 / L. 229` (`June–July 1622`, BHO `pp. 99–133`)** — **`William Prous`** (son of `Richard Prouze`) & *"my Cosen Hakewell"* met **`Mr. Secretarie Calverte`** (**Sir George Calvert**, future 1st Baron Baltimore & founder of Maryland!) *"verie privatelie"* to enlist his patronage for Exeter's charter against **Bishop Valentine Cary** (Cotton's successor, d. Aug. `1621`). | Confirms direct Exeter `Prous` civic correspondence with Bishop Cotton (`1615`) **and** personal private access to **Sir George Calvert (`1622`)** — distinct from proving marital kinship or biological paternity of Maryland `George Prouse`. |
 | **Post-1066 `Briwerre / Brewer` → Colonial `Brewer` & `Brewster`** | **Institutional Parallel (Not Blood)** | Colonial Virginia preserves **`Capt. Edward Brewster`** (De La Warr officer, Kingsbury *Records of the Virginia Company*) and **`John Brewer`** (`d. c. 1635`, *Stanley Hundred*, VA Burgess & Council, *VMHB* / *Cavaliers and Pioneers*); Plymouth preserves **Elder `William Brewster`**. | Baron `William Briwerre`'s male line died out in **`1232/33`**. Surname **`Briwerre`** (OFr. *bruyère*, *"heath"*) ≠ **`Brewster`** (OE *brēowestre*, *"brewer"*). Connection is **typological** (royal-charter/port-town colonization), not bloodline. |
-| **`Robert Prous / Prouse` + `Charles Hill` + `Ruth Brewster` (`1666–1668`)** | **PRIMARY-PROVED** | On **`19 April 1666`**, `George Thompson` of Charles Co., MD conveyed **300 acres (`"The Guift"` at `Chingamuckson`)** to **`Charles Hill` & `Robert Prous` (`Prouse / Prowse`)**, **"New England Merchants"** (***Archives of Maryland*, Vol. 60, pp. `18–20`; Vol. 53, p. `542`**), plus `"Charles Hills letter of Attorney to Robert Prouse"`. In **July 1668**, `Charles Hill` (New London Town Recorder `1670–84`) married **`Ruth (Brewster) Picket`**, dau. of `Jonathan Brewster` & granddaughter of Mayflower Elder `William Brewster` (Caulkins, *History of New London*). | Proves an extraordinary **direct New England ↔ Chesapeake commercial partnership** linking `Robert Prous` to the husband of a Mayflower `Brewster` granddaughter! Does *not* prove `Robert Prous`'s exact Devon parentage or `George Hill`'s PCC ref `PROB 11/220` (quarantined pending TNA Discovery check). |
+| **`Robert Prous / Prouse` + `Charles Hill` + `Ruth Brewster` (`1666–1668`)** | **PRIMARY-PROVED** | On **`19 April 1666`**, `George Thompson` of Charles Co., MD conveyed **300 acres (`"The Guift"` at `Chingamuckson`, held of Lord Baltimore's `Manor of Zakia` in free & common socage at `6s.` sterling/yr)** to **`Charles Hill` & `Robert Prous` (`Prouse / Prowse`)**, **"New England Merchants"** (***Archives of Maryland*, Vol. 60, pp. `18–20`; Vol. 53, p. `542`**), plus `"Charles Hills letter of Attorney to Robert Prouse"`. In **July 1668**, `Charles Hill` (New London Town Recorder `1670–84`) married **`Ruth (Brewster) Picket`**, dau. of `Jonathan Brewster` & granddaughter of Mayflower Elder `William Brewster` (Caulkins, *History of New London*). | Proves an extraordinary **direct New England ↔ Chesapeake commercial partnership** linking `Robert Prous` to the husband of a Mayflower `Brewster` granddaughter! *(Note: holding of `Manor of Zakia` was standard Maryland proprietary tenure under Caecilius Calvert, not proof of personal favor.)* Does *not* prove `Robert Prous`'s exact Devon parentage or `George Hill`'s PCC ref `PROB 11/220` (quarantined pending TNA Discovery check). |
 | **`Edward Cotton` (`1653` Will) vs. `Edward Cottam` (`1642–1649`) ↔ Devon `Cottons`** | **Two Unmerged MD Streams · `Gen 3b` Open** | **Stream A (`Edward Cotton`, `1653` Will):** Full 4-page ocular scan of **`Libr B`, pp. `46–49`** (`ARK 3:1:3Q9M-C914-L4DY-9` & `L4DL-N`) confirms **`8 / 8` spellings read `Cotton`** (**0 `Cottam`**!): main will **`4 Apr. 1653`** (`p. 46`, citing treaty of mateship w/ `Barnaby Jackson` & `"Rich: Willans Work"`), codicil **`8 Apr. 1653`** (`pp. 48–49`, **`450 ac.`** at Newtowne Neck to `John Warren` + servant `William Ramsey` for `1,000 lb.` tobacco/yr × 8 yrs), proved **`22 Apr. 1653`** (`William Stone`), adm. **`23 Apr. 1653`** (`Thomas Matthews` & `Raph Couch`), **both `George Prouse` (`p. 47`) & `George Sprouse` (`p. 48`)**. **Stream B (`Edward Cottam` / `Edw: Cotten`, `1642–1649`):** *AOMOL* Vols. `1, 3, 4` literate `carpenter` / `tradesman` (`"Signed Edward Cottam"`, `4:403`) kept **unmerged**. | Archdeacon `Edward Cotton` (`d. 8 Oct. 1647`, `HL/PO/JO/10/1/253`) & **`Gen 3a` `Dr. Edward Cotton D.D.` (`1616–1675`, son of Precentor `William` per Exeter Cathedral epitaph)** are ruled out as same man. **HOWEVER, `Gen 3b` `Edward Cotton` (b. c. `1620`, aged 9 mos. in 1621 Visitation, 2nd son of Archdeacon Edward) would be `~32–33` in Apr. `1653` — `OPEN`!** *(A `Gen 4` son of a grandson b. c. 1616–20 would be only `~11–17` in 1653, unless via eldest grandson `William`, b. c. 1599.)* Remaining checks: Shobrooke parish registers, Archdeacon Edward's Feb. `1647/48` Exeter probate (noting 1942 Blitz losses), & `Patents AB&H:60`. |
-| **Early VA/MD `Prowse` & `Alford` Links (`1624–1696`)** | **Partial / Open Audit** | Early Virginia lists **`George Prowse`** (*VMHB* Council minutes) and **`Richard Alford`** (`age 26`, `1624/25` James City muster, Hotten). Eastern Shore MD records **`Prouse's Park`** (`George Prouse`) and Provincial Court commissioner **`John Alford`** (`msa.maryland.gov`). | `Mary Alford` (`m. George Prouse`, `1696` Talbot Co. estate security w/ `John` & `Mathias Alford`) and any exact bloodline back to **Exeter / Totnes `Alford`** merchants remain **open pending direct MSA Talbot probate & Exeter Guild ocular scans**. |
+| **Early VA/MD `Prowse` & `Alford` Links (`1624–1696`)** | **Partial / Open Audit** | Early Virginia lists **`George Prowse`** (*VMHB* Council minutes) and **`Richard Alford`** (`age 26`, `1624/25` James City muster, Hotten). Eastern Shore MD records **`Prouse's Point`** (`100 ac.`, `1665`, on Broad Creek / Prouse's Cove SW of St. Michaels, `38.7818° N, 76.2485° W`), **`Prouse's Park`** (`300 ac.`, `1667`), and Provincial Court commissioner **`John Alford`** (`msa.maryland.gov`). | `Mary Alford` (`m. George Prouse`, `1696` Talbot Co. estate security w/ `John` & `Mathias Alford`) and any exact bloodline back to **Exeter / Totnes `Alford`** merchants remain **open pending direct MSA Talbot probate & Exeter Guild ocular scans**. |
 
 ### 3.2 Lockean Revolutionary Transition (`1689–1776`)
 In the *First Treatise of Government* (`1689`), **John Locke** dismantled Sir Robert Filmer's *Patriarcha* (`1680`) and "Adam's Title to Sovereignty," grounding constitutional authority in consent of the governed. In June 1776, Maryland executed a legalistic transition when last Royal Governor **Sir Robert Eden** yielded power to **Thomas Johnson** (1st elected Governor of Maryland), whose kinsman **Tilghman Johnson** later administered the Talbot/Caroline County Sprouse estate (*FamilySearch `3Q9M-CS7Q-378C`*).
@@ -429,7 +438,7 @@ In an official letter from astronomer **John Ewing to Benjamin Franklin** dated 
 
 ---
 
-## Selected Bibliography (Revised Edition 2.0)
+## Selected Bibliography (Revised Edition 2.1)
 
 ### Medieval Ducal & Anglo-Norman Primary Sources (`≤ 996–1355`)
 1. **Duchess Gunnor & Duke Richard II `Britavilla` Charters (`c. 1015–1026`):** Round, *CDF* Nos. `702–703` (pp. `249–280`, BHO); Fauroux, *RADN* Nos. `17` & `49` (1961); **Avranches BM MS 210**, fols. `23v–25r` (ed. Keats-Rohan, 2006); French Base Mérimée **`PA00111825`** (*Ferme de la Baronnerie*).
@@ -438,7 +447,7 @@ In an official letter from astronomer **John Ewing to Benjamin Franklin** dated 
 4. **Totnes, Templar, Torre & Plympton Rolls (`1133–1254`):** Watkin, *Totnes Priory* Vol. I, pp. `28, 32`; *Red Book* I:257–258, 396; *PRS* 1 (`5 Hen II`, `12 Bizanciis`); Lees, *Records of the Templars in England* (`1935`), pp. `60, 62`; `TNA E 164/19` fols. `64b–65, 96` (Torre Cartulary); `TNA DL 25/199–202` (Chedzoy seals); `TNA C 60/2 m. 8d` (*Rot. Obl.* pp. `235–236, 274`, `11 Dec. 1204`); *Close Rolls* II:576, 578 (`1234`); *Devon FoF* I Nos. `345`, `543/475` (`1238, 1254` Throwleigh).
 
 ### Early Modern, Colonization & American Primary Sources (`1559–1880`)
-5. **Exeter Guild & Clerical Records (`1559–1675`):** William Cotton, *An Elizabethan Guild of the City of Exeter* (1873, Archive.org); `exeter.ac.uk` (`Richard Prouze`, Broadhempston almshouses); Walker's *Sufferings of the Clergy* (`Ven. Edward Cotton`, d. 1647); Exeter Cathedral & Oxford registers (`Ven. Edward Cotton D.D.`, d. 1675).
+5. **Exeter Guild, Municipal & Clerical Records (`1559–1675`):** Historical Manuscripts Commission, ***Report on the Records of the City of Exeter*** (Vol. `73`, `1916`, BHO [`pp. 99–133`](https://www.british-history.ac.uk/hist-mss-comm/vol73/pp99-133) & Archive.org `repcityexeter00greauoft`: **`L. 171`**, `Nov. 1615`, `John Prouz` to Bishop `William Cotton` re `Mr. John Hazard`; **`L. 226 / L. 229`**, `June–July 1622`, `William Prous` private meeting w/ `Mr. Secretarie Calverte`); William Cotton, *An Elizabethan Guild of the City of Exeter* (1873, Archive.org); `exeter.ac.uk` (`Richard Prouze`, Broadhempston almshouses); Walker's *Sufferings of the Clergy* (`Ven. Edward Cotton`, d. 1647); Exeter Cathedral & Oxford registers (`Ven. Edward Cotton D.D.`, d. 11 Nov. 1675).
 6. **Virginia Company & Early Musters (`1618–1625`):** Susan Myra Kingsbury, *The Records of the Virginia Company of London* (`Capt. Edward Brewster`); *Virginia Magazine of History and Biography* (`John Brewer`, `George Prowse`); Hotten, *Original Lists of Persons of Quality* (`Richard Alford`, `1624/25`).
 7. **Maryland–New London `Prous / Hill / Brewster` Records (`1666–1668`):** ***Archives of Maryland*, Vol. 60, pp. `18–20`** & **Vol. 53, p. `542`** (`msa.maryland.gov` — `19 Apr. 1666`, `"The Guift"` at `Chingamuckson`); Frances Manwaring Caulkins, *History of New London, Connecticut* (`Charles Hill` m. `Ruth [Brewster] Picket`, July `1668`).
 8. **`Edward Cotton` (`1653` Will) & Unmerged `Edward Cottam` (`1642–1649`) Primary Records:** Maryland Prerogative Court **`Libr B`, pp. `46–49`** (`ARK 3:1:3Q9M-C914-L4DY-9` & `3Q9M-C914-L4DL-N`, ocular read, `8/8` `Cotton`); ***Archives of Maryland Online*** (`msa.maryland.gov`): **Vol. 1** pp. `143, 169, 174, 219–220`; **Vol. 3** pp. `121, 123, 478`; **Vol. 4** pp. `96, 139, 183, 190, 378–379, 403, 427–462, 497, 523, 529, 543`; **Vol. 10** pp. `143, 276–277, 345`; **Vol. 49** pp. `19–22, 86, 135`; **Vol. 51** pp. `254–256` (`18 Apr. 1653` will ref.); Jane Baldwin Cotton, *The Maryland Calendar of Wills*, Vol. I (p. `44` / `Liber 1`, `4 / 22 Apr. 1653`, original image scan pending). English contrast: *Petitions to the House of Lords (1648)* **`HL/PO/JO/10/1/253`** (BHO); *Alumni Oxonienses 1500–1714*; Exeter Consistory Court (`Feb. 1647/48`).

@@ -1279,7 +1279,7 @@
     <td style="padding:2px 4px;font-family:Consolas,monospace;color:#7a5b1e;white-space:nowrap;">S-177</td>
     <td style="padding:2px 4px;color:#0c2340;">Prouses Point (100 ac.), Prouse Parke (300 ac.) &amp; Sprouse His Fortune (100 ac.)</td>
     <td style="padding:2px 4px;color:#333;">George Prouse II (1642–1696) &amp; Mary Alford</td>
-    <td style="padding:2px 4px;font-family:Consolas,monospace;white-space:nowrap;">38.6867, -76.1708</td>
+    <td style="padding:2px 4px;font-family:Consolas,monospace;white-space:nowrap;">38.7818, -76.2485</td>
     <td style="padding:2px 4px;font-family:Consolas,monospace;">W-18</td>
   </tr><tr style="border-bottom:1px solid #e5e7eb;">
     <td style="padding:2px 4px;font-family:Consolas,monospace;font-weight:bold;white-space:nowrap;">P-211</td>
@@ -20274,7 +20274,7 @@
       </Folder>
       <Folder id="h-55">
         <name>[H-55] George Prouse II (1642–1696) &amp; Mary Alford (1 property)</name>
-        <description>George Prouse / Prous · Mary Alford | c. 1642–1696 | Properties: [P-179] Prouses Point (100 ac.), Prouse Parke (300 ac.) &amp; Sprouse His Fortune (100 ac.) (38.6867, -76.1708)</description>
+        <description>George Prouse / Prous · Mary Alford | c. 1642–1696 | Properties: [P-179] Prouses Point (100 ac.), Prouse Parke (300 ac.) &amp; Sprouse His Fortune (100 ac.) (38.7818, -76.2485)</description>
         <Placemark id="pin-179">
           <name>[P-179] Prouses Point (100 ac.), Prouse Parke (300 ac.) &amp; Sprouse His Fortune (100 ac.) — George Prouse II (1642–1696) &amp; Mary Alford (1665–1696 (will 15 Jan. / 4 Feb. 1695/6))</name>
           <styleUrl>#st_colonial</styleUrl>
@@ -20299,15 +20299,15 @@
             <Data name="holding_dates"><value>1665–1696 (will 15 Jan. / 4 Feb. 1695/6)</value></Data>
             <Data name="spouse"><value>Mary Alford (Talbot Co. Alford tie — John &amp; Mathias Alford; Devon origin flagged open)</value></Data>
             <Data name="property"><value>Prouses Point (100 ac.), Prouse Parke (300 ac.) &amp; Sprouse His Fortune (100 ac.)</value></Data>
-            <Data name="region"><value>Choptank River, Talbot County, Maryland, USA</value></Data>
-            <Data name="canonical_latitude"><value>38.6867</value></Data>
-            <Data name="canonical_longitude"><value>-76.1708</value></Data>
+            <Data name="region"><value>Broad Creek / Prouse's Cove (SW of St. Michaels), Talbot County, Maryland, USA</value></Data>
+            <Data name="canonical_latitude"><value>38.7818</value></Data>
+            <Data name="canonical_longitude"><value>-76.2485</value></Data>
             <Data name="coord_precision"><value>Approximate Riverfront Area</value></Data>
             <Data name="tenure_fee_acreage"><value>Eastern Shore patents (1665–1687) + Talbot Co. Court (1668–1670) + 1695/6 educational-bequest will</value></Data>
             <Data name="overlord"><value>Province of Maryland (Talbot County)</value></Data>
             <Data name="evidence_tier"><value>TIER 2B</value></Data>
             <Data name="primary_sources"><value>Original Will Scan (15 Jan. / 4 Feb. 1695/6, W-18 in Master Report) ; MSA Patents S1600-2969 (1665), S1600-2967 (1667), S1600-3357 (1667), S1589-9494 (1687) ; Archives of Maryland Vol. 54:428 (1668), 458 (1669), 470 (1670)</value></Data>
-            <Data name="all_person_properties_coords"><value>[P-179] Prouses Point (100 ac.), Prouse Parke (300 ac.) &amp; Sprouse His Fortune (100 ac.) (38.6867, -76.1708)</value></Data>
+            <Data name="all_person_properties_coords"><value>[P-179] Prouses Point (100 ac.), Prouse Parke (300 ac.) &amp; Sprouse His Fortune (100 ac.) (38.7818, -76.2485)</value></Data>
             <Data name="v3_audit_status"><value>UPGRADED in v3.0.2 — verified original 15 Jan. / 4 Feb. 1695/6 will scan (&quot;George Prouse&quot; body/mark G = &quot;George Prous&quot; probate!) + MSA patents S1600-2969/2967/3357 &amp; Arch. MD 54:428, 458, 470.</value></Data>
           </ExtendedData>
           <description><![CDATA[<div style="font-family:Arial,Helvetica,sans-serif;width:400px;line-height:1.45;color:#222;">
@@ -20321,8 +20321,8 @@
     <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;width:31%;padding:3px 4px 3px 0;vertical-align:top;">Orthography:</td><td style="padding:3px 0;color:#0c2340;font-family:Georgia,serif;font-style:italic;">George Prouse / Prous · Mary Alford</td></tr>
     <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Dates:</td><td style="padding:3px 0;">1665–1696 (will 15 Jan. / 4 Feb. 1695/6) <span style="color:#666;">(c. 1642–1696)</span></td></tr>
     <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Spouse:</td><td style="padding:3px 0;">Mary Alford (Talbot Co. Alford tie — John &amp; Mathias Alford; Devon origin flagged open)</td></tr>
-    <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Location:</td><td style="padding:3px 0;">Choptank River, Talbot County, Maryland, USA <span style="color:#666;">[United States]</span></td></tr>
-    <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Coordinates:</td><td style="padding:3px 0;font-family:Consolas,monospace;color:#0c2340;font-weight:bold;">38.6867° N, 76.1708° W<br/><span style="font-weight:normal;font-size:0.86em;color:#555;">Decimal: 38.6867, -76.1708 · KML: -76.1708,38.6867,0</span></td></tr>
+    <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Location:</td><td style="padding:3px 0;">Broad Creek / Prouse's Cove (SW of St. Michaels), Talbot County, Maryland, USA <span style="color:#666;">[United States]</span></td></tr>
+    <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Coordinates:</td><td style="padding:3px 0;font-family:Consolas,monospace;color:#0c2340;font-weight:bold;">38.7818° N, 76.2485° W<br/><span style="font-weight:normal;font-size:0.86em;color:#555;">Decimal: 38.7818, -76.2485 · KML: -76.2485,38.7818,0</span></td></tr>
     <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Precision:</td><td style="padding:3px 0;color:#444;">Approximate Riverfront Area</td></tr>
     <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Tenure / Fee:</td><td style="padding:3px 0;font-weight:bold;color:#8a641b;">Eastern Shore patents (1665–1687) + Talbot Co. Court (1668–1670) + 1695/6 educational-bequest will</td></tr>
     <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Sub-Tracts:</td><td style="padding:3px 0;font-size:0.88em;color:#1f2937;">• Prouses Point (100 ac., 1665, MSA S1600-2969)<br/>• Prouse Parke (300 ac., 1667, MSA S1600-2967)<br/>• Sprouse His Fortune (100 ac., 1667, MSA S1600-3357)<br/>• Sprouse His Mount / Sproucess Mount (50 ac., 1687, MSA S1589-9494)<br/>• Walker’s Choice (1/2 tract, 1685, ARK 3Q9M-C9BS-M95X-X)</td></tr>
@@ -20338,7 +20338,7 @@
       <tbody><tr style="background:#fdf6e3;border-bottom:1px solid #e5e7eb;">
       <td style="padding:3px 4px;font-family:Consolas,monospace;font-size:0.8em;color:#7a5b1e;white-space:nowrap;">P-179</td>
       <td style="padding:3px 4px;font-weight:bold;color:#0c2340;">★ Prouses Point (100 ac.), Prouse Parke (300 ac.) &amp; Sprouse His Fortune (100 ac.)</td>
-      <td style="padding:3px 4px;color:#555;white-space:nowrap;font-family:Consolas,monospace;font-size:0.82em;">38.6867, -76.1708</td>
+      <td style="padding:3px 4px;color:#555;white-space:nowrap;font-family:Consolas,monospace;font-size:0.82em;">38.7818, -76.2485</td>
     </tr></tbody>
     </table>
   </div>
@@ -20356,7 +20356,7 @@
   </div>
 </div>]]></description>
           <Point>
-            <coordinates>-76.17080,38.68670,0</coordinates>
+            <coordinates>-76.24846,38.78180,0</coordinates>
           </Point>
         </Placemark>
       </Folder>
@@ -24732,18 +24732,18 @@
           <Data name="classification"><value>PRIMARY-PROVED</value></Data>
           <Data name="from_place_key"><value>oxford_talbot_md</value></Data>
           <Data name="from_site_id"><value>S-177</value></Data>
-          <Data name="from_lat"><value>38.6867</value></Data>
-          <Data name="from_lon"><value>-76.1708</value></Data>
+          <Data name="from_lat"><value>38.7818</value></Data>
+          <Data name="from_lon"><value>-76.2485</value></Data>
           <Data name="to_place_key"><value>springfield_tn</value></Data>
           <Data name="to_site_id"><value>S-183</value></Data>
           <Data name="to_lat"><value>36.4994</value></Data>
           <Data name="to_lon"><value>-86.8786</value></Data>
           <Data name="note"><value>Post-Revolutionary move of George Sprouse (1757–1845).</value></Data>
         </ExtendedData>
-        <description><![CDATA[<div style="font-family:Arial,sans-serif;width:340px;color:#222;"><div style="font-family:Consolas,monospace;font-size:0.75em;font-weight:bold;color:#7a5b1e;margin-bottom:3px;">A-18 · PRIMARY-PROVED · S-177 → S-183</div><h3 style="color:#0c2340;border-bottom:2px solid #c5a059;margin:0 0 6px 0;padding-bottom:3px;">U.S. Frontier Migration: Talbot Co. MD → Caroline Co. MD → Robertson Co. TN</h3><p style="margin:0;font-size:0.9em;">Post-Revolutionary move of George Sprouse (1757–1845).</p><p style="margin:6px 0 0 0;font-family:Consolas,monospace;font-size:0.8em;color:#555;">From (S-177): 38.6867, -76.1708<br/>To (S-183): 36.4994, -86.8786</p></div>]]></description>
+        <description><![CDATA[<div style="font-family:Arial,sans-serif;width:340px;color:#222;"><div style="font-family:Consolas,monospace;font-size:0.75em;font-weight:bold;color:#7a5b1e;margin-bottom:3px;">A-18 · PRIMARY-PROVED · S-177 → S-183</div><h3 style="color:#0c2340;border-bottom:2px solid #c5a059;margin:0 0 6px 0;padding-bottom:3px;">U.S. Frontier Migration: Talbot Co. MD → Caroline Co. MD → Robertson Co. TN</h3><p style="margin:0;font-size:0.9em;">Post-Revolutionary move of George Sprouse (1757–1845).</p><p style="margin:6px 0 0 0;font-family:Consolas,monospace;font-size:0.8em;color:#555;">From (S-177): 38.7818, -76.2485<br/>To (S-183): 36.4994, -86.8786</p></div>]]></description>
         <LineString>
           <tessellate>1</tessellate>
-          <coordinates>-76.17080,38.68670,0 -77.54240,38.46717,0 -78.90537,38.23175,0 -80.25925,37.98067,0 -81.60362,37.71418,0 -82.93808,37.43254,0 -84.26228,37.13601,0 -85.57588,36.82487,0 -86.87860,36.49940,0</coordinates>
+          <coordinates>-76.24846,38.78180,0 -77.54240,38.46717,0 -78.90537,38.23175,0 -80.25925,37.98067,0 -81.60362,37.71418,0 -82.93808,37.43254,0 -84.26228,37.13601,0 -85.57588,36.82487,0 -86.87860,36.49940,0</coordinates>
         </LineString>
       </Placemark>
       <Placemark id="arc-19">
@@ -24989,14 +24989,14 @@
           <Data name="from_lon"><value>-3.5300</value></Data>
           <Data name="to_place_key"><value>oxford_talbot_md</value></Data>
           <Data name="to_site_id"><value>S-177</value></Data>
-          <Data name="to_lat"><value>38.6867</value></Data>
-          <Data name="to_lon"><value>-76.1708</value></Data>
+          <Data name="to_lat"><value>38.7818</value></Data>
+          <Data name="to_lon"><value>-76.2485</value></Data>
           <Data name="note"><value>Great-circle corridor; direct baptism/emigration link from Exeter to George Prouse II (1642–1696) requires primary check.</value></Data>
         </ExtendedData>
-        <description><![CDATA[<div style="font-family:Arial,sans-serif;width:340px;color:#222;"><div style="font-family:Consolas,monospace;font-size:0.75em;font-weight:bold;color:#7a5b1e;margin-bottom:3px;">A-29 · OPEN SEAM · S-112 → S-177</div><h3 style="color:#0c2340;border-bottom:2px solid #c5a059;margin:0 0 6px 0;padding-bottom:3px;">OPEN TRANSATLANTIC BRIDGE: Exeter (Devon) ⋯ Talbot Co. (MD)</h3><p style="margin:0;font-size:0.9em;">Great-circle corridor; direct baptism/emigration link from Exeter to George Prouse II (1642–1696) requires primary check.</p><p style="margin:6px 0 0 0;font-family:Consolas,monospace;font-size:0.8em;color:#555;">From (S-112): 50.7225, -3.5300<br/>To (S-177): 38.6867, -76.1708</p></div>]]></description>
+        <description><![CDATA[<div style="font-family:Arial,sans-serif;width:340px;color:#222;"><div style="font-family:Consolas,monospace;font-size:0.75em;font-weight:bold;color:#7a5b1e;margin-bottom:3px;">A-29 · OPEN SEAM · S-112 → S-177</div><h3 style="color:#0c2340;border-bottom:2px solid #c5a059;margin:0 0 6px 0;padding-bottom:3px;">OPEN TRANSATLANTIC BRIDGE: Exeter (Devon) ⋯ Talbot Co. (MD)</h3><p style="margin:0;font-size:0.9em;">Great-circle corridor; direct baptism/emigration link from Exeter to George Prouse II (1642–1696) requires primary check.</p><p style="margin:6px 0 0 0;font-family:Consolas,monospace;font-size:0.8em;color:#555;">From (S-112): 50.7225, -3.5300<br/>To (S-177): 38.7818, -76.2485</p></div>]]></description>
         <LineString>
           <tessellate>1</tessellate>
-          <coordinates>-3.53000,50.72250,0 -6.78422,51.26623,0 -10.10964,51.71770,0 -13.49493,52.07354,0 -16.92702,52.33099,0 -20.39140,52.48798,0 -23.87252,52.54321,0 -27.35430,52.49623,0 -30.82061,52.34742,0 -34.25586,52.09802,0 -37.64544,51.75002,0 -40.97614,51.30616,0 -44.23649,50.76974,0 -47.41691,50.14461,0 -50.50984,49.43496,0 -53.50968,48.64527,0 -56.41272,47.78015,0 -59.21693,46.84429,0 -61.92181,45.84235,0 -64.52813,44.77889,0 -67.03772,43.65833,0 -69.45324,42.48492,0 -71.77801,41.26268,0 -74.01583,39.99542,0 -76.17080,38.68670,0</coordinates>
+          <coordinates>-3.53000,50.72250,0 -6.78422,51.26623,0 -10.10964,51.71770,0 -13.49493,52.07354,0 -16.92702,52.33099,0 -20.39140,52.48798,0 -23.87252,52.54321,0 -27.35430,52.49623,0 -30.82061,52.34742,0 -34.25586,52.09802,0 -37.64544,51.75002,0 -40.97614,51.30616,0 -44.23649,50.76974,0 -47.41691,50.14461,0 -50.50984,49.43496,0 -53.50968,48.64527,0 -56.41272,47.78015,0 -59.21693,46.84429,0 -61.92181,45.84235,0 -64.52813,44.77889,0 -67.03772,43.65833,0 -69.45324,42.48492,0 -71.77801,41.26268,0 -74.01583,39.99542,0 -76.24846,38.78180,0</coordinates>
         </LineString>
       </Placemark>
       <Placemark id="arc-30">
