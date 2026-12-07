@@ -20,26 +20,20 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-          cache: 'npm'
       - name: Setup Pages
         uses: actions/configure-pages@v4
-        with:
-          static_site_generator: next
-          enablement: true
-      - name: Install dependencies
-        run: npm ci
-      - name: Build with Next.js (Dev)
+      - name: Stage static research archive (Dev)
         run: |
-          echo "Building for dev/staging environment"
-          npm run build
+          rm -rf _site
+          mkdir -p _site/pirou-probus-prous-prouz-prouse-sprouse _site/monograph
+          cp -a research/cross_shire_coattestation_study_2026/. _site/
+          cp -a research/cross_shire_coattestation_study_2026/. _site/pirou-probus-prous-prouz-prouse-sprouse/
+          printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=../"><script>location.replace("../"+location.search+location.hash);</script>\n' > _site/monograph/index.html
+          touch _site/.nojekyll
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./out
+          path: ./_site
 
   deploy:
     environment:

@@ -1,105 +1,28 @@
-# Sprouse-Prouse-Prous-Prouz-Prowse-Preaux-Family-Research
+# Pirou · Probus · Prous · Prouz · Prouse · Sprouse Research Archive
 
-Family Lineage Research - A Next.js static site showcasing eight centuries of the Sprouse-Prouse family's commercial history.
+**Live Site:** https://jasonsprouse.github.io/Pirou-Probus-Prouz-Sprouse-Research-Archive/
 
-## Overview
+An ocularly audited primary-source digital monograph and interactive archival apparatus examining the cross-shire co-attestation networks of **Normandy (`de Pirou`, `de la Haye`)**, **Devon (`Probus`, `le Pruz`, `le Prouz`)**, **Somerset (`Chedzoy`, `Montagu`, `Brewer`)**, and **early-modern Exeter → Maryland (`Prouze`, `Prouse`, `Sprouse`)** — preserving exact manuscript orthography and strictly excluding crowd-sourced genealogy trees.
 
-This repository contains a comprehensive digital presentation of the Sprouse-Prouse family research, built as a Next.js static site with interactive maps, timelines, and genealogical data visualization.
+## Canonical Source Directory
 
-## Development
+All published portal documents, visualizers, plates, and geospatial datasets live in a single canonical static directory:
 
-### Prerequisites
+- **[`research/cross_shire_coattestation_study_2026/`](./research/cross_shire_coattestation_study_2026/)** (`index.html`, Markdown corpus, 7 interactive HTML visualizers, `bonus_plates/`, and Heritage Atlas **KML v3.0.3**).
 
-- Node.js 18+ 
-- npm
-
-### Getting Started
-
-1. Clone the repository:
-```bash
-git clone https://github.com/jasonsprouse/Sprouse-Prouse-Prous-Prouz-Prowse-Preaux-Family-Research.git
-cd Sprouse-Prouse-Prous-Prouz-Prowse-Preaux-Family-Research
-```
-
-2. Install dependencies:
-```bash
-npm install
-```
-
-3. Run the development server:
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser to see the site.
-
-### Building for Production
-
-To create a static export:
-
-```bash
-npm run build
-```
-
-The static files will be generated in the `out/` directory.
+### Core Contents
+- **Tier 1 · Primary Monograph (`1056–1355`, `91/100 · A`):** 42 ocularly audited primary records (*TNA*, *RRAN*, *CDF*, *Red Book*, Pipe Rolls, *Book of Fees*) + 9 explicit negative controls.
+- **Regal & Ducal Corpus (`c. 1015–1398`, `95.2/100 · A+`):** 17 authentic Crown/Ducal strata + 1 forgery caution (`RRAN III:326`).
+- **Master Probate, Charter & Lineage Report (`W-01`–`W-26`):** Includes ocularly verified TNA `PROB 11` wills (`PROB 11/110/359`, etc.), Maryland `Libr B pp. 46–49` (`Edward Cotton` `8/8` unmerged from `Edward Cottam`), and *HMC Vol. 73* Exeter records (`1615`, `1622`).
+- **Tier 2B · Interpretive Bonus Reads (`≤ 996–1880`, walled off from Tier 1):**
+  - **Bonus Read I (`Ed. 2.1`, `84/100 · B+`):** *The Eye of Providence: Ducal, Geopolitical & Transatlantic Synthesis*.
+  - **Bonus Read II (`68/100 · C+`):** *Esoteric Statecraft, Guild Transmission, Wycombe Valley Topographical Control & Transatlantic Kinship Networks*.
+- **Figure 7 — Heritage Atlas KML v3.0.3:** `221` indexed property pins · `184` sites · `35` migration arcs · CSV & JSON indexes (with pinpoint `Prouse's Point` St. Michaels coordinates `38.7818° N, 76.2485° W`).
 
 ## Deployment
 
-The site is automatically deployed to GitHub Pages via GitHub Actions whenever changes are pushed to the main branch. The deployment workflow:
+Pushing to `main` triggers [`.github/workflows/nextjs.yml`](./.github/workflows/nextjs.yml), which deploys `research/cross_shire_coattestation_study_2026/` directly as a zero-build static site to GitHub Pages at the repository root `/` (while also publishing the legacy `/pirou-probus-prous-prouz-prouse-sprouse/` subpath and redirecting `/monograph/` to `/` so existing citations and bookmarks continue to resolve).
 
-1. Builds the Next.js site as a static export
-2. Uploads the generated files to GitHub Pages
-3. Makes the site available at the GitHub Pages URL
+## Legacy Site History
 
-### Manual Deployment
-
-If you need to deploy manually:
-
-1. Build the site: `npm run build`
-2. The `out/` directory contains all static files
-3. Deploy the contents of `out/` to any static hosting service
-
-## Features
-
-- **Interactive Timeline**: Four eras of family history with responsive design
-- **Migration Map**: Leaflet.js-powered map showing geographical movements
-- **Relationship Web**: Interactive family alliance diagram
-- **Biographical Register**: Expandable accordion with genealogical evidence
-- **Document Viewer**: Modal system for viewing historical documents
-- **Responsive Design**: Works on desktop, tablet, and mobile devices
-
-## Tech Stack
-
-- **Next.js 15**: React framework with static site generation
-- **TypeScript**: Type-safe development
-- **Tailwind CSS**: Utility-first CSS framework
-- **Leaflet.js**: Interactive maps
-- **Vercel**: Deployment and hosting
-
-## Project Structure
-
-```
-src/
-├── app/
-│   ├── data.ts          # Family and historical data
-│   ├── globals.css      # Global styles and Tailwind
-│   ├── layout.tsx       # Root layout component
-│   └── page.tsx         # Main page component
-└── ...
-
-.github/
-└── workflows/
-    └── nextjs.yml       # GitHub Actions deployment workflow
-```
-
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Test the build: `npm run build`
-5. Submit a pull request
-
-## License
-
-MIT License - see LICENSE file for details
+The earlier Next.js *Sprouse-Prouse Commercial History* landing page was retired after commit `03ca7c1` in favor of this primary-audited research archive and remains accessible in Git history if ever needed.
