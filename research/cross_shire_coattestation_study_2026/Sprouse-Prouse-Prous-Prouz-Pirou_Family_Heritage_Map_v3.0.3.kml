@@ -962,7 +962,7 @@
   </tr><tr style="border-bottom:1px solid #e5e7eb;">
     <td style="padding:2px 4px;font-family:Consolas,monospace;font-weight:bold;white-space:nowrap;">P-064</td>
     <td style="padding:2px 4px;font-family:Consolas,monospace;color:#7a5b1e;white-space:nowrap;">S-076</td>
-    <td style="padding:2px 4px;color:#0c2340;">Hartland (Amiot le Proz — Dinham Attorney, 1194)</td>
+    <td style="padding:2px 4px;color:#0c2340;">Hartland (Amiot le Proz — Essoiner, 18 Nov. 1194)</td>
     <td style="padding:2px 4px;color:#333;">10a–10d. Osberto Probo, Osbert de Credia, Amiot &amp; Adam Probus</td>
     <td style="padding:2px 4px;font-family:Consolas,monospace;white-space:nowrap;">50.9994, -4.4444</td>
     <td style="padding:2px 4px;font-family:Consolas,monospace;">—</td>
@@ -7670,7 +7670,7 @@
     <tr><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Overlord:</td><td style="padding:3px 0;">The Crown (Escheated Honour of Mortain)</td></tr>
   </table>
   <div style="margin-top:9px;padding:7px 9px;background:#f7f9fa;border-left:4px solid #c5a059;font-size:0.89em;color:#222;">
-    <strong>Archival &amp; Historical Note:</strong><br/>Pipe Roll accounts record Sim̃ de Gedelega (1158, 5 Hen II), Reginaldus (1175), Ricardus (1178), and Osbertus de Giddelega (1182–86) answering for Gidleigh prior to Walterus &amp; Willelmus Probus. Note: BL Add. MS. 5485 f. 101 (&quot;Giles de Gidlegh&quot;) is a proved forgery.
+    <strong>Archival &amp; Historical Note:</strong><br/>Pipe Roll accounts record <strong>9a.</strong> Sim̃ de Gedelega (1158–59, 5 Hen II, PRS 1:41–42 — sole <code>12 Bizanciis</code> gold-bezant entry on roll, between Viezponte &amp; Nonant), <strong>9b.</strong> Reginaldus de Giddelega (1175–78, 2m. Dartmoor eyre, PRS 25:147), <strong>9c.</strong> Ricardus de Geddelega / Giddelega (1176–78, <code>dim. m.</code>, PRS 26:8, 27:13–14 — 1 of only 2 personally named Devon vill farmers / 17 vills; distinct from 1185 <em>Walle</em> = <code>Ricardus presbiter</code>, Lees p. 60), and <strong>9d.</strong> Osbertus de Giddelega / Geddelega (1182–86, <code>dim. m.</code> beneath Herueus de Helyon, PRS 32:116–36:153). Note: BL Add. MS. 5485 f. 101 (&quot;Giles de Gidlegh&quot;) is a proved forgery.
   </div>
   <div style="margin-top:9px;border-top:1px solid #ddd;padding-top:6px;">
     <strong style="color:#0c2340;font-size:0.88em;">All Properties Held by 9a–9d. Sim̃, Reginaldus, Ricardus &amp; Osbertus de Giddelega (1):</strong>
@@ -7702,7 +7702,7 @@
       </Folder>
       <Folder id="h-26">
         <name>[H-26] 10a–10d. Osberto Probo, Osbert de Credia, Amiot &amp; Adam Probus (4 properties)</name>
-        <description>Osberto Probo · Osbert Probi de Credia · Amiot le Proz · Adā Ꝑb⁹ (Adā Pb’) | c. 1180–1204 | Properties: [P-062] Daccombe &amp; Wille in Coffinswell (Osberto Probo, Michael &amp; Crusader Will̃s) (50.5090, -3.5530) | [P-063] Creedy / Upton Helions (Osbert Probi de Credia) (50.8060, -3.6490) | [P-064] Hartland (Amiot le Proz — Dinham Attorney, 1194) (50.9994, -4.4444) | [P-065] Plympton Castle — Adam Probus (11 Dec. 1204 Surety, 5m.) (50.3880, -4.0540)</description>
+        <description>Osberto Probo · Osbert Probi de Credia · Amiot le Proz · Adā Ꝑb⁹ (Adā Pb’) | c. 1180–1204 | Properties: [P-062] Daccombe &amp; Wille in Coffinswell (Osberto Probo, Michael &amp; Crusader Will̃s) (50.5090, -3.5530) | [P-063] Creedy / Upton Helions (Osbert Probi de Credia) (50.8060, -3.6490) | [P-064] Hartland (Amiot le Proz — Essoiner, 18 Nov. 1194) (50.9994, -4.4444) | [P-065] Plympton Castle — Adam Probus (11 Dec. 1204 Surety, 5m.) (50.3880, -4.0540)</description>
         <Placemark id="pin-062">
           <name>[P-062] Daccombe &amp; Wille in Coffinswell (Osberto Probo, Michael &amp; Crusader Will̃s) — 10a–10d. Osberto Probo, Osbert de Credia, Amiot &amp; Adam Probus (c. 1180–1196)</name>
           <styleUrl>#st_prouz</styleUrl>
@@ -7735,7 +7735,7 @@
             <Data name="overlord"><value>Brewer / Torre Abbey circle</value></Data>
             <Data name="evidence_tier"><value>TIER 1</value></Data>
             <Data name="primary_sources"><value>TNA E 164/19 (Torre Abbey Cartulary), fo. 96</value></Data>
-            <Data name="all_person_properties_coords"><value>[P-062] Daccombe &amp; Wille in Coffinswell (Osberto Probo, Michael &amp; Crusader Will̃s) (50.5090, -3.5530) | [P-063] Creedy / Upton Helions (Osbert Probi de Credia) (50.8060, -3.6490) | [P-064] Hartland (Amiot le Proz — Dinham Attorney, 1194) (50.9994, -4.4444) | [P-065] Plympton Castle — Adam Probus (11 Dec. 1204 Surety, 5m.) (50.3880, -4.0540)</value></Data>
+            <Data name="all_person_properties_coords"><value>[P-062] Daccombe &amp; Wille in Coffinswell (Osberto Probo, Michael &amp; Crusader Will̃s) (50.5090, -3.5530) | [P-063] Creedy / Upton Helions (Osbert Probi de Credia) (50.8060, -3.6490) | [P-064] Hartland (Amiot le Proz — Essoiner, 18 Nov. 1194) (50.9994, -4.4444) | [P-065] Plympton Castle — Adam Probus (11 Dec. 1204 Surety, 5m.) (50.3880, -4.0540)</value></Data>
             <Data name="v3_audit_status"><value>UPDATED from v2.0.0 #03 (Amiot) — added Coffinswell/Daccombe, Creedy, and 1204 Plympton Adam Probus!</value></Data>
           </ExtendedData>
           <description><![CDATA[<div style="font-family:Arial,Helvetica,sans-serif;width:400px;line-height:1.45;color:#222;">
@@ -7775,7 +7775,7 @@
     </tr>
 <tr style="background:#ffffff;border-bottom:1px solid #e5e7eb;">
       <td style="padding:3px 4px;font-family:Consolas,monospace;font-size:0.8em;color:#7a5b1e;white-space:nowrap;">P-064</td>
-      <td style="padding:3px 4px;font-weight:normal;color:#0c2340;">Hartland (Amiot le Proz — Dinham Attorney, 1194)</td>
+      <td style="padding:3px 4px;font-weight:normal;color:#0c2340;">Hartland (Amiot le Proz — Essoiner, 18 Nov. 1194)</td>
       <td style="padding:3px 4px;color:#555;white-space:nowrap;font-family:Consolas,monospace;font-size:0.82em;">50.9994, -4.4444</td>
     </tr>
 <tr style="background:#ffffff;border-bottom:1px solid #e5e7eb;">
@@ -7832,7 +7832,7 @@
             <Data name="overlord"><value>Honour of Berry Pomeroy / Helion</value></Data>
             <Data name="evidence_tier"><value>TIER 1</value></Data>
             <Data name="primary_sources"><value>Monograph §5–6; Devon Regional Map; Exon Domesday fols. 336b, 340</value></Data>
-            <Data name="all_person_properties_coords"><value>[P-062] Daccombe &amp; Wille in Coffinswell (Osberto Probo, Michael &amp; Crusader Will̃s) (50.5090, -3.5530) | [P-063] Creedy / Upton Helions (Osbert Probi de Credia) (50.8060, -3.6490) | [P-064] Hartland (Amiot le Proz — Dinham Attorney, 1194) (50.9994, -4.4444) | [P-065] Plympton Castle — Adam Probus (11 Dec. 1204 Surety, 5m.) (50.3880, -4.0540)</value></Data>
+            <Data name="all_person_properties_coords"><value>[P-062] Daccombe &amp; Wille in Coffinswell (Osberto Probo, Michael &amp; Crusader Will̃s) (50.5090, -3.5530) | [P-063] Creedy / Upton Helions (Osbert Probi de Credia) (50.8060, -3.6490) | [P-064] Hartland (Amiot le Proz — Essoiner, 18 Nov. 1194) (50.9994, -4.4444) | [P-065] Plympton Castle — Adam Probus (11 Dec. 1204 Surety, 5m.) (50.3880, -4.0540)</value></Data>
             <Data name="v3_audit_status"><value>UPDATED from v2.0.0 #03 (Amiot) — added Coffinswell/Daccombe, Creedy, and 1204 Plympton Adam Probus!</value></Data>
           </ExtendedData>
           <description><![CDATA[<div style="font-family:Arial,Helvetica,sans-serif;width:400px;line-height:1.45;color:#222;">
@@ -7872,7 +7872,7 @@
     </tr>
 <tr style="background:#ffffff;border-bottom:1px solid #e5e7eb;">
       <td style="padding:3px 4px;font-family:Consolas,monospace;font-size:0.8em;color:#7a5b1e;white-space:nowrap;">P-064</td>
-      <td style="padding:3px 4px;font-weight:normal;color:#0c2340;">Hartland (Amiot le Proz — Dinham Attorney, 1194)</td>
+      <td style="padding:3px 4px;font-weight:normal;color:#0c2340;">Hartland (Amiot le Proz — Essoiner, 18 Nov. 1194)</td>
       <td style="padding:3px 4px;color:#555;white-space:nowrap;font-family:Consolas,monospace;font-size:0.82em;">50.9994, -4.4444</td>
     </tr>
 <tr style="background:#ffffff;border-bottom:1px solid #e5e7eb;">
@@ -7898,7 +7898,7 @@
           </Point>
         </Placemark>
         <Placemark id="pin-064">
-          <name>[P-064] Hartland (Amiot le Proz — Dinham Attorney, 1194) — 10a–10d. Osberto Probo, Osbert de Credia, Amiot &amp; Adam Probus (1194 (5 Richard I))</name>
+          <name>[P-064] Hartland (Amiot le Proz — Essoiner, 18 Nov. 1194) — 10a–10d. Osberto Probo, Osbert de Credia, Amiot &amp; Adam Probus (18 Nov. 1194 (6 Richard I))</name>
           <styleUrl>#st_prouz</styleUrl>
           <ExtendedData>
             <Data name="pin_id"><value>P-064</value></Data>
@@ -7914,22 +7914,22 @@
             <Data name="will_doc_ids"><value></value></Data>
             <Data name="sub_properties"><value></value></Data>
             <Data name="alpha_letter"><value>H</value></Data>
-            <Data name="alpha_sort_key"><value>HARTLAND (AMIOT LE PROZ — DINHAM ATTORNEY, 1194)</value></Data>
+            <Data name="alpha_sort_key"><value>HARTLAND (AMIOT LE PROZ — ESSOINER, 18 NOV. 1194)</value></Data>
             <Data name="person"><value>10a–10d. Osberto Probo, Osbert de Credia, Amiot &amp; Adam Probus</value></Data>
             <Data name="orthography"><value>Osberto Probo · Osbert Probi de Credia · Amiot le Proz · Adā Ꝑb⁹ (Adā Pb’)</value></Data>
             <Data name="person_dates"><value>c. 1180–1204</value></Data>
-            <Data name="holding_dates"><value>1194 (5 Richard I)</value></Data>
+            <Data name="holding_dates"><value>18 Nov. 1194 (6 Richard I)</value></Data>
             <Data name="spouse"><value>Unrecorded (ignotae)</value></Data>
-            <Data name="property"><value>Hartland (Amiot le Proz — Dinham Attorney, 1194)</value></Data>
+            <Data name="property"><value>Hartland (Amiot le Proz — Essoiner, 18 Nov. 1194)</value></Data>
             <Data name="region"><value>Torridge, North Devon, England</value></Data>
             <Data name="canonical_latitude"><value>50.9994</value></Data>
             <Data name="canonical_longitude"><value>-4.4444</value></Data>
             <Data name="coord_precision"><value>Parish / Town Center</value></Data>
-            <Data name="tenure_fee_acreage"><value>Legal attorney/proxy in Curia Regis for the Dinham lordship</value></Data>
-            <Data name="overlord"><value>Dinham of Hartland</value></Data>
+            <Data name="tenure_fee_acreage"><value>Legal essoiner in Curia Regis for Alanus clericus de Hertilande (archival hapax; no recorded manor)</value></Data>
+            <Data name="overlord"><value>Archival hapax (no recorded manor; Hertilande plea of charter)</value></Data>
             <Data name="evidence_tier"><value>TIER 1</value></Data>
-            <Data name="primary_sources"><value>Rotuli Curiae Regis (5 Richard I, 1194), m. 5d</value></Data>
-            <Data name="all_person_properties_coords"><value>[P-062] Daccombe &amp; Wille in Coffinswell (Osberto Probo, Michael &amp; Crusader Will̃s) (50.5090, -3.5530) | [P-063] Creedy / Upton Helions (Osbert Probi de Credia) (50.8060, -3.6490) | [P-064] Hartland (Amiot le Proz — Dinham Attorney, 1194) (50.9994, -4.4444) | [P-065] Plympton Castle — Adam Probus (11 Dec. 1204 Surety, 5m.) (50.3880, -4.0540)</value></Data>
+            <Data name="primary_sources"><value>Palgrave, Rotuli Curiae Regis I:108 (6 Ric I m. 15, 18 Nov. 1194)</value></Data>
+            <Data name="all_person_properties_coords"><value>[P-062] Daccombe &amp; Wille in Coffinswell (Osberto Probo, Michael &amp; Crusader Will̃s) (50.5090, -3.5530) | [P-063] Creedy / Upton Helions (Osbert Probi de Credia) (50.8060, -3.6490) | [P-064] Hartland (Amiot le Proz — Essoiner, 18 Nov. 1194) (50.9994, -4.4444) | [P-065] Plympton Castle — Adam Probus (11 Dec. 1204 Surety, 5m.) (50.3880, -4.0540)</value></Data>
             <Data name="v3_audit_status"><value>UPDATED from v2.0.0 #03 (Amiot) — added Coffinswell/Daccombe, Creedy, and 1204 Plympton Adam Probus!</value></Data>
           </ExtendedData>
           <description><![CDATA[<div style="font-family:Arial,Helvetica,sans-serif;width:400px;line-height:1.45;color:#222;">
@@ -7937,18 +7937,18 @@
     <span style="display:inline-block;background:#0c2340;color:#f6d88c;font-size:0.72em;font-weight:bold;letter-spacing:0.06em;padding:2px 7px;border-radius:3px;">TIER 1 · PRIMARY ARCHIVAL</span>
     <span style="display:inline-block;background:#fdf6e3;color:#0c2340;border:1px solid #c5a059;font-family:Consolas,monospace;font-size:0.75em;font-weight:bold;padding:1px 6px;border-radius:3px;margin-left:4px;">P-064 · S-076 · H-26</span>
   </div>
-  <h2 style="color:#0c2340;border-bottom:2px solid #c5a059;padding-bottom:4px;margin:2px 0 6px 0;font-size:1.16em;">Hartland (Amiot le Proz — Dinham Attorney, 1194)</h2>
+  <h2 style="color:#0c2340;border-bottom:2px solid #c5a059;padding-bottom:4px;margin:2px 0 6px 0;font-size:1.16em;">Hartland (Amiot le Proz — Essoiner, 18 Nov. 1194)</h2>
   <div style="font-size:0.93em;color:#7a5b1e;font-weight:bold;margin-bottom:8px;">Holder: 10a–10d. Osberto Probo, Osbert de Credia, Amiot &amp; Adam Probus (H-26)</div>
   <table style="width:100%;border-collapse:collapse;font-size:0.88em;">
     <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;width:31%;padding:3px 4px 3px 0;vertical-align:top;">Orthography:</td><td style="padding:3px 0;color:#0c2340;font-family:Georgia,serif;font-style:italic;">Osberto Probo · Osbert Probi de Credia · Amiot le Proz · Adā Ꝑb⁹ (Adā Pb’)</td></tr>
-    <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Dates:</td><td style="padding:3px 0;">1194 (5 Richard I) <span style="color:#666;">(c. 1180–1204)</span></td></tr>
+    <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Dates:</td><td style="padding:3px 0;">18 Nov. 1194 (6 Richard I) <span style="color:#666;">(c. 1180–1204)</span></td></tr>
     <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Spouse:</td><td style="padding:3px 0;">Unrecorded (ignotae)</td></tr>
     <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Location:</td><td style="padding:3px 0;">Torridge, North Devon, England <span style="color:#666;">[England]</span></td></tr>
     <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Coordinates:</td><td style="padding:3px 0;font-family:Consolas,monospace;color:#0c2340;font-weight:bold;">50.9994° N, 4.4444° W<br/><span style="font-weight:normal;font-size:0.86em;color:#555;">Decimal: 50.9994, -4.4444 · KML: -4.4444,50.9994,0</span></td></tr>
     <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Precision:</td><td style="padding:3px 0;color:#444;">Parish / Town Center</td></tr>
-    <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Tenure / Fee:</td><td style="padding:3px 0;font-weight:bold;color:#8a641b;">Legal attorney/proxy in Curia Regis for the Dinham lordship</td></tr>
+    <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Tenure / Fee:</td><td style="padding:3px 0;font-weight:bold;color:#8a641b;">Legal essoiner in Curia Regis for Alanus clericus de Hertilande (archival hapax; no recorded manor)</td></tr>
     
-    <tr><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Overlord:</td><td style="padding:3px 0;">Dinham of Hartland</td></tr>
+    <tr><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Overlord:</td><td style="padding:3px 0;">Archival hapax (no recorded manor; Hertilande plea of charter)</td></tr>
   </table>
   <div style="margin-top:9px;padding:7px 9px;background:#f7f9fa;border-left:4px solid #c5a059;font-size:0.89em;color:#222;">
     <strong>Archival &amp; Historical Note:</strong><br/>Preserved from v2.0.0 #03 (corrected: NOT the first family member in Devon—preceded by 1133–38 Richardus probo at Totnes and 1158–86 Gidleigh accounts!). Fixed broken offline doc link.
@@ -7969,7 +7969,7 @@
     </tr>
 <tr style="background:#fdf6e3;border-bottom:1px solid #e5e7eb;">
       <td style="padding:3px 4px;font-family:Consolas,monospace;font-size:0.8em;color:#7a5b1e;white-space:nowrap;">P-064</td>
-      <td style="padding:3px 4px;font-weight:bold;color:#0c2340;">★ Hartland (Amiot le Proz — Dinham Attorney, 1194)</td>
+      <td style="padding:3px 4px;font-weight:bold;color:#0c2340;">★ Hartland (Amiot le Proz — Essoiner, 18 Nov. 1194)</td>
       <td style="padding:3px 4px;color:#555;white-space:nowrap;font-family:Consolas,monospace;font-size:0.82em;">50.9994, -4.4444</td>
     </tr>
 <tr style="background:#ffffff;border-bottom:1px solid #e5e7eb;">
@@ -7981,7 +7981,7 @@
   </div>
   <div style="margin-top:9px;border-top:1px solid #ddd;padding-top:6px;">
     <strong style="color:#0c2340;font-size:0.88em;">Primary &amp; Scholarly Citations:</strong>
-    <div style="margin-top:4px;padding:5px 7px;background:#f2f5f7;border-left:3px solid #0c2340;font-size:0.86em;color:#222;"><strong>Source 1:</strong> Rotuli Curiae Regis (5 Richard I, 1194), m. 5d</div>
+    <div style="margin-top:4px;padding:5px 7px;background:#f2f5f7;border-left:3px solid #0c2340;font-size:0.86em;color:#222;"><strong>Source 1:</strong> Palgrave, Rotuli Curiae Regis I:108 (6 Ric I m. 15, 18 Nov. 1194)</div>
   </div>
   <div style="margin-top:7px;padding:4px 7px;background:#f3f4f6;border-radius:2px;font-size:0.79em;color:#4b5563;">
     <strong>v3.0.3 Audit Status:</strong> UPDATED from v2.0.0 #03 (Amiot) — added Coffinswell/Daccombe, Creedy, and 1204 Plympton Adam Probus!
@@ -8026,7 +8026,7 @@
             <Data name="overlord"><value>Crown / Earldom of Devon (Redvers)</value></Data>
             <Data name="evidence_tier"><value>TIER 1</value></Data>
             <Data name="primary_sources"><value>TNA C 60/2 (Fine Roll 6 John, 11 Dec. 1204), m. 8d</value></Data>
-            <Data name="all_person_properties_coords"><value>[P-062] Daccombe &amp; Wille in Coffinswell (Osberto Probo, Michael &amp; Crusader Will̃s) (50.5090, -3.5530) | [P-063] Creedy / Upton Helions (Osbert Probi de Credia) (50.8060, -3.6490) | [P-064] Hartland (Amiot le Proz — Dinham Attorney, 1194) (50.9994, -4.4444) | [P-065] Plympton Castle — Adam Probus (11 Dec. 1204 Surety, 5m.) (50.3880, -4.0540)</value></Data>
+            <Data name="all_person_properties_coords"><value>[P-062] Daccombe &amp; Wille in Coffinswell (Osberto Probo, Michael &amp; Crusader Will̃s) (50.5090, -3.5530) | [P-063] Creedy / Upton Helions (Osbert Probi de Credia) (50.8060, -3.6490) | [P-064] Hartland (Amiot le Proz — Essoiner, 18 Nov. 1194) (50.9994, -4.4444) | [P-065] Plympton Castle — Adam Probus (11 Dec. 1204 Surety, 5m.) (50.3880, -4.0540)</value></Data>
             <Data name="v3_audit_status"><value>UPDATED from v2.0.0 #03 (Amiot) — added Coffinswell/Daccombe, Creedy, and 1204 Plympton Adam Probus!</value></Data>
           </ExtendedData>
           <description><![CDATA[<div style="font-family:Arial,Helvetica,sans-serif;width:400px;line-height:1.45;color:#222;">
@@ -8048,7 +8048,7 @@
     <tr><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Overlord:</td><td style="padding:3px 0;">Crown / Earldom of Devon (Redvers)</td></tr>
   </table>
   <div style="margin-top:9px;padding:7px 9px;background:#f7f9fa;border-left:4px solid #c5a059;font-size:0.89em;color:#222;">
-    <strong>Archival &amp; Historical Note:</strong><br/>Standing directly next to Guido de Brettevill̃ (20 marks), Adā Ꝑb⁹ [Adam Probus] pledged 5 marks among the 13 Plympton sureties before Sheriffs William Brewer &amp; Montagu—a 70-year repeat of Totnes Deed V (#3 Wido de Britavilla + #9 Richardus probo).
+    <strong>Archival &amp; Historical Note:</strong><br/>Standing 10th of 13 Devon sureties (exact 250m. Devon half of Earl Wm. de Redvers’s 500m. fine: Sim̃ fil̃ Rog̃ 29m., Ric̃ Pevel̃ 40m., Roƀ de Aubemarle 50m., Ric̃ d̃ Hiduñ 10m., Guido de Brettevill̃ 20m., Will̃s le Bastard 10m., Rad’ le Despenser 10m., Rob̃ de la Cnoll̃ 10m., Sansoñ de Plimtoñ 40m., <strong>10d.</strong> Adā Ꝑb⁹ [Adam Probus] 5m., NO <em>de</em>, Rog̃ de Langeford 20m., Jord̃ fil̃ T’rici 3m., Philipp⁹ de Sede 3m.) — a 70-year repeat of Totnes Deed V (#3 Wido de Britavilla + #9 Richardus probo). <strong>Homonym Control (10e):</strong> <code>Rog’ Pbo</code>, royal crossbowman (<em>balistarius</em>, 6 Apr. 1205, TNA C 54/1 / RLC I p. 26b, class e2), is explicitly disambiguated from 10d &amp; the Devon Gidleigh patriline.
   </div>
   <div style="margin-top:9px;border-top:1px solid #ddd;padding-top:6px;">
     <strong style="color:#0c2340;font-size:0.88em;">All Properties Held by 10a–10d. Osberto Probo, Osbert de Credia, Amiot &amp; Adam Probus (4):</strong>
@@ -8066,7 +8066,7 @@
     </tr>
 <tr style="background:#ffffff;border-bottom:1px solid #e5e7eb;">
       <td style="padding:3px 4px;font-family:Consolas,monospace;font-size:0.8em;color:#7a5b1e;white-space:nowrap;">P-064</td>
-      <td style="padding:3px 4px;font-weight:normal;color:#0c2340;">Hartland (Amiot le Proz — Dinham Attorney, 1194)</td>
+      <td style="padding:3px 4px;font-weight:normal;color:#0c2340;">Hartland (Amiot le Proz — Essoiner, 18 Nov. 1194)</td>
       <td style="padding:3px 4px;color:#555;white-space:nowrap;font-family:Consolas,monospace;font-size:0.82em;">50.9994, -4.4444</td>
     </tr>
 <tr style="background:#fdf6e3;border-bottom:1px solid #e5e7eb;">

@@ -26,7 +26,7 @@
 | **Embedded Primary Maryland MS Clippings** *(inside `media_1788751217987.pdf`)* | **5** MS clips | `1653–1778` | Direct visual read (`1653` Cotton, `1695/6` George Prouse, `1721/2` birth, `1773` acct., `1808` TN) |
 | ***Archives of Maryland Online* (*AOMOL*) Primary Entries** *(Cotton & Prous)* | **20+** roll citations | `1642–1679` | Host-verified live browser audit on `msa.maryland.gov` + Vol. 54/60 records |
 | **Post-Revolutionary & Frontier Primary Anchors** *(TN, IL, MO)* | **10+** records | `1770–1880` | *Founders Online*, *Papers of Abraham Lincoln*, 1808 minute book, warrants, census |
-| **Spatial Heritage Atlas (`KML v3.0.3`)** | **210** pins · **35** arcs | `≤ 996–1880` | `184` unique canonical coordinates · `75` person sub-folders · `0` XML errors |
+| **Spatial Heritage Atlas (`KML v3.0.3`)** | **221** pins · **35** arcs | `≤ 996–1880` | `184` unique canonical coordinates · `75` person sub-folders · `0` XML errors |
 | **Explicitly Excluded Personal Email PDFs** | **7** excluded | `2025` | Outlook mentoring emails (`4-22.pdf`–`6-26.pdf`) omitted entirely |
 
 ### Evidence-Tier Key
@@ -58,11 +58,15 @@ flowchart TD
 
     subgraph E2["Era II: Somerset, Wiltshire & Pre-1212 Devon Pool (1120-1212)"]
         S1["Robert de Pirou (Warminster, Kilve) -> Sheepwash 1185-86"]
-        S2["Chedzoy de Pirou (Alfred -> Alexander -> William -> Richard, DL 25/199-202)"]
-        D1["Devon Probus Pool (1133-38 Totnes Deed V, 1158-86 Gidleigh, 1204 Plympton)"]
+        S2["Chedzoy de Pirou: 7. Alexander -> 8. William -> 10. Richard (DEPIROIO; 1207 Aldgate Ricardum le Pruz)"]
+        D1["6a. Ricardus probus & 6b. Galterus (1133-65) · 9a-9d. Sim, Reginaldus, Ricardus & Osbertus de Giddelega (1158-86)"]
+        D2["10a. Osberto Probo, Michael & Wills (Daccombe) · 10b. Osbert de Credia · 10c. Amiot le Proz (1194) · 10d. Adam Probus (1204) · 12. Walterus Probus (1210-12)"]
+        D3["Control 10e. Rog' Pbo (1205 royal crossbowman, RLC I:26b — disambiguated homonym)"]
         N4 --> S1
         N4 --> S2
         S2 -.->|"Open Pre-1212 Seam (No surviving paternity charter)"| D1
+        D1 -.-> D2
+        D2 -.->|"Disambiguated control"| D3
     end
 
     subgraph E3["Era III: Devon Patriline & Tudor-Stuart Wills (1212-1690)"]
@@ -72,7 +76,7 @@ flowchart TD
         P4["Laurence Prouz, arm. (1480-1548, First Swordbearer of Exeter)"]
         P5["Exeter Mayoral Wills: W-08 (1607), W-10 & W-11 (1650), W-13 (1677/8)"]
         P6["London Vintry Branch: Eye (Suffolk) -> Three Cranes, W-04 (1586/1591)"]
-        D1 --> P1
+        D2 -.-> P1
         P1 --> P2
         P2 --> P4
         P4 --> P3

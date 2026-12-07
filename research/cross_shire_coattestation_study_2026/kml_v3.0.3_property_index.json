@@ -2313,7 +2313,7 @@
       "layerName": "04. Devon Probus / de Gedelega / le Prouz (1133–1690)",
       "profileId": "H-25",
       "person": "9a–9d. Sim̃, Reginaldus, Ricardus & Osbertus de Giddelega",
-      "orthography": "Sim̃ de Gedelega · Reginaldus · Ricardus · Osbertus de Giddelega",
+      "orthography": "Sim̃ de Gedelega · Reginaldus de Giddelega · Ricardus de Geddelega · Osbertus de Giddelega",
       "personDates": "1158–1186",
       "holdingDates": "1158–1186 (1086 Godwinus presbiter [H3])",
       "dateStart": "1086",
@@ -2335,7 +2335,7 @@
       "subProperties": [],
       "sources": [
         "Pipe Roll Society Vol. 1:41–42 (5 Hen II, 1158)",
-        "PRS Vols. 25–36 (22–32 Hen II, 1175–86)"
+        "PRS 25:147, 26:6, 26:8 (9c personal vill farmer), 27:13–14, 32–36 (1175–86); cf. Lees p. 60"
       ],
       "audit": "NEW in v3.0.0 — pre-1212 Pipe Roll holders of Gidleigh’s 72s. 1d. Mortain farm.",
       "alphaLetter": "G",
@@ -2427,11 +2427,11 @@
       "person": "10a–10d. Osberto Probo, Osbert de Credia, Amiot & Adam Probus",
       "orthography": "Osberto Probo · Osbert Probi de Credia · Amiot le Proz · Adā Ꝑb⁹ (Adā Pb’)",
       "personDates": "c. 1180–1204",
-      "holdingDates": "1194 (5 Richard I)",
+      "holdingDates": "18 Nov. 1194 (6 Richard I)",
       "dateStart": "1180",
       "dateEnd": "1204",
       "spouse": "Unrecorded (ignotae)",
-      "property": "Hartland (Amiot le Proz — Dinham Attorney, 1194)",
+      "property": "Hartland (Amiot le Proz — Essoiner, 18 Nov. 1194)",
       "region": "Torridge, North Devon, England",
       "country": "England",
       "lat": 50.9994,
@@ -2440,17 +2440,17 @@
       "displayLon": -4.4444,
       "isOffset": false,
       "precision": "Parish / Town Center",
-      "tenure": "Legal attorney/proxy in Curia Regis for the Dinham lordship",
-      "overlord": "Dinham of Hartland",
+      "tenure": "Legal essoiner in Curia Regis for Alanus clericus de Hertilande (archival hapax; no recorded manor)",
+      "overlord": "Archival hapax (no recorded manor; Hertilande plea of charter)",
       "tier": "TIER 1",
       "willDocIds": [],
       "subProperties": [],
       "sources": [
-        "Rotuli Curiae Regis (5 Richard I, 1194), m. 5d"
+        "Palgrave, Rotuli Curiae Regis I:108 (6 Ric I m. 15, 18 Nov. 1194)"
       ],
-      "audit": "UPDATED from v2.0.0 #03 (Amiot) — added Coffinswell/Daccombe, Creedy, and 1204 Plympton Adam Probus!",
+      "audit": "UPDATED from v2.0.0 #03 (Amiot) — corrected to 6 Ric I m. 15 essoiner for Alanus clericus de Hertilande!",
       "alphaLetter": "H",
-      "alphaSortKey": "HARTLAND (AMIOT LE PROZ — DINHAM ATTORNEY, 1194)"
+      "alphaSortKey": "HARTLAND (AMIOT LE PROZ — ESSOINER, 18 NOV. 1194)"
     },
     {
       "pinId": "P-065",
@@ -2477,15 +2477,17 @@
       "displayLon": -4.054,
       "isOffset": false,
       "precision": "Exact Castle Site",
-      "tenure": "Pledged 5 marks directly beside Guido de Brettevill̃ (20m.) before Sheriffs Brewer & Montagu",
+      "tenure": "10th of 13 Devon sureties (5m., exact 250m. total) beside Guido de Brettevill̃ (20m.); disambiguated from 10e. Rog’ Pbo (balistarius, 6 Apr. 1205, TNA C 54/1, RLC I:26b)",
       "overlord": "Crown / Earldom of Devon (Redvers)",
       "tier": "TIER 1",
       "willDocIds": [],
       "subProperties": [],
       "sources": [
-        "TNA C 60/2 (Fine Roll 6 John, 11 Dec. 1204), m. 8d"
+        "TNA C 60/2 (Fine Roll 6 John, 11 Dec. 1204), m. 8d",
+        "Rot. Obl. pp. 235–236, 274",
+        "Control (10e): TNA C 54/1 (RLC I:26b)"
       ],
-      "audit": "UPDATED from v2.0.0 #03 (Amiot) — added Coffinswell/Daccombe, Creedy, and 1204 Plympton Adam Probus!",
+      "audit": "UPDATED from v2.0.0 #03 — added 13-surety total & 10e Rog’ Pbo homonym control!",
       "alphaLetter": "P",
       "alphaSortKey": "PLYMPTON CASTLE — ADAM PROBUS (11 DEC. 1204 SURETY, 5M.)"
     },
@@ -10578,7 +10580,7 @@
       "properties": [
         {
           "pinId": "P-064",
-          "property": "Hartland (Amiot le Proz — Dinham Attorney, 1194)",
+          "property": "Hartland (Amiot le Proz — Essoiner, 18 Nov. 1194)",
           "profileId": "H-26",
           "person": "10a–10d. Osberto Probo, Osbert de Credia, Amiot & Adam Probus",
           "tier": "TIER 1"
@@ -14645,7 +14647,7 @@
       "profileId": "H-25",
       "xmlId": "h-25",
       "name": "9a–9d. Sim̃, Reginaldus, Ricardus & Osbertus de Giddelega",
-      "orthography": "Sim̃ de Gedelega · Reginaldus · Ricardus · Osbertus de Giddelega",
+      "orthography": "Sim̃ de Gedelega · Reginaldus de Giddelega · Ricardus de Geddelega · Osbertus de Giddelega",
       "dates": "1158–1186",
       "tier": "TIER 1",
       "layerId": "f4_prouz",

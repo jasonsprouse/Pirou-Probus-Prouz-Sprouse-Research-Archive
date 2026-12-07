@@ -220,7 +220,7 @@
           </div>
           <div class="flex items-center gap-2">
             <span class="text-[var(--muted-foreground)]">Visible Nodes:</span>
-            <span id="nodeCountBadge" class="font-mono font-bold px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">32 / 32</span>
+            <span id="nodeCountBadge" class="font-mono font-bold px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">46 / 46</span>
           </div>
         </div>
       </section>
@@ -251,7 +251,7 @@
                 <span class="font-mono text-[var(--success)] font-semibold">c. 1180–1212</span>
               </div>
               <p class="text-[var(--muted-foreground)] mt-1">
-                <code>Walterus Probus</code> (1210–12, <em>Red Book</em> II:559) &amp; <code>Willelmus Probus de Giddelegh</code> (1212, <em>BoF</em> I:98), preceded at Gidleigh by <code>Sim̃</code> (1158) &amp; <code>Osbertus</code> (1183–86). Anchors Devon <code>le Pruz → Prouz → Prowse → Sprouse</code>.
+                <code>12. Walterus Probus</code> (1210–12, <em>Red Book</em> II:559) &amp; <code>11. Willelmus Probus de Giddelegh</code> (1212, <em>BoF</em> I:98), preceded at Totnes by <code>6a. Ricardus probus</code> &amp; bro. <code>6b. Galterus</code> (1133–65), at Gidleigh by <code>9a–9d</code> (<code>Sim̃</code>, <code>Reginaldus</code>, <code>Ricardus</code>, <code>Osbertus</code>, 1158–86), and by <code>10a–10d</code> (1189–1204). Anchors Devon <code>le Pruz → Prouz → Prowse → Sprouse</code>.
               </p>
             </button>
             <button data-focus="mrca_cotentin" class="mrca-jump w-full text-left p-2.5 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] transition">
@@ -349,11 +349,11 @@
 
     const SECTORS = {
       core:            { label: 'Pre-Conquest / MRCA Apex', colorToken: '--primary', angleRange: [0, 360] },
-      devon_pruz:      { label: 'West/Mid Devon (Probus / le Pruz)', colorToken: '--chart-1', angleRange: [-142, -52] },
+      devon_pruz:      { label: 'West/Mid Devon (Probus / le Pruz)', colorToken: '--chart-1', angleRange: [-152, -50] },
       sw_pirou:        { label: 'SW & Manche (de Pirou / Piro)', colorToken: '--chart-2', angleRange: [-46, 18] },
       pratellis_piron: { label: 'Pratellis (Préaux) & Bucks Piron', colorToken: '--chart-3', angleRange: [24, 88] },
       east_england:    { label: 'East England (Pirnho / Pirar\' / Piro)', colorToken: '--chart-4', angleRange: [94, 174] },
-      continental:     { label: 'Gascon / Flemish / Prussian Homonyms', colorToken: '--chart-5', angleRange: [180, 212] }
+      continental:     { label: 'Disambiguated Homonyms (Foreign / 10e Balistarius)', colorToken: '--chart-5', angleRange: [178, 214] }
     };
 
     // Ring radii (0 = apex core, 5 = outer 14th-c. / modern archival ring)
@@ -385,17 +385,37 @@
         status: 'ROYAL ASSEMBLY'
       },
       {
-        id: 'mortain_1086', ring: 1, angle: -112, sector: 'devon_pruz', year: 1086,
+        id: 'mortain_1086', ring: 1, angle: -120, sector: 'devon_pruz', year: 1086,
         short: '1086 Mortain: Ghiderleia',
         orthography: 'Ghiderleia / Chiderleia (Count Robert of Mortain; tenant Godwinus presbiter, 5s.)',
         particle: 'toponym', region: 'Mid/West Devon (Dartmoor)',
-        source: 'Exon & Exchequer Domesday Book, Devon 15,7; 1130 Pipe Roll pp. 152–158 (absent under Stephen of Blois)',
-        quote: 'Count Robert of Mortain holds Ghiderleia in chief; forfeited 1106 (Tinchebrai), held c. 1113–1135 by Stephen of Blois, resumed by Henry II at 72s. 1d. fee-farm.',
+        source: 'Exon & Exchequer Domesday Book, Devon 15,7; Pipe Rolls 2–4 Hen II (Reichel, TDA 44:349–350: resumed to 72s. 1d. fee-farm)',
+        quote: 'Count Robert of Mortain holds Ghiderleia in chief (5s. under Godwinus presbiter); by 2–4 Hen II accounted as a 72s. 1d. royal Mortain fee-farm (Reichel TDA 44:349–350).',
         url: 'https://opendomesday.org/',
         status: 'VERIFIED'
       },
       {
-        id: 'pomeroy_1122', ring: 1, angle: -64, sector: 'devon_pruz', year: 1123,
+        id: 'ricardus_probus_1133', ring: 1, angle: -95, sector: 'devon_pruz', year: 1135,
+        short: '6a. Ricardus probus (1133–65, Totnes)',
+        orthography: 'Richardus probo (1133–38, #9 Deed V) · Ricardus probus (c. 1140, #7 Deed XXII) · Ricardus the honest (probus) (1162–65, #21 Deed XXI)',
+        particle: 'none (Probus)', region: 'Totnes Priory, Galmpton & Dartington, Devon',
+        source: 'Watkin, Totnes Priory Vol. I, Deed V (pp. 27–33, #3 Wido de Britavilla, #7 Rogerius de Regne, #9 Richardus probo, #17 Osbertus f. Suhardus); Deed XXII (pp. 38–39); Deed XXI (pp. 58–59)',
+        quote: 'Origin (e1): Earliest datable Devon Probus across 3 Honour of Totnes deeds! Stood directly beside #3 Wido de Britavilla (repeating 70 yrs later as Guido de Brettevill̃ + 10d. Adā Ꝑb⁹ in 1204) and bro. #8 Galterus (6b). Direct parentage to 1212 Willelmus Probus unrecorded.',
+        url: 'https://archive.org/details/cu31924091781322',
+        status: 'EARLIEST PROBUS'
+      },
+      {
+        id: 'galterus_1140', ring: 1, angle: -77, sector: 'devon_pruz', year: 1140,
+        short: '6b. Galterus (c. 1140, bro. of 6a)',
+        orthography: '"7 Ricardus probus. 8 Galterus his brother." (Galmatum / Galmpton)',
+        particle: 'fraternal pair', region: 'Galmpton (beside Churston Ferrers & Berry Pomeroy), Devon',
+        source: 'Watkin, Totnes Priory Vol. I, Deed XXII (c. 1140, pp. 38–39)',
+        quote: 'Origin (e1): Attested brother of Ricardus probus (6a) in position #8 directly after #7 Ricardus probus. Establishes the earliest Devon Richard + Walter fraternal naming pair (~70 yrs before 1210–12 Walterus Probus, entry 12).',
+        url: 'https://archive.org/details/cu31924091781322',
+        status: 'VERIFIED'
+      },
+      {
+        id: 'pomeroy_1122', ring: 1, angle: -56, sector: 'devon_pruz', year: 1123,
         short: '1122–23 Berry Pomeroy & Devon Barons',
         orthography: '1086 Ralph de Pomeroy (Cridia/Bravordina; Gatecumb = Ansger cook, added pre-1166) · 1122 Henry de la Pommeraye + Wm. de Pirou · 1123 Jocelyn de Pomeroy, Redvers, Johel of Barnstaple & Guy of Totnes · 1131/1151 La Haye + Pomeroy',
         particle: '5th corridor', region: 'Berry Pomeroy / Barnstaple / Totnes / Exeter',
@@ -437,43 +457,83 @@
 
       // RING 2 — EARLY REGIONAL BRANCHES (1140–1199)
       {
-        id: 'amiot_1194', ring: 2, angle: -134, sector: 'devon_pruz', year: 1194,
-        short: '1194 Amiot le Proz (Hartland)',
-        orthography: 'Amiot le Proz (for Alanus clericus de Hertilande)',
+        id: 'amiot_1194', ring: 2, angle: -148, sector: 'devon_pruz', year: 1194,
+        short: '10c. Amiot le Proz (18 Nov. 1194)',
+        orthography: 'Amiot le Proz (essoiner for Alanus clericus de Hertilande)',
         particle: 'le', region: 'Hartland, West Devon',
-        source: 'Palgrave, Rotuli Curiae Regis Vol. 1, p. 108 (Mich. 6 Ric I, Oct–Dec 1194)',
-        quote: 'Devon. Alanus clericus de Hertilande ess. se de m. ve. versus Johannem de Gerton & Anneis uxorem ejus, de plac. cart. per Amiot le Proz. Earliest dated West Devon le Proz record (Hartland).',
-        url: 'https://archive.org/stream/rotulicuriregis00commgoog/rotulicuriregis00commgoog_djvu.txt',
+        source: 'Palgrave, Rotuli Curiae Regis Vol. 1, p. 108 (18 Nov. 1194, 6 Ric I m. 15)',
+        quote: 'Origin (e1): Devon. Alanus clericus de Hertilande ess. se de m. ve. versus Johannem de Gerton & Anneis uxorem ejus, de plac. cart. per Amiot le Proz. Same term as Chedesia Willelmi de Pirou — earliest dated Devon vernacular le Proz (archival hapax; no recorded manor).',
+        url: 'https://archive.org/details/rotulicuriregis00commgoog',
         status: 'KEY PROOF'
       },
       {
-        id: 'osbert_gid', ring: 2, angle: -102, sector: 'devon_pruz', year: 1184,
-        short: '1158 Sim̃ & 1184 Osbertus de Giddelega',
-        orthography: 'Sim̃ de Gedelega (1158–59) → [H]oies de Giddeleia (1168) → Osbertus de Giddelega / Geddelega (1183–86)',
-        particle: 'de (local)', region: 'Gidleigh, Mid/West Devon',
-        source: 'Pipe Rolls 5 Hen II pp. 41–42; 14 Hen II pp. 125, 132; 30–32 Hen II pp. 77, 159, 153',
-        quote: 'Unbroken local Gidleigh tenantry on the 72s. 1d. Mortain farm immediately before Walterus/Willelmus Probus (1210–12). Zero de Pirou entries ever appear on Gidleigh\'s farm line.',
-        url: 'https://archive.org/details/piperollsociety33pipeuoft/page/76/mode/2up',
+        id: 'sim_gedelega_1158', ring: 2, angle: -135, sector: 'devon_pruz', year: 1158,
+        short: '9a. Sim̃ de Gedelega (1158–59)',
+        orthography: 'Sim̃ de Gedelega redđ Comp̃ . de .XX. s̃. p̃ .XII. Bizanciis. In tħ liƀauit. Et Quiet⁹ est.',
+        particle: 'de (local)', region: 'Gidleigh, Mid/West Devon (Fee of Mortain)',
+        source: 'Pipe Roll 5 Hen II, PRS 1:41–42 (Rot. 6, membr. 2 in dorso, between Rob de Viezponte & Rog de Nonant); followed 14 Hen II p. 132 by [H*]oĩes de Giddeleia (2m.)',
+        quote: 'Origin (e1): Earliest named post-1086 Gidleigh holder! Sole gold-bezant (12 Bizanciis, 20d. silver each) settlement on the entire national 5 Hen II roll. Followed on the 72s. 1d. royal Mortain farm (Reichel TDA 44:349–350) by [H*]oĩes de Giddeleia (1167–68) and 9b–9d.',
+        url: 'https://archive.org/details/piperollsociety01pipeuoft/page/42/mode/1up',
+        status: 'GOLD BEZANT'
+      },
+      {
+        id: 'reginaldus_gid_1175', ring: 2, angle: -122, sector: 'devon_pruz', year: 1175,
+        short: '9b. Reginaldus de Giddelega (1175–78)',
+        orthography: 'Reginaldus de Giddelega (2 marks, Dartmoor royal forest eyre)',
+        particle: 'de (local)', region: 'Gidleigh / Dartmoor Forest, Devon',
+        source: 'Pipe Rolls 22–24 Hen II: PRS 25:147, PRS 26:6, PRS 27:13–14',
+        quote: 'Origin (e1): Amerced 2m. in the Dartmoor royal forest eyre — 2 lines below Antonius de Brueria (20m.) & directly above Ricardus homo Heruei de Helion & Otri Henrici de Pomereio, on the same account as Gillebertus de Ferrariis (10m.). Overlaps with 9c.',
+        url: 'https://archive.org/details/piperollsociety25pipeuoft/page/n182/mode/1up',
         status: 'VERIFIED'
       },
       {
-        id: 'osbert_probus', ring: 2, angle: -66, sector: 'devon_pruz', year: 1192,
-        short: 'c. 1189–99 Osberto Probo & Creedy',
-        orthography: 'Osberto Probo & Michael (pater eor. unnamed; bro. William to Jerusalem); Osbert Probi de Credia (St. Mary of Upton w/ William Helion)',
-        particle: 'none (Probus)', region: 'Daccombe/Coffinswell & Creedy/Upton Helions, Devon',
-        source: 'Torre Abbey Cartulary fo. 96 (Pole 1791 pp. 221, 235–236); Risdon p. 136; Reichel TDA 27:180 (Wm. le Espeke £30 bond); 31 Hen II p. 159 (Osbertus de Giddelega next to Herueus de Helyon)',
-        quote: 'NO printed primary source names Michael\'s father (strictly "pater eor."; TCD fo. 45 reads "Robert & Michael Yber"). Osbert Probus of Creedy sits in the exact Pomeroy/Helion complex echoed by Osbertus de Giddelega standing right beside Herueus de Helyon in 1184–85!',
-        url: 'https://archive.org/details/bim_eighteenth-century_collections-towards-a-de_pole-william-sir_1791/page/236/mode/1up',
-        status: 'CARTULARY KEY'
+        id: 'ricardus_gid_1176', ring: 2, angle: -110, sector: 'devon_pruz', year: 1176,
+        short: '9c. Ricardus de Geddelega (1176–78)',
+        orthography: 'Ricardus de Geddelega / Ricardus de Giddelega (dim. m., De auxilio burgorum et villarum)',
+        particle: 'de (local)', region: 'Gidleigh, Mid/West Devon (Fee of Mortain)',
+        source: 'Pipe Rolls 23–24 Hen II: PRS 26:8, PRS 27:13–14 (safeguard: 1185 Walle = Ricardus presbiter, Lees 1935 p. 60)',
+        quote: 'Origin (e1): One of ONLY 2 personally named Devon vill farmers (Nicholaus Rugga de Fenotri & Ricardus de Geddelega) out of 17 royal vills — proving direct personal lordship/farming responsibility at Gidleigh concurrently with 9b. Strictly distinct from 1185 Walle (Ricardus presbiter).',
+        url: 'https://archive.org/details/piperollsociety26pipeuoft/page/8/mode/1up',
+        status: 'VILL FARMER'
       },
       {
-        id: 'torre_daccombe_1164', ring: 2, angle: -86, sector: 'devon_pruz', year: 1164,
+        id: 'osbert_gid', ring: 2, angle: -97, sector: 'devon_pruz', year: 1184,
+        short: '9d. Osbertus de Giddelega (1182–86)',
+        orthography: 'Osbertus de Giddelega / Osbertus de Geddelega (dim. m., pro nammis injuste excussis)',
+        particle: 'de (local)', region: 'Gidleigh, Mid/West Devon (Fee of Mortain)',
+        source: 'Pipe Rolls 29–32 Hen II: PRS 32:116, 33:77, 34:158–159, 36:153 (Devon Sheriff Willelmus Briewerre)',
+        quote: 'Origin (e1): Last named Henry II Gidleigh Pipe Roll tenant — cleared dim. m. under Ranulf de Glanvill\'s eyre across 4 consecutive rolls, directly beneath Herueus de Helyon & beside Willelmus Bastard\' de Traci, Elyas Cofin & Stephanus de Crues. Zero de Pirou entries on Gidleigh\'s farm.',
+        url: 'https://archive.org/details/piperollsociety34pipeuoft/page/159/mode/1up',
+        status: 'VERIFIED'
+      },
+      {
+        id: 'torre_daccombe_1164', ring: 2, angle: -84, sector: 'devon_pruz', year: 1164,
         short: '1159–1239 Torre Cartulary (Willa/Daccombe)',
         orthography: '1086 Grento (Tavistock) → 1159/64 William lord of Willa (bro. Osbert Clerk) & Nicholas lord of Daccombe → Speke (m. heiress of Wm. de Tribus Minetis) → 1239 Jordan de Daccombe → Torre Abbey',
         particle: 'cartulary chain', region: 'Coffinswell & Daccombe (Haytor Hd., Devon)',
         source: 'Exon Domesday fol. 180 (Devon 5,13); Brownlow TDA 18:151–158 (Bp. Bartholomew 1164); VCH Devon I:556 n. 4; Devon FoF I No. 360 (25 June 1239); BoF II:770, 781',
-        quote: 'Full cartulary inheritance triangulation for Daccombe & Coffinswell (Tavistock Abbey barony fee, distinct from Paganel\'s Edginswell). Note 1159/64 William lord of Willa & brother Osbert Clerk immediately preceding Osberto Probo & Michael!',
+        quote: 'Full cartulary inheritance triangulation for Daccombe & Coffinswell (Tavistock Abbey barony fee, distinct from Paganel\'s Edginswell). Note 1159/64 William lord of Willa & brother Osbert Clerk immediately preceding 10a (Osberto Probo, Michael & Will̃s)!',
         url: 'https://archive.org/details/papersonsubjecto00brow',
+        status: 'CARTULARY KEY'
+      },
+      {
+        id: 'osbert_probus', ring: 2, angle: -70, sector: 'devon_pruz', year: 1192,
+        short: '10a. Osberto Probo, Michael & Will̃s',
+        orthography: 'Osberto Probo, Michael / Michaell & Will̃s (3 bros.; "die qᵒ perexit Jerusalem"; pater eor. unnamed)',
+        particle: 'none (Probus)', region: 'Daccombe et Wille (Coffinswell), Devon',
+        source: 'Torre Abbey Cartulary TNA E 164/19 fo. 96 (TDA 27:180; BL Add. MS 28,649 p. 485; Pole pp. 235–236; Oliver p. 185 misread "Robert and Michael Yber")',
+        quote: 'Origin (e1): Ric̃us de Espeke confirmed to Osberto Probo & bro. Michael 2 knights\' fees in Daccombe et Wille as freely as bro. Will̃s held it "die qᵒ perexit Jerusalem" (Third Crusade milieu; shared Torre Cartulary w/ Leticia de Pirro). NO printed primary source names pater eor. Passed 1239 from Jordan de Daccombe to Torre Abbey (Devon FoF I No. 360).',
+        url: 'https://archive.org/details/bim_eighteenth-century_collections-towards-a-de_pole-william-sir_1791/page/236/mode/1up',
+        status: 'CARTULARY KEY'
+      },
+      {
+        id: 'osbert_credia_1190', ring: 2, angle: -56, sector: 'devon_pruz', year: 1190,
+        short: '10b. Osbert Probi de Credia (c. 1180s–90s)',
+        orthography: 'Osbert Probi de Credia (grant near Creedy River to St. Mary of Upton)',
+        particle: 'none (Probus)', region: 'Creedy / Upton Helions, Devon (Pomeroy–Helion corridor)',
+        source: 'Pole 1791 p. 221; Risdon 1714/1723 p. 136 (TDA 28:357–358 omits his name); cf. 1242–43 BoF II:761–762',
+        quote: 'Origin (e1): Granted land near the Creedy River to St. Mary of Upton (Upton Helions) before William Helion & Nicholas de Duris (Dowrish) — directly echoing 9d (Osbertus de Giddelega) beneath Herueus de Helyon in PR 31 Hen II! Upton Helions passed to Helion (BoF II:762); adjacent Oddeworth\' held 1242–43 by Ricardus Pruech (11a, BoF II:761).',
+        url: 'https://archive.org/details/bim_eighteenth-century_collections-towards-a-de_pole-william-sir_1791/page/221/mode/1up',
         status: 'CARTULARY KEY'
       },
       {
@@ -487,13 +547,13 @@
         status: 'VERIFIED'
       },
       {
-        id: 'chedzoy_1194', ring: 2, angle: -4, sector: 'sw_pirou', year: 1194,
-        short: '1194–99 Chedzoy de Pirou',
-        orthography: 'Chedesia Willelmi de Pirou → Richard de Pirou (lease to William Brewer)',
-        particle: 'de', region: 'Chedzoy, Somerset (Mortain/Mandeville)',
-        source: 'Pipe Roll 6–7 Ric I (PRS NS V & VI pp. 39, 234); TNA DL 25/200–201 (via VCH Som. VI pp. 246–247)',
-        quote: 'Litigated vs. William de Montagu in Count John of Mortain\'s court; passed to Montagu Earls of Salisbury. TNA DL 25/200–201 remains the sole unexamined archival residual.',
-        url: 'https://www.british-history.ac.uk/vch/som/vol6/pp246-247',
+        id: 'chedzoy_1194', ring: 2, angle: -4, sector: 'sw_pirou', year: 1199,
+        short: '10. Richard de Pirou (Chedzoy, 1199–1227)',
+        orthography: 'Chedesia Willelmi de Pirou (1194) → Ricardus de Piro (*SIGILL\'·RICARDI·DEPIROIO: bordure of annulets & label of 5 pts)',
+        particle: 'de (seal DEPIROIO)', region: 'Chedzoy, Somerset (Mortain/Mandeville)',
+        source: 'Pipe Rolls 6–7 Ric I (PRS NS V–VI pp. 39, 234); TNA DL 25/199–202 (TNA C5685289); VCH Som. VI pp. 246–247; cf. 12 Nov. 1207 Aldgate atty. Ricardum le Pruz (DEEDS #05420293)',
+        quote: 'Eldest son of William (8, seal DE·PIROV); alienated Chedzoy & 100s. rent to Baron Wm. Briwer, sealing strictly *SIGILL\'·RICARDI·DEPIROIO: (restored 1226 to Montagu; 1289–90 Furneaux quitclaim). Disproves BL Add. MS. 5485 f. 101 (Giles de Gidlegh, "infamous forgery").',
+        url: 'https://discovery.nationalarchives.gov.uk/details/r/C5685289',
         status: 'VERIFIED'
       },
       {
@@ -539,32 +599,52 @@
 
       // RING 3 — 1200–1255 CONSOLIDATION & FIRST CLERK DRIFT
       {
-        id: 'dunneworth_1242', ring: 3, angle: -130, sector: 'devon_pruz', year: 1242,
-        short: '1242 Willelmus Probus (West Devon)',
-        orthography: 'Willelmus Probus (Dunneworth\' = Dunworthy in Bradworthy, Black Torrington Hd.)',
+        id: 'adam_probus_1204', ring: 3, angle: -146, sector: 'devon_pruz', year: 1204,
+        short: '10d. Adā Ꝑb⁹ / Adam Probus (1204)',
+        orthography: 'Adā Ꝑb⁹ de v. m̃. (NO de particle; indexed Probus, Adam)',
+        particle: 'none (Probus)', region: 'Plympton Castle / Devon (500m. fine at Southampton)',
+        source: 'TNA C 60/2 m. 8d (11 Dec. 1204, 6 John); Hardy, Rot. Obl. pp. 235–236, 274',
+        quote: 'Origin (e1): 10th of 13 Devon sureties (5m.) on Earl William de Redvers\'s 500m. territorial fine (collected by Devon Sheriff Wm. Brewer 250m. & Som. co-sheriff Wm. de Montagu 250m.), beside Sim̃ fil̃ Rog̃ (29m.), Ric̃ Pevel̃ (40m.), Roƀ de Aubemarle (50m.), Ric̃ d̃ Hiduñ (10m.), Guido de Brettevill̃ (20m.), Will̃s le Bastard (10m.), Rad\' le Despenser (10m.), Rob̃ de la Cnoll̃ (10m.), Sansoñ de Plimtoñ (40m.), Rog̃ de Langeford (20m.), Jord̃ fil̃ T\'rici (3m.) & Philipp⁹ de Sede (3m.).',
+        url: 'https://archive.org/details/india.history.resource.90775/page/274/mode/1up',
+        status: 'KEY PROOF'
+      },
+      {
+        id: 'dunneworth_1242', ring: 3, angle: -128, sector: 'devon_pruz', year: 1242,
+        short: '11. 1242 Willelmus Probus (Dunneworth\')',
+        orthography: 'Willelmus Probus (1/20 fee Dunneworth\' = Dunworthy in Bradworthy, Black Torrington Hd.)',
         particle: 'none (Probus)', region: 'Bradworthy, West Devon (near Hartland)',
-        source: 'Book of Fees Vol. II, p. 791 (1242–43, Honour of Berry Pomeroy)',
-        quote: 'Right next to 1194 Hartland (Amiot le Proz)! All 3 Red Book / Book of Fees Probus entries in England (1210–12, 1212, 1242–43) lie exclusively in Devon.',
+        source: 'Book of Fees Vol. II, p. 791 (1242–43, Honour of Berry Pomeroy; passed by 1303 to Horton, FA I:356)',
+        quote: 'Same Berry Pomeroy folio as Cridie & Gatecumb\', directly beside 1194 Hartland (10c. Amiot le Proz)! All 3 Red Book / Book of Fees Probus entries in England (1210–12, 1212, 1242–43) lie exclusively in Devon.',
         url: 'https://archive.org/details/liberfeodorumboo00grea/page/791/mode/1up',
         status: 'VERIFIED'
       },
       {
-        id: 'walter_willem_1212', ring: 3, angle: -96, sector: 'devon_pruz', year: 1212,
-        short: '1210–12 Walterus & Willelmus Probus',
-        orthography: 'Walterus Probus, Giddelegam (1210–12 Red Book II:559) ↔ Willelmus Probus de Giddelegh (1212 BoF I:98)',
+        id: 'walter_probus_1210', ring: 3, angle: -110, sector: 'devon_pruz', year: 1210,
+        short: '12. Walterus Probus (1210–12, Gidleigh)',
+        orthography: 'Walterus Probus, Giddelegam, per lxxij solidos ad Scaccarium',
         particle: 'none (Probus)', region: 'Gidleigh, Mid/West Devon (Fee of Mortain)',
-        source: 'Red Book Vol. II p. 559 (ocularly verified, Terra Normannorum et aliorum quorum servitia ignorantur); Book of Fees I:98; Reg. Briwere (1242) p. 5',
-        quote: 'BLOCKBUSTER FIND: Red Book II:559 names "Walterus Probus, Giddelegam, per lxxij solidos ad Scaccarium" (1210–12) — either an earlier Walter before William I or Exchequer misexpansion of W. Probus!',
+        source: 'Red Book of the Exchequer Vol. II, p. 559 (1210–12, Terra Normannorum et aliorum quorum servitia ignorantur)',
+        quote: 'Origin (e1): Precedes 1 July 1212 Willelmus Probus (11) at Gidleigh at 72s. fee-farm — either an earlier Walter echoing 6b. Galterus (~70 yrs earlier) or an Exchequer misexpansion of W. Probus.',
         url: 'https://archive.org/details/redbookofexchequ0000hube/page/559/mode/1up',
         status: 'NEW FIND'
       },
       {
+        id: 'walter_willem_1212', ring: 3, angle: -90, sector: 'devon_pruz', year: 1212,
+        short: '11. Willelmus Probus de Giddelegh (1212)',
+        orthography: 'Willelmus Probus de Giddelegh (1 July 1212; semper tenuerunt terram illam a conquestu)',
+        particle: 'none (Probus)', region: 'Gidleigh, Mid/West Devon (Fee of Mortain)',
+        source: 'Book of Fees Vol. I p. 98 (1 July 1212, directly above Wm. fitz Martin of Dartington); 1217 Queen Isabella dower claim on Gildesleg (RLC I:306a)',
+        quote: 'Origin (e1): Proved documentary ancestor holding Gidleigh at 72s. 1d. Mortain fee-farm above Dartington. Directly transferred Gidleigh to proven son & heir Sir William II le Pruz (13, attested juniore 3 Dec. 1242). Prior parentage & spouse unrecorded.',
+        url: 'https://archive.org/details/liberfeodorumboo01grea/page/98/mode/1up',
+        status: 'PROVED ANCESTOR'
+      },
+      {
         id: 'kideleg_1228', ring: 3, angle: -66, sector: 'devon_pruz', year: 1234,
-        short: '1228–40 Sir William I le Pruz',
-        orthography: 'William le Pruz (1228 Kideleg; 1234 Forest Inquest; 1240 Dartmoor); Willelmo le Pruz, juniore (3 Dec 1242)',
-        particle: 'le', region: 'Devon (Exeter / Dartmoor / Crediton)',
-        source: 'Devon FoF I No. 78 pp. 76–77 (?Little Cadleigh); CCR 18 Hen III pp. 576, 578; CCR 24 Hen III p. 153; Bronescombe p. 5',
-        quote: 'Same individual called Willelmus Probus in Exchequer rolls (1212, 1242) and Willelmus le Pruz in Chancery Close Rolls (1234, 1240) and episcopal charters (1242).',
+        short: '11. Sir William I le Pruz (1228–42+)',
+        orthography: 'William le Pruz (1228 Kideleg, 4½m.; 1234 Forest Inquest w/ Nicholaus Avenel; 1240 Dartmoor); Willelmo le Pruz, juniore (3 Dec. 1242)',
+        particle: 'le', region: 'Devon (Exeter / Dartmoor / Cadleigh)',
+        source: 'Devon FoF I No. 78/147 (30 June 1228, Lucia dau. of Hugh, distinct from 1233 Alice de Mohun); Close Rolls II:576, 578 (20–24 July 1234); IV:153 (1240); Reg. Bronescombe p. 5',
+        quote: 'Same individual called Willelmus Probus in Exchequer rolls (1212, 1242) and Willelmus le Pruz in Chancery Close Rolls (1234 sole Devon knight beside Wilts. Nicholaus Avenel; 1240 Dartmoor w/ Mereton\', Eudon\' & Helvun) and episcopal charters (1242).',
         url: 'https://archive.org/details/closerollsofreig02grea/page/576/mode/2up',
         status: 'VERIFIED'
       },
@@ -619,7 +699,17 @@
         status: 'KEY PROOF'
       },
       {
-        id: 'rob_gascony_1254', ring: 3, angle: 194, sector: 'continental', year: 1253,
+        id: 'rog_pbo_1205', ring: 3, angle: 182, sector: 'continental', year: 1205,
+        short: '10e. Rog\' Pbo (6 Apr. 1205, Crossbowman)',
+        orthography: 'Rog\' Pbo (balistarius — royal crossbowman)',
+        particle: 'none (control)', region: 'Royal Household (Disambiguated Homonym Control)',
+        source: 'TNA C 54/1 (Rot. Litt. Claus. Vol. I, 6 John, p. 26b, 6 April 1205)',
+        quote: 'Origin (e2): Unclassified royal crossbowman (balistarius). Explicitly DISAMBIGUATED as a non-kin homonym control — NOT connected to 10d. Adā Ꝑb⁹ (1204 Plympton) or the Devon Gidleigh patriline.',
+        url: 'https://archive.org/details/rotuli-litterarum-clausarum-vol-1',
+        status: 'DISAMBIGUATED'
+      },
+      {
+        id: 'rob_gascony_1254', ring: 3, angle: 202, sector: 'continental', year: 1253,
         short: '11 Dec 1253 Bazas: Rob. de Pyrou/Peyrou',
         orthography: 'Robert de Pyrou (CPR IV:262) / Roberto de Pyron (RG I:2295) / Roberto de Peyrou (Supp. p. xlvi) — witnessing for William de Mohun!',
         particle: 'de (4 readings)', region: 'Bazas & Bayonne, Gascony (Laurencius/Barnabe/Bernardus de Piru 1293–1304)',
@@ -756,23 +846,34 @@
       { from: 'ranulf_sen', to: 'mortain_1086', type: 'corridor', label: 'Seneschal to Count Robert of Mortain + 1120/1123 Count Stephen & Devon baronage' },
       { from: 'ranulf_sen', to: 'pomeroy_1122', type: 'corridor', label: '1122 sole co-witness w/ Henry de la Pommeraye & 1123 Exeter Cathedral w/ Jocelyn de Pomeroy' },
       { from: 'pomeroy_1122', to: 'dunneworth_1242', type: 'corridor', label: '1242 Book of Fees II:791 Berry Pomeroy folio (Dunneworth\', Cridie, Gatecumb\')' },
-      { from: 'pomeroy_1122', to: 'osbert_probus', type: 'corridor', label: 'Osbert Probus of Creedy inside Pomeroy/Helion complex' },
-      { from: 'torre_daccombe_1164', to: 'osbert_probus', type: 'solid', label: 'Torre Cartulary fo. 96 (Tavistock → Speke → Osberto Probo & Michael)' },
+      { from: 'pomeroy_1122', to: 'osbert_credia_1190', type: 'corridor', label: '10b. Osbert Probi de Credia inside Pomeroy/Helion Creedy complex (Pole p. 221)' },
+      { from: 'osbert_gid', to: 'osbert_credia_1190', type: 'dashed', label: '9d beside Herueus de Helyon → 10b before William Helion (unproved identity)' },
+      { from: 'torre_daccombe_1164', to: 'osbert_probus', type: 'solid', label: 'Torre Cartulary TNA E 164/19 fo. 96 (Speke → 10a. Osberto Probo, Michael & Will̃s)' },
+      { from: 'ricardus_probus_1133', to: 'galterus_1140', type: 'solid', label: 'Attested brothers (6a & 6b, Totnes Deed XXII c. 1140)' },
+      { from: 'pomeroy_1122', to: 'ricardus_probus_1133', type: 'corridor', label: 'Totnes–Galmpton–Dartington sphere (Deeds V, XXII, XXI, 1133–65)' },
+      { from: 'ricardus_probus_1133', to: 'adam_probus_1204', type: 'corridor', label: '70-yr repeating pairing: Britavilla + Probo (1133) → Brettevill̃ + Adā Ꝑb⁹ (1204)' },
       { from: 'dunneworth_1242', to: 'gatcombe_1305', type: 'corridor', label: 'Same 1242 Berry Pomeroy folio → 1305–06 Hugh Prouz at Gatecoumbe' },
       { from: 'gatcombe_1305', to: 'chagford_1333_1355', type: 'corridor', label: 'Berry Pomeroy → 4 July 1355 John Prouz & Nicholas de la Pomeray (10l. severally co-debtors)' },
       { from: 'w3p_de_pruz_1291', to: 'chagford_1333_1355', type: 'solid', label: 'Eastervale/Chagford branch → 1333 John & William Prouz of Chaggeford + Robert atte Waye' },
       { from: 'osbert_prat', to: 'crusade_1191', type: 'solid', label: '4 Pratellis brothers on Richard I Third Crusade fleet (1189–92)' },
-      // Ring 1 -> Ring 2
-      { from: 'mortain_1086', to: 'osbert_gid', type: 'solid', label: '72s. 1d. Mortain fee-farm continuity' },
-      { from: 'osbert_gid', to: 'walter_willem_1212', type: 'dashed', label: 'Gidleigh local tenantry → Probus (1210–12)' },
+      // Ring 1 -> Ring 2 (Pre-1212 Gidleigh Mortain sequential tenants — dashed non-paternity)
+      { from: 'mortain_1086', to: 'sim_gedelega_1158', type: 'dashed', label: '72s. 1d. Mortain farm → 9a. Sim̃ de Gedelega (1158–59, 12 Bizanciis)' },
+      { from: 'sim_gedelega_1158', to: 'reginaldus_gid_1175', type: 'dashed', label: 'Sequential Gidleigh account → 9b. Reginaldus (1175–78, 2m.)' },
+      { from: 'reginaldus_gid_1175', to: 'ricardus_gid_1176', type: 'dashed', label: 'Concurrent personal vill farmer → 9c. Ricardus de Geddelega (1176–78)' },
+      { from: 'ricardus_gid_1176', to: 'osbert_gid', type: 'dashed', label: 'Sequential Gidleigh tenant → 9d. Osbertus de Giddelega (1182–86)' },
+      { from: 'osbert_gid', to: 'walter_probus_1210', type: 'dashed', label: 'Gidleigh local tenantry → 12. Walterus Probus (1210–12, unproved paternity)' },
+      { from: 'walter_probus_1210', to: 'walter_willem_1212', type: 'dashed', label: '1210–12 RBE II:559 (72s.) → 1212 BoF I:98 (72s. 1d.)' },
       { from: 'ranulf_sen', to: 'rob_piro_1161', type: 'solid', label: 'Pirou descendants in SW England' },
       { from: 'ranulf_sen', to: 'chedzoy_1194', type: 'solid', label: 'Cotentin → Chedzoy (Mandeville/Mortain)' },
       { from: 'eudo_rie', to: 'osbert_prat', type: 'dashed', label: 'Honour of Préaux (Upper Normandy)' },
       { from: 'hamo_dap', to: 'hamo_piron', type: 'corridor', label: '1114 Curia Regis & Brian fitz Count → Saunderton' },
       { from: 'ranulf_sen', to: 'east_1166', type: 'dashed', label: 'Disputed Pirou vs. Pirnhow (Norfolk) split' },
       // Ring 2 -> Ring 3
+      { from: 'amiot_1194', to: 'adam_probus_1204', type: 'dashed', label: 'Chronological Devon pool (10c. 1194 → 10d. 1204, unproved kin)' },
+      { from: 'adam_probus_1204', to: 'walter_probus_1210', type: 'dashed', label: '1204 Plympton co-surety orbit → 1210–12 Gidleigh (unproved kin)' },
       { from: 'amiot_1194', to: 'dunneworth_1242', type: 'corridor', label: 'West Devon (Hartland ↔ Bradworthy)' },
-      { from: 'osbert_probus', to: 'walter_willem_1212', type: 'dashed', label: 'Early Devon Probus cluster' },
+      { from: 'osbert_probus', to: 'walter_willem_1212', type: 'dashed', label: 'Early Devon Probus cluster (10a → 11, unproved kin)' },
+      { from: 'osbert_credia_1190', to: 'walter_willem_1212', type: 'dashed', label: 'Pomeroy–Helion Probus pool (10b → 11, unproved kin)' },
       { from: 'walter_willem_1212', to: 'kideleg_1228', type: 'solid', label: 'Gidleigh Mortain succession' },
       { from: 'walter_willem_1212', to: 'dunneworth_1242', type: 'solid', label: 'Same 1242 Willelmus Probus' },
       { from: 'rob_piro_1161', to: 'stoke_1238', type: 'solid', label: 'Mohun/Bruton → Stoke Pero (1238)' },

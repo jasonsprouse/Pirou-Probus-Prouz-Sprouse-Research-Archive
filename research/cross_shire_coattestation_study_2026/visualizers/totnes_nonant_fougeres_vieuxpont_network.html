@@ -90,6 +90,11 @@
       </svg>
     </div>
 
+    <!-- Interactive Individual Pre-1212 Register Strip (6a–12 + 10e Homonym Control) -->
+    <div id="pre1212-strip" class="pt-1.5 border-t border-[var(--card-border,rgba(148,163,184,0.22))] flex flex-wrap items-center gap-1.5 text-[11px]">
+      <span class="text-[var(--muted-foreground,#94a3b8)] font-semibold mr-1 shrink-0">Pre-1212 Individuals (6a–12):</span>
+    </div>
+
     <!-- Live Primary Citation Strip -->
     <div id="detail-strip" class="pt-1.5 border-t border-[var(--card-border,rgba(148,163,184,0.22))] flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 text-xs">
       <div class="min-w-0">
@@ -145,7 +150,7 @@
 
     // Col 3: Totnes–Dartington (First Probus)
     { id: 'probus1',  x: 605, y: 120, w: 200, h: 66, col: '#10b981', paths: ['fougeres','nonant','buzun','lessay','vieuxpont'],
-      title: 'Ricardus probus & Galterus', sub: 'Totnes V (1133) · Galmpton XXII (1140)\nDartington XXI (1162–65)',
+      title: '6a. Ricardus probus & 6b. Galterus', sub: 'Totnes V (1133) · Galmpton XXII (1140)\nDartington XXI (1162–65)',
       cite: 'Watkin, Totnes Priory Vol. I, pp. 32, 38–39, 58–59',
       desc: 'Earliest datable Devon Probus (#9 Richardus probo, #7 Ricardus probus & bro. #8 Galterus, #21 Ricardus probus). Zero direct Robert de la Haye hits, yet surrounded on all three deeds by 5 verified 1–2 hop Cotentin–Mortain bridge houses.' },
     { id: 'martin',   x: 605, y: 226, w: 200, h: 48, col: '#38bdf8', paths: ['nonant','vieuxpont'],
@@ -155,13 +160,13 @@
 
     // Col 4: Gidleigh Fee of Mortain
     { id: 'sim_gid',  x: 822, y: 120, w: 168, h: 56, col: '#10b981', paths: ['vieuxpont','fougeres'],
-      title: 'Sim̃ de Gedelega', sub: '1158–59 · 12 Bizanciis\n72s. 1d. Mortain Farm',
-      cite: 'Pipe Roll 5 Hen II (PRS 1, pp. 41–42)',
-      desc: 'Paid 20s. for 12 Byzantine gold bezants directly between elder Rob de Viezponte (8 Totnes fees) and Rog de Nonant, as Gidleigh surged 14× from 5s. (1086) to 72s. 1d.' },
+      title: '9a. Sim̃ de Gedelega', sub: '1158–59 · 12 Bizanciis\n→ 9b–9d (1175–86)',
+      cite: 'Pipe Rolls 5, 22–24, 29–32 Hen II (PRS 1:41–42; 25–27; 32–36)',
+      desc: '9a. Sim̃ de Gedelega paid 20s. for 12 Byzantine gold bezants directly between elder Rob de Viezponte (8 Totnes fees) and Rog de Nonant, followed on the 72s. 1d. Mortain farm (Reichel TDA 44:349–350) by [H*]oĩes de Giddeleia (1167–68), 9b. Reginaldus (1175–78, 2m.), 9c. Ricardus de Geddelega (1176–78, dim. m., 1 of 2 personal vill farmers), and 9d. Osbertus de Giddelega (1182–86, dim. m.).' },
     { id: 'wm_gid',   x: 822, y: 226, w: 168, h: 56, col: '#10b981', paths: ['vieuxpont','nonant'],
-      title: 'Walterus & Willelmus\nProbus de Giddelegh', sub: '1210–12 · Under Sheriff Vieuxpont',
-      cite: 'Red Book II:559; Book of Fees I:98 (1 July 1212)',
-      desc: 'Held Gidleigh for 72s. 1d. ("since the Conquest") entered directly above Dartington (William fitz Martin) under Devon High Sheriff Robert de Vieuxpont.' }
+      title: '12. Walterus & 11. Willelmus\nProbus de Giddelegh', sub: '1210–12 · Under Sheriff Vieuxpont',
+      cite: 'Red Book II:559; Book of Fees I:98 (1 July 1212); RLC I:306a',
+      desc: '12. Walterus Probus (1210–12, 72s.) & 11. Willelmus Probus de Giddelegh / Sir William I le Prouz (1212–42+, 72s. 1d., 1217 Queen Isabella dower claim RLC I:306a) entered directly above Dartington (William fitz Martin) under Devon High Sheriff Robert de Vieuxpont.' }
   ];
 
   const EDGES = [
@@ -369,6 +374,41 @@
       render();
     });
   });
+
+  const PRE1212_ROSTER = [
+    { id: '6a',  lbl: '6a. Ricardus probus (1133–65)', cls: 'e1', cite: 'Watkin I:27–33, 38–39, 58–59 (Deeds V, XXII, XXI)', desc: '(e1) Earliest datable Devon Probus: #9 Richardus probo (1133–38 beside #3 Wido de Britavilla & #17 Osbertus f. Suhardus), #7 Ricardus probus (c. 1140 Galmpton w/ bro. 6b), #21 Ricardus probus (1162–65 Dartington).' },
+    { id: '6b',  lbl: '6b. Galterus (c. 1140)', cls: 'e1', cite: 'Watkin I:38–39 (Deed XXII, Galmpton)', desc: '(e1) Position #8 directly after #7 Ricardus probus: "8 Galterus his brother." Earliest Devon Richard+Walter fraternal pair (~70 yrs before 12. Walterus Probus).' },
+    { id: '9a',  lbl: '9a. Sim̃ de Gedelega (1158–59)', cls: 'e1', cite: 'PR 5 Hen II (PRS 1:41–42); TDA 44:349–350', desc: '(e1) Sole gold-bezant entry (20s. pro 12 Bizanciis) on the entire national 5 Hen II roll, directly between Rob de Viezponte & Rog de Nonant; followed 14 Hen II by [H*]oĩes de Giddeleia (2m.).' },
+    { id: '9b',  lbl: '9b. Reginaldus (1175–78)', cls: 'e1', cite: 'PRS 25:147; 26:6; 27:13–14', desc: '(e1) Reginaldus de Giddelega: amerced 2m. in Dartmoor royal forest eyre, 2 lines below Antonius de Brueria (20m.) & above Ricardus homo Heruei de Helion & Otri Henrici de Pomereio (same account as Gillebertus de Ferrariis).' },
+    { id: '9c',  lbl: '9c. Ricardus de Geddelega (1176–78)', cls: 'e1', cite: 'PRS 26:8; 27:13–14 (cf. Lees p. 60)', desc: '(e1) Rendered dim. m. under De auxilio burgorum et villarum — 1 of only 2 personally named Devon vill farmers (with Nicholaus Rugga de Fenotri) out of 17 royal vills. Distinct from 1185 Walle = Ricardus presbiter (Lees p. 60).' },
+    { id: '9d',  lbl: '9d. Osbertus de Giddelega (1182–86)', cls: 'e1', cite: 'PRS 32:116; 33:77; 34:158–159; 36:153', desc: '(e1) Cleared dim. m. (pro nammis injuste excussis) across 4 consecutive rolls under Glanvill’s eyre & Sheriff Willelmus Briewerre, directly beneath Herueus de Helyon & beside Traci, Cofin & Crues.' },
+    { id: '10b', lbl: '10b. Osbert Probi de Credia (c. 1180s–90s)', cls: 'e1', cite: 'Pole p. 221; Risdon p. 136; BoF II:761–762', desc: '(e1) Granted land near Creedy River to St. Mary of Upton (Upton Helions) before William Helion & Nicholas de Duris (Dowrish); adjacent Oddeworth’ held 1242–43 by Ricardus Pruech (11a).' },
+    { id: '10a', lbl: '10a. Osberto Probo, Michael & Will̃s', cls: 'e1', cite: 'TNA E 164/19 fo. 96; TDA 27:180; Pole pp. 235–236', desc: '(e1) Three brothers (pater eor. unnamed): Ric̃us de Espeke confirmed 2 fees in Daccombe et Wille (Coffinswell) to Osberto Probo & Michael as freely as bro. Will̃s held them "die qᵒ perexit Jerusalem" (1239 FoF I:360 → Torre Abbey).' },
+    { id: '10c', lbl: '10c. Amiot le Proz (18 Nov. 1194)', cls: 'e1', cite: 'Palgrave, Rot. Cur. Reg. I:108 (6 Ric I m. 15)', desc: '(e1) Essoiner for Alanus clericus de Hertilande (Hartland) in plea of charter, same term as Chedesia Willelmi de Pirou. Earliest dated Devon vernacular le Proz (archival hapax).' },
+    { id: '10d', lbl: '10d. Adā Ꝑb⁹ / Adam Probus (1204)', cls: 'e1', cite: 'TNA C 60/2 m. 8d; Rot. Obl. pp. 235–236, 274', desc: '(e1) 11 Dec. 1204: 10th of 13 Devon sureties (5m., NO de) on Earl Wm. de Redvers’s 500m. Plympton fine (exact 250m. Devon total beside Guido de Brettevill̃ 20m., Aubemarle 50m., Pevel̃ 40m., Plimtoñ 40m., etc.).' },
+    { id: '10e', lbl: '10e. Rog’ Pbo [Control · 1205]', cls: 'e2', cite: 'TNA C 54/1 (RLC I, 6 John, p. 26b)', desc: '(e2) DISAMBIGUATED HOMONYM CONTROL: 6 April 1205 royal crossbowman (balistarius). Explicitly disambiguated from 10d. Adam Probus and the Devon Gidleigh patriline.' },
+    { id: '10',  lbl: '10. Richard de Pirou / 1207 Aldgate', cls: 'pirou', cite: 'TNA DL 25/199–202 (C5685289); DEEDS #05420293', desc: 'Eldest son of Wm. (8); alienated Chedzoy & 100s. rent to Wm. Briwer sealing *SIGILL’·RICARDI·DEPIROIO: (restored 1226 to Montagu). 12 Nov. 1207 Ricardum le Pruz was strictly Aldgate attorney (0 land transfer).' },
+    { id: '12',  lbl: '12. Walterus Probus (1210–12)', cls: 'e1', cite: 'Red Book II:559', desc: '(e1) Giddelegam per lxxij solidos ad Scaccarium — precedes 11 (echoes 6b. Galterus or expansion of W. Probus).' },
+    { id: '11',  lbl: '11. Willelmus Probus (1212–42+)', cls: 'e1', cite: 'BoF I:98; II:791; RLC I:306a; CR II:576, IV:153', desc: '(e1) Sir William I le Prouz: 1 July 1212 Gidleigh (72s. 1d.) above Dartington; 1228 Kideleg (4½m.); 1234 Forest Inquest w/ Nicholaus Avenel; 1240 Dartmoor; 1242–43 Dunneworth’ → proven son Sir William II (13, juniore 3 Dec. 1242).' }
+  ];
+  const stripEl = document.getElementById('pre1212-strip');
+  if (stripEl) {
+    PRE1212_ROSTER.forEach(item => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      const tone = item.cls === 'e2'
+        ? 'border-rose-500/50 text-rose-400 hover:bg-rose-500/15'
+        : (item.cls === 'pirou' ? 'border-sky-500/50 text-sky-400 hover:bg-sky-500/15' : 'border-emerald-500/40 text-emerald-400 hover:bg-emerald-500/15');
+      b.className = `px-2 py-0.5 rounded-full border transition cursor-pointer ${tone}`;
+      b.textContent = item.lbl;
+      b.addEventListener('click', () => {
+        document.getElementById('det-tag').textContent = item.lbl + ':';
+        document.getElementById('det-text').textContent = item.desc;
+        document.getElementById('det-cite').textContent = item.cite;
+      });
+      stripEl.appendChild(b);
+    });
+  }
 
   render();
 })();
