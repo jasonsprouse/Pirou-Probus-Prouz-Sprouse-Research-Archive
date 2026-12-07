@@ -6,7 +6,7 @@
     <description><![CDATA[
       <div style="font-family:Arial,sans-serif;width:440px;line-height:1.45;color:#222;">
         <h2 style="color:#0c2340;border-bottom:2px solid #c5a059;margin:0 0 6px 0;padding-bottom:4px;">Sprouse–Prouse–Prous–Prouz–Pirou Heritage Atlas · v3.0.3</h2>
-        <p style="font-size:0.9em;margin:0 0 6px 0;"><strong>Primary-Audited Fully Indexed Spatial Companion (≤ 996–1880):</strong> <strong>221</strong> property pins (<code>P-001</code>–<code>P-221</code>) across <strong>184</strong> unique canonical sites (<code>S-001</code>–<code>S-184</code>), <strong>35</strong> indexed sub-tracts, and <strong>75</strong> holder profiles (<code>H-01</code>–<code>H-75</code>) organized into 7 evidence-tiered layers + <strong>35</strong> geodesic arcs (<code>A-01</code>–<code>A-35</code>) + <strong>26/26</strong> probate/deed crosswalk coverage (<code>W-01</code>–<code>W-26</code>).</p>
+        <p style="font-size:0.9em;margin:0 0 6px 0;"><strong>Primary-Audited Fully Indexed Spatial Companion (≤ 996–1880):</strong> <strong>221</strong> property pins (<code>P-001</code>–<code>P-221</code>) across <strong>184</strong> unique canonical sites (<code>S-001</code>–<code>S-184</code>), <strong>35</strong> indexed sub-tracts, and <strong>76</strong> holder profiles (<code>H-01</code>–<code>H-76</code>) organized into 7 evidence-tiered layers + <strong>35</strong> geodesic arcs (<code>A-01</code>–<code>A-35</code>) + <strong>26/26</strong> probate/deed crosswalk coverage (<code>W-01</code>–<code>W-26</code>).</p>
         <p style="font-size:0.84em;margin:0 0 6px 0;color:#444;"><strong>v3.0.3 Key Upgrades:</strong> Full XML <code>&lt;Schema&gt;</code> &amp; unique IDs on 100% of folders/pins/arcs; 30 <code>&lt;ExtendedData&gt;</code> fields per pin + 12 per arc; zero-marker Folder 00 A–Z index; itemized 10-figure OSGB36 coordinates for Mayor Richard Prouze’s 1607 will (<code>PROB 11/110/359</code>, incl. <em>Brodhempston</em> 3.62 mi N of Totnes); strict separation of <code>Edward Cotton</code> (1653 MD will, <code>Libr B pp. 46–49</code>, 8/8 <em>Cotton</em>) from <code>Edward Cottam</code> (1642–49 carpenter); corrected Devon Cotton pedigree via Exeter Cathedral epitaph.</p>
         <p style="font-size:0.82em;margin:0;color:#555;">Zero WikiTree, Geni, Geneanet, Stirnet, or user-submitted tree citations. Live Archive: <a href="https://jasonsprouse.github.io/Pirou-Probus-Prouz-Sprouse-Research-Archive/pirou-probus-prous-prouz-prouse-sprouse/index.html" target="_blank">Pirou–Probus–Prouz–Sprouse Research Archive</a></p>
       </div>
@@ -1096,7 +1096,7 @@
     <td style="padding:2px 4px;font-family:Consolas,monospace;font-weight:bold;white-space:nowrap;">P-194</td>
     <td style="padding:2px 4px;font-family:Consolas,monospace;color:#7a5b1e;white-space:nowrap;">S-174</td>
     <td style="padding:2px 4px;color:#0c2340;">Kinmundy, Marion Co., IL (Railroad Corridor Anchor)</td>
-    <td style="padding:2px 4px;color:#333;">William T. Sprouse (1802–1880) &amp; Martha Coombs (1811–1880)</td>
+    <td style="padding:2px 4px;color:#333;">William Sprouse (b. 1822) &amp; Melinda</td>
     <td style="padding:2px 4px;font-family:Consolas,monospace;white-space:nowrap;">38.7710, -88.8460</td>
     <td style="padding:2px 4px;font-family:Consolas,monospace;">—</td>
   </tr><tr style="border-bottom:1px solid #e5e7eb;">
@@ -21372,8 +21372,8 @@
         </Placemark>
       </Folder>
       <Folder id="h-61">
-        <name>[H-61] William T. Sprouse (1802–1880) &amp; Martha Coombs (1811–1880) (4 properties)</name>
-        <description>William T. Sprouse · Martha Combs / Coombs · Robert Sprouse (chain-man 1840) · George F. Sprouse &amp; Elizabeth Hill | William 1802–1880 · Martha 1811–1880 (m. 9 Sept. 1830) | Properties: [P-191] Springfield / Sangamon Co., IL — Marriage (1830), Black Hawk War (1832) &amp; 1840 Census (39.7817, -89.6501) | [P-192] Petersburg, Menard Co., IL — Blacksmith Homestead, Plow &amp; 1840 Plat (40.0142, -89.8453) | [P-193] DeKalb County, MO — Military Land Bounty Warrant #18825 (39.8858, -94.3633) | [P-194] Kinmundy, Marion Co., IL (Railroad Corridor Anchor) (38.7710, -88.8460)</description>
+        <name>[H-61] William T. Sprouse (1802–1880) &amp; Martha Coombs (1811–1880) (3 properties)</name>
+        <description>William T. Sprouse · Martha Combs / Coombs · Robert Sprouse (chain-man 1840) · George F. Sprouse &amp; Elizabeth Hill | William 1802–1880 · Martha 1811–1880 (m. 9 Sept. 1830) | Properties: [P-191] Springfield / Sangamon Co., IL — Marriage (1830), Black Hawk War (1832) &amp; 1840 Census (39.7817, -89.6501) | [P-192] Petersburg, Menard Co., IL — Blacksmith Homestead, Plow &amp; 1840 Plat (40.0142, -89.8453) | [P-193] DeKalb County, MO — Military Land Bounty Warrant #18825 (39.8858, -94.3633)</description>
         <Placemark id="pin-191">
           <name>[P-191] Springfield / Sangamon Co., IL — Marriage (1830), Black Hawk War (1832) &amp; 1840 Census — William T. Sprouse (1802–1880) &amp; Martha Coombs (1811–1880) (pre-1830 – 1840 (FIRST Illinois seat))</name>
           <styleUrl>#st_colonial</styleUrl>
@@ -21406,8 +21406,8 @@
             <Data name="overlord"><value>Sangamon County, Illinois (parent county of Menard until 1839)</value></Data>
             <Data name="evidence_tier"><value>TIER 2B</value></Data>
             <Data name="primary_sources"><value>The Papers of Abraham Lincoln (papersofabrahamlincoln.org — William T. Sprouse) ; Sangamon County Marriage Register (9 Sept. 1830) ; NARA Black Hawk War Muster Rolls (21 Apr. &amp; 2 May 1832 gunsmith promotion) ; 1840 U.S. Federal Census (Sangamon County, IL)</value></Data>
-            <Data name="all_person_properties_coords"><value>[P-191] Springfield / Sangamon Co., IL — Marriage (1830), Black Hawk War (1832) &amp; 1840 Census (39.7817, -89.6501) | [P-192] Petersburg, Menard Co., IL — Blacksmith Homestead, Plow &amp; 1840 Plat (40.0142, -89.8453) | [P-193] DeKalb County, MO — Military Land Bounty Warrant #18825 (39.8858, -94.3633) | [P-194] Kinmundy, Marion Co., IL (Railroad Corridor Anchor) (38.7710, -88.8460)</value></Data>
-            <Data name="v3_audit_status"><value>UPDATED in v3.0.1 — inserted Springfield / Sangamon Co., IL (1830–1840, Papers of Abraham Lincoln) FIRST before Petersburg, Menard Co., IL (erected 1839, corrected ~23 km west to -89.8453), plus DeKalb Co. MO &amp; Kinmundy IL.</value></Data>
+            <Data name="all_person_properties_coords"><value>[P-191] Springfield / Sangamon Co., IL — Marriage (1830), Black Hawk War (1832) &amp; 1840 Census (39.7817, -89.6501) | [P-192] Petersburg, Menard Co., IL — Blacksmith Homestead, Plow &amp; 1840 Plat (40.0142, -89.8453) | [P-193] DeKalb County, MO — Military Land Bounty Warrant #18825 (39.8858, -94.3633)</value></Data>
+            <Data name="v3_audit_status"><value>UPDATED in v3.0.3 — Springfield / Sangamon Co., IL (1830–1840, Papers of Abraham Lincoln) FIRST before Petersburg, Menard Co., IL (erected 1839, -89.8453) &amp; DeKalb Co., MO; Kinmundy IL (P-194) separated to H-76 (William Sprouse b. 1822 &amp; Melinda).</value></Data>
           </ExtendedData>
           <description><![CDATA[<div style="font-family:Arial,Helvetica,sans-serif;width:400px;line-height:1.45;color:#222;">
   <div style="margin-bottom:5px;">
@@ -21431,7 +21431,7 @@
     <strong>Archival &amp; Historical Note:</strong><br/>Confirmed by The Papers of Abraham Lincoln: settled in Sangamon County before 1830, married Martha Combs on 9 Sept. 1830, enlisted 21 Apr. 1832 in Capt. Abraham Lincoln’s company (4th IL Mounted Volunteers), and was promoted 2 May 1832 to gunsmith on the regimental staff of Col. Samuel M. Thompson. Still enumerated in Sangamon County in the 1840 U.S. Census prior to later settlement/enumeration at Petersburg, Menard County.
   </div>
   <div style="margin-top:9px;border-top:1px solid #ddd;padding-top:6px;">
-    <strong style="color:#0c2340;font-size:0.88em;">All Properties Held by William T. Sprouse (1802–1880) &amp; Martha Coombs (1811–1880) (4):</strong>
+    <strong style="color:#0c2340;font-size:0.88em;">All Properties Held by William T. Sprouse (1802–1880) &amp; Martha Coombs (1811–1880) (3):</strong>
     <table style="width:100%;border-collapse:collapse;margin-top:4px;font-size:0.82em;border:1px solid #e5e7eb;">
       <thead><tr style="background:#0c2340;color:#fff;"><th style="text-align:left;padding:3px 4px;">ID</th><th style="text-align:left;padding:3px 4px;">Property / Locus</th><th style="text-align:left;padding:3px 4px;">Lat, Lon</th></tr></thead>
       <tbody><tr style="background:#fdf6e3;border-bottom:1px solid #e5e7eb;">
@@ -21448,11 +21448,6 @@
       <td style="padding:3px 4px;font-family:Consolas,monospace;font-size:0.8em;color:#7a5b1e;white-space:nowrap;">P-193</td>
       <td style="padding:3px 4px;font-weight:normal;color:#0c2340;">DeKalb County, MO — Military Land Bounty Warrant #18825</td>
       <td style="padding:3px 4px;color:#555;white-space:nowrap;font-family:Consolas,monospace;font-size:0.82em;">39.8858, -94.3633</td>
-    </tr>
-<tr style="background:#ffffff;border-bottom:1px solid #e5e7eb;">
-      <td style="padding:3px 4px;font-family:Consolas,monospace;font-size:0.8em;color:#7a5b1e;white-space:nowrap;">P-194</td>
-      <td style="padding:3px 4px;font-weight:normal;color:#0c2340;">Kinmundy, Marion Co., IL (Railroad Corridor Anchor)</td>
-      <td style="padding:3px 4px;color:#555;white-space:nowrap;font-family:Consolas,monospace;font-size:0.82em;">38.7710, -88.8460</td>
     </tr></tbody>
     </table>
   </div>
@@ -21464,7 +21459,7 @@
 <div style="margin-top:4px;padding:5px 7px;background:#f2f5f7;border-left:3px solid #0c2340;font-size:0.86em;color:#222;"><strong>Source 4:</strong> 1840 U.S. Federal Census (Sangamon County, IL)</div>
   </div>
   <div style="margin-top:7px;padding:4px 7px;background:#f3f4f6;border-radius:2px;font-size:0.79em;color:#4b5563;">
-    <strong>v3.0.3 Audit Status:</strong> UPDATED in v3.0.1 — inserted Springfield / Sangamon Co., IL (1830–1840, Papers of Abraham Lincoln) FIRST before Petersburg, Menard Co., IL (erected 1839, corrected ~23 km west to -89.8453), plus DeKalb Co. MO &amp; Kinmundy IL.
+    <strong>v3.0.3 Audit Status:</strong> UPDATED in v3.0.3 — Springfield / Sangamon Co., IL (1830–1840, Papers of Abraham Lincoln) FIRST before Petersburg, Menard Co., IL (erected 1839, -89.8453) &amp; DeKalb Co., MO; Kinmundy IL (P-194) separated to H-76 (William Sprouse b. 1822 &amp; Melinda).
   </div>
   <div style="margin-top:9px;text-align:center;">
     <a href="https://jasonsprouse.github.io/Pirou-Probus-Prouz-Sprouse-Research-Archive/pirou-probus-prous-prouz-prouse-sprouse/index.html#doc=bonus1" target="_blank" style="background:#0c2340;color:#fff;text-decoration:none;padding:5px 11px;font-weight:bold;font-size:0.84em;border-radius:4px;display:inline-block;border:1px solid #c5a059;">Read Bonus Read I Era IX</a>
@@ -21506,8 +21501,8 @@
             <Data name="overlord"><value>U.S. General Land Office / Menard County, IL (erected 1839)</value></Data>
             <Data name="evidence_tier"><value>TIER 2B</value></Data>
             <Data name="primary_sources"><value>The Papers of Abraham Lincoln (papersofabrahamlincoln.org) ; USPTO Occidental Plow Patent (#1293 / #0006179 — verify 1839 vs. 1850 note) ; Petersburg Plat Survey (Apr. 1840, FamilySearch 3Q9M-C3QY-L9C3-P) ; U.S. Land Bounty Warrant No. 52182 (1853, Menard Co., IL) ; 1850 &amp; 1880 U.S. Federal Census (Menard Co., IL)</value></Data>
-            <Data name="all_person_properties_coords"><value>[P-191] Springfield / Sangamon Co., IL — Marriage (1830), Black Hawk War (1832) &amp; 1840 Census (39.7817, -89.6501) | [P-192] Petersburg, Menard Co., IL — Blacksmith Homestead, Plow &amp; 1840 Plat (40.0142, -89.8453) | [P-193] DeKalb County, MO — Military Land Bounty Warrant #18825 (39.8858, -94.3633) | [P-194] Kinmundy, Marion Co., IL (Railroad Corridor Anchor) (38.7710, -88.8460)</value></Data>
-            <Data name="v3_audit_status"><value>UPDATED in v3.0.1 — inserted Springfield / Sangamon Co., IL (1830–1840, Papers of Abraham Lincoln) FIRST before Petersburg, Menard Co., IL (erected 1839, corrected ~23 km west to -89.8453), plus DeKalb Co. MO &amp; Kinmundy IL.</value></Data>
+            <Data name="all_person_properties_coords"><value>[P-191] Springfield / Sangamon Co., IL — Marriage (1830), Black Hawk War (1832) &amp; 1840 Census (39.7817, -89.6501) | [P-192] Petersburg, Menard Co., IL — Blacksmith Homestead, Plow &amp; 1840 Plat (40.0142, -89.8453) | [P-193] DeKalb County, MO — Military Land Bounty Warrant #18825 (39.8858, -94.3633)</value></Data>
+            <Data name="v3_audit_status"><value>UPDATED in v3.0.3 — Springfield / Sangamon Co., IL (1830–1840, Papers of Abraham Lincoln) FIRST before Petersburg, Menard Co., IL (erected 1839, -89.8453) &amp; DeKalb Co., MO; Kinmundy IL (P-194) separated to H-76 (William Sprouse b. 1822 &amp; Melinda).</value></Data>
           </ExtendedData>
           <description><![CDATA[<div style="font-family:Arial,Helvetica,sans-serif;width:400px;line-height:1.45;color:#222;">
   <div style="margin-bottom:5px;">
@@ -21531,7 +21526,7 @@
     <strong>Archival &amp; Historical Note:</strong><br/>Second chronological Illinois locus after Springfield / Sangamon Co. (Menard County carved out of Sangamon in 1839). By the 1850 U.S. Census William worked as a blacksmith in Petersburg; son Robert Sprouse served as chain-man on the April 1840 Petersburg survey plat; son George F. Sprouse married Ohio-born Elizabeth Hill (with brother Squire Hill in 1880 Census). Coordinate corrected ~23 km west from v2.0.0.
   </div>
   <div style="margin-top:9px;border-top:1px solid #ddd;padding-top:6px;">
-    <strong style="color:#0c2340;font-size:0.88em;">All Properties Held by William T. Sprouse (1802–1880) &amp; Martha Coombs (1811–1880) (4):</strong>
+    <strong style="color:#0c2340;font-size:0.88em;">All Properties Held by William T. Sprouse (1802–1880) &amp; Martha Coombs (1811–1880) (3):</strong>
     <table style="width:100%;border-collapse:collapse;margin-top:4px;font-size:0.82em;border:1px solid #e5e7eb;">
       <thead><tr style="background:#0c2340;color:#fff;"><th style="text-align:left;padding:3px 4px;">ID</th><th style="text-align:left;padding:3px 4px;">Property / Locus</th><th style="text-align:left;padding:3px 4px;">Lat, Lon</th></tr></thead>
       <tbody><tr style="background:#ffffff;border-bottom:1px solid #e5e7eb;">
@@ -21548,11 +21543,6 @@
       <td style="padding:3px 4px;font-family:Consolas,monospace;font-size:0.8em;color:#7a5b1e;white-space:nowrap;">P-193</td>
       <td style="padding:3px 4px;font-weight:normal;color:#0c2340;">DeKalb County, MO — Military Land Bounty Warrant #18825</td>
       <td style="padding:3px 4px;color:#555;white-space:nowrap;font-family:Consolas,monospace;font-size:0.82em;">39.8858, -94.3633</td>
-    </tr>
-<tr style="background:#ffffff;border-bottom:1px solid #e5e7eb;">
-      <td style="padding:3px 4px;font-family:Consolas,monospace;font-size:0.8em;color:#7a5b1e;white-space:nowrap;">P-194</td>
-      <td style="padding:3px 4px;font-weight:normal;color:#0c2340;">Kinmundy, Marion Co., IL (Railroad Corridor Anchor)</td>
-      <td style="padding:3px 4px;color:#555;white-space:nowrap;font-family:Consolas,monospace;font-size:0.82em;">38.7710, -88.8460</td>
     </tr></tbody>
     </table>
   </div>
@@ -21565,7 +21555,7 @@
 <div style="margin-top:4px;padding:5px 7px;background:#f2f5f7;border-left:3px solid #0c2340;font-size:0.86em;color:#222;"><strong>Source 5:</strong> 1850 &amp; 1880 U.S. Federal Census (Menard Co., IL)</div>
   </div>
   <div style="margin-top:7px;padding:4px 7px;background:#f3f4f6;border-radius:2px;font-size:0.79em;color:#4b5563;">
-    <strong>v3.0.3 Audit Status:</strong> UPDATED in v3.0.1 — inserted Springfield / Sangamon Co., IL (1830–1840, Papers of Abraham Lincoln) FIRST before Petersburg, Menard Co., IL (erected 1839, corrected ~23 km west to -89.8453), plus DeKalb Co. MO &amp; Kinmundy IL.
+    <strong>v3.0.3 Audit Status:</strong> UPDATED in v3.0.3 — Springfield / Sangamon Co., IL (1830–1840, Papers of Abraham Lincoln) FIRST before Petersburg, Menard Co., IL (erected 1839, -89.8453) &amp; DeKalb Co., MO; Kinmundy IL (P-194) separated to H-76 (William Sprouse b. 1822 &amp; Melinda).
   </div>
   <div style="margin-top:9px;text-align:center;">
     <a href="https://jasonsprouse.github.io/Pirou-Probus-Prouz-Sprouse-Research-Archive/pirou-probus-prous-prouz-prouse-sprouse/index.html#doc=bonus1" target="_blank" style="background:#0c2340;color:#fff;text-decoration:none;padding:5px 11px;font-weight:bold;font-size:0.84em;border-radius:4px;display:inline-block;border:1px solid #c5a059;">Read Bonus Read I Era IX</a>
@@ -21607,8 +21597,8 @@
             <Data name="overlord"><value>U.S. General Land Office / DeKalb County, MO</value></Data>
             <Data name="evidence_tier"><value>TIER 2B</value></Data>
             <Data name="primary_sources"><value>U.S. General Land Office, Land Bounty Warrant No. 18825 (1859)</value></Data>
-            <Data name="all_person_properties_coords"><value>[P-191] Springfield / Sangamon Co., IL — Marriage (1830), Black Hawk War (1832) &amp; 1840 Census (39.7817, -89.6501) | [P-192] Petersburg, Menard Co., IL — Blacksmith Homestead, Plow &amp; 1840 Plat (40.0142, -89.8453) | [P-193] DeKalb County, MO — Military Land Bounty Warrant #18825 (39.8858, -94.3633) | [P-194] Kinmundy, Marion Co., IL (Railroad Corridor Anchor) (38.7710, -88.8460)</value></Data>
-            <Data name="v3_audit_status"><value>UPDATED in v3.0.1 — inserted Springfield / Sangamon Co., IL (1830–1840, Papers of Abraham Lincoln) FIRST before Petersburg, Menard Co., IL (erected 1839, corrected ~23 km west to -89.8453), plus DeKalb Co. MO &amp; Kinmundy IL.</value></Data>
+            <Data name="all_person_properties_coords"><value>[P-191] Springfield / Sangamon Co., IL — Marriage (1830), Black Hawk War (1832) &amp; 1840 Census (39.7817, -89.6501) | [P-192] Petersburg, Menard Co., IL — Blacksmith Homestead, Plow &amp; 1840 Plat (40.0142, -89.8453) | [P-193] DeKalb County, MO — Military Land Bounty Warrant #18825 (39.8858, -94.3633)</value></Data>
+            <Data name="v3_audit_status"><value>UPDATED in v3.0.3 — Springfield / Sangamon Co., IL (1830–1840, Papers of Abraham Lincoln) FIRST before Petersburg, Menard Co., IL (erected 1839, -89.8453) &amp; DeKalb Co., MO; Kinmundy IL (P-194) separated to H-76 (William Sprouse b. 1822 &amp; Melinda).</value></Data>
           </ExtendedData>
           <description><![CDATA[<div style="font-family:Arial,Helvetica,sans-serif;width:400px;line-height:1.45;color:#222;">
   <div style="margin-bottom:5px;">
@@ -21632,7 +21622,7 @@
     <strong>Archival &amp; Historical Note:</strong><br/>Separated from the Illinois pin in v2.0.0 #50 to its own county coordinate in northwestern Missouri (verify exact township/section on BLM GLO records for parcel precision).
   </div>
   <div style="margin-top:9px;border-top:1px solid #ddd;padding-top:6px;">
-    <strong style="color:#0c2340;font-size:0.88em;">All Properties Held by William T. Sprouse (1802–1880) &amp; Martha Coombs (1811–1880) (4):</strong>
+    <strong style="color:#0c2340;font-size:0.88em;">All Properties Held by William T. Sprouse (1802–1880) &amp; Martha Coombs (1811–1880) (3):</strong>
     <table style="width:100%;border-collapse:collapse;margin-top:4px;font-size:0.82em;border:1px solid #e5e7eb;">
       <thead><tr style="background:#0c2340;color:#fff;"><th style="text-align:left;padding:3px 4px;">ID</th><th style="text-align:left;padding:3px 4px;">Property / Locus</th><th style="text-align:left;padding:3px 4px;">Lat, Lon</th></tr></thead>
       <tbody><tr style="background:#ffffff;border-bottom:1px solid #e5e7eb;">
@@ -21649,11 +21639,6 @@
       <td style="padding:3px 4px;font-family:Consolas,monospace;font-size:0.8em;color:#7a5b1e;white-space:nowrap;">P-193</td>
       <td style="padding:3px 4px;font-weight:bold;color:#0c2340;">★ DeKalb County, MO — Military Land Bounty Warrant #18825</td>
       <td style="padding:3px 4px;color:#555;white-space:nowrap;font-family:Consolas,monospace;font-size:0.82em;">39.8858, -94.3633</td>
-    </tr>
-<tr style="background:#ffffff;border-bottom:1px solid #e5e7eb;">
-      <td style="padding:3px 4px;font-family:Consolas,monospace;font-size:0.8em;color:#7a5b1e;white-space:nowrap;">P-194</td>
-      <td style="padding:3px 4px;font-weight:normal;color:#0c2340;">Kinmundy, Marion Co., IL (Railroad Corridor Anchor)</td>
-      <td style="padding:3px 4px;color:#555;white-space:nowrap;font-family:Consolas,monospace;font-size:0.82em;">38.7710, -88.8460</td>
     </tr></tbody>
     </table>
   </div>
@@ -21662,7 +21647,7 @@
     <div style="margin-top:4px;padding:5px 7px;background:#f2f5f7;border-left:3px solid #0c2340;font-size:0.86em;color:#222;"><strong>Source 1:</strong> U.S. General Land Office, Land Bounty Warrant No. 18825 (1859)</div>
   </div>
   <div style="margin-top:7px;padding:4px 7px;background:#f3f4f6;border-radius:2px;font-size:0.79em;color:#4b5563;">
-    <strong>v3.0.3 Audit Status:</strong> UPDATED in v3.0.1 — inserted Springfield / Sangamon Co., IL (1830–1840, Papers of Abraham Lincoln) FIRST before Petersburg, Menard Co., IL (erected 1839, corrected ~23 km west to -89.8453), plus DeKalb Co. MO &amp; Kinmundy IL.
+    <strong>v3.0.3 Audit Status:</strong> UPDATED in v3.0.3 — Springfield / Sangamon Co., IL (1830–1840, Papers of Abraham Lincoln) FIRST before Petersburg, Menard Co., IL (erected 1839, -89.8453) &amp; DeKalb Co., MO; Kinmundy IL (P-194) separated to H-76 (William Sprouse b. 1822 &amp; Melinda).
   </div>
   <div style="margin-top:9px;text-align:center;">
     <a href="https://jasonsprouse.github.io/Pirou-Probus-Prouz-Sprouse-Research-Archive/pirou-probus-prous-prouz-prouse-sprouse/index.html#doc=bonus1" target="_blank" style="background:#0c2340;color:#fff;text-decoration:none;padding:5px 11px;font-weight:bold;font-size:0.84em;border-radius:4px;display:inline-block;border:1px solid #c5a059;">Read Bonus Read I Era IX</a>
@@ -21672,8 +21657,12 @@
             <coordinates>-94.36330,39.88580,0</coordinates>
           </Point>
         </Placemark>
+      </Folder>
+      <Folder id="h-76">
+        <name>[H-76] William Sprouse (b. 1822) &amp; Melinda (1 property)</name>
+        <description>William Sprouse (b. 1822) · Melinda | William b. 1822 · wife Melinda | Properties: [P-194] Kinmundy, Marion Co., IL (Railroad Corridor Anchor) (38.7710, -88.8460)</description>
         <Placemark id="pin-194">
-          <name>[P-194] Kinmundy, Marion Co., IL (Railroad Corridor Anchor) — William T. Sprouse (1802–1880) &amp; Martha Coombs (1811–1880) (post-1850s)</name>
+          <name>[P-194] Kinmundy, Marion Co., IL (Railroad Corridor Anchor) — William Sprouse (b. 1822) &amp; Melinda (post-1850s)</name>
           <styleUrl>#st_colonial</styleUrl>
           <ExtendedData>
             <Data name="pin_id"><value>P-194</value></Data>
@@ -21682,19 +21671,19 @@
             <Data name="place_key"><value>kinmundy_il</value></Data>
             <Data name="layer_id"><value>f6_colonial</value></Data>
             <Data name="layer_name"><value>06. Tudor–Stuart Exeter &amp; Transatlantic Colonization (1480–1880 · Tier 2B)</value></Data>
-            <Data name="profile_id"><value>H-61</value></Data>
+            <Data name="profile_id"><value>H-76</value></Data>
             <Data name="country"><value>United States</value></Data>
-            <Data name="date_start"><value>1802</value></Data>
+            <Data name="date_start"><value>1822</value></Data>
             <Data name="date_end"><value>1880</value></Data>
             <Data name="will_doc_ids"><value></value></Data>
             <Data name="sub_properties"><value></value></Data>
             <Data name="alpha_letter"><value>K</value></Data>
             <Data name="alpha_sort_key"><value>KINMUNDY, MARION CO., IL (RAILROAD CORRIDOR ANCHOR)</value></Data>
-            <Data name="person"><value>William T. Sprouse (1802–1880) &amp; Martha Coombs (1811–1880)</value></Data>
-            <Data name="orthography"><value>William T. Sprouse · Martha Combs / Coombs · Robert Sprouse (chain-man 1840) · George F. Sprouse &amp; Elizabeth Hill</value></Data>
-            <Data name="person_dates"><value>William 1802–1880 · Martha 1811–1880 (m. 9 Sept. 1830)</value></Data>
+            <Data name="person"><value>William Sprouse (b. 1822) &amp; Melinda</value></Data>
+            <Data name="orthography"><value>William Sprouse (b. 1822) · Melinda</value></Data>
+            <Data name="person_dates"><value>William b. 1822 · wife Melinda</value></Data>
             <Data name="holding_dates"><value>post-1850s</value></Data>
-            <Data name="spouse"><value>Martha Combs / Coombs (m. 9 Sept. 1830, Sangamon Co., IL)</value></Data>
+            <Data name="spouse"><value>Melinda</value></Data>
             <Data name="property"><value>Kinmundy, Marion Co., IL (Railroad Corridor Anchor)</value></Data>
             <Data name="region"><value>Marion County, Illinois, USA</value></Data>
             <Data name="canonical_latitude"><value>38.7710</value></Data>
@@ -21704,20 +21693,20 @@
             <Data name="overlord"><value>Marion County, Illinois</value></Data>
             <Data name="evidence_tier"><value>TIER 2B</value></Data>
             <Data name="primary_sources"><value>Repository src/data/maps.ts (attach specific Marion Co. deed/census record in next edition)</value></Data>
-            <Data name="all_person_properties_coords"><value>[P-191] Springfield / Sangamon Co., IL — Marriage (1830), Black Hawk War (1832) &amp; 1840 Census (39.7817, -89.6501) | [P-192] Petersburg, Menard Co., IL — Blacksmith Homestead, Plow &amp; 1840 Plat (40.0142, -89.8453) | [P-193] DeKalb County, MO — Military Land Bounty Warrant #18825 (39.8858, -94.3633) | [P-194] Kinmundy, Marion Co., IL (Railroad Corridor Anchor) (38.7710, -88.8460)</value></Data>
-            <Data name="v3_audit_status"><value>UPDATED in v3.0.1 — inserted Springfield / Sangamon Co., IL (1830–1840, Papers of Abraham Lincoln) FIRST before Petersburg, Menard Co., IL (erected 1839, corrected ~23 km west to -89.8453), plus DeKalb Co. MO &amp; Kinmundy IL.</value></Data>
+            <Data name="all_person_properties_coords"><value>[P-194] Kinmundy, Marion Co., IL (Railroad Corridor Anchor) (38.7710, -88.8460)</value></Data>
+            <Data name="v3_audit_status"><value>UPDATED in v3.0.3 — separated Kinmundy, Marion Co., IL (P-194) from H-61 (William T. Sprouse, 1802–1880 &amp; Martha Coombs) to its own holder profile H-76: William Sprouse (b. 1822) &amp; wife Melinda.</value></Data>
           </ExtendedData>
           <description><![CDATA[<div style="font-family:Arial,Helvetica,sans-serif;width:400px;line-height:1.45;color:#222;">
   <div style="margin-bottom:5px;">
     <span style="display:inline-block;background:#7a4b10;color:#fef0d8;font-size:0.72em;font-weight:bold;letter-spacing:0.06em;padding:2px 7px;border-radius:3px;">TIER 2B · COLONIAL / FRONTIER</span>
-    <span style="display:inline-block;background:#fdf6e3;color:#0c2340;border:1px solid #c5a059;font-family:Consolas,monospace;font-size:0.75em;font-weight:bold;padding:1px 6px;border-radius:3px;margin-left:4px;">P-194 · S-174 · H-61</span>
+    <span style="display:inline-block;background:#fdf6e3;color:#0c2340;border:1px solid #c5a059;font-family:Consolas,monospace;font-size:0.75em;font-weight:bold;padding:1px 6px;border-radius:3px;margin-left:4px;">P-194 · S-174 · H-76</span>
   </div>
   <h2 style="color:#0c2340;border-bottom:2px solid #c5a059;padding-bottom:4px;margin:2px 0 6px 0;font-size:1.16em;">Kinmundy, Marion Co., IL (Railroad Corridor Anchor)</h2>
-  <div style="font-size:0.93em;color:#7a5b1e;font-weight:bold;margin-bottom:8px;">Holder: William T. Sprouse (1802–1880) &amp; Martha Coombs (1811–1880) (H-61)</div>
+  <div style="font-size:0.93em;color:#7a5b1e;font-weight:bold;margin-bottom:8px;">Holder: William Sprouse (b. 1822) &amp; Melinda (H-76)</div>
   <table style="width:100%;border-collapse:collapse;font-size:0.88em;">
-    <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;width:31%;padding:3px 4px 3px 0;vertical-align:top;">Orthography:</td><td style="padding:3px 0;color:#0c2340;font-family:Georgia,serif;font-style:italic;">William T. Sprouse · Martha Combs / Coombs · Robert Sprouse (chain-man 1840) · George F. Sprouse &amp; Elizabeth Hill</td></tr>
-    <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Dates:</td><td style="padding:3px 0;">post-1850s <span style="color:#666;">(William 1802–1880 · Martha 1811–1880 (m. 9 Sept. 1830))</span></td></tr>
-    <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Spouse:</td><td style="padding:3px 0;">Martha Combs / Coombs (m. 9 Sept. 1830, Sangamon Co., IL)</td></tr>
+    <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;width:31%;padding:3px 4px 3px 0;vertical-align:top;">Orthography:</td><td style="padding:3px 0;color:#0c2340;font-family:Georgia,serif;font-style:italic;">William Sprouse (b. 1822) · Melinda</td></tr>
+    <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Dates:</td><td style="padding:3px 0;">post-1850s <span style="color:#666;">(William b. 1822 · wife Melinda)</span></td></tr>
+    <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Spouse:</td><td style="padding:3px 0;">Melinda</td></tr>
     <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Location:</td><td style="padding:3px 0;">Marion County, Illinois, USA <span style="color:#666;">[United States]</span></td></tr>
     <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Coordinates:</td><td style="padding:3px 0;font-family:Consolas,monospace;color:#0c2340;font-weight:bold;">38.7710° N, 88.8460° W<br/><span style="font-weight:normal;font-size:0.86em;color:#555;">Decimal: 38.7710, -88.8460 · KML: -88.8460,38.7710,0</span></td></tr>
     <tr style="border-bottom:1px solid #eee;"><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Precision:</td><td style="padding:3px 0;color:#444;">Town / Railroad Junction Center</td></tr>
@@ -21726,28 +21715,13 @@
     <tr><td style="font-weight:bold;color:#555;padding:3px 4px 3px 0;vertical-align:top;">Overlord:</td><td style="padding:3px 0;">Marion County, Illinois</td></tr>
   </table>
   <div style="margin-top:9px;padding:7px 9px;background:#f7f9fa;border-left:4px solid #c5a059;font-size:0.89em;color:#222;">
-    <strong>Archival &amp; Historical Note:</strong><br/>Included from the active repository’s src/data/maps.ts spatial dataset.
+    <strong>Archival &amp; Historical Note:</strong><br/>Kinmundy, Marion County, IL anchor belongs to William Sprouse (b. 1822) and his wife Melinda—strictly separated from William T. Sprouse (1802–1880) &amp; Martha Coombs (H-61, Sangamon/Menard Co., IL &amp; DeKalb Co., MO).
   </div>
   <div style="margin-top:9px;border-top:1px solid #ddd;padding-top:6px;">
-    <strong style="color:#0c2340;font-size:0.88em;">All Properties Held by William T. Sprouse (1802–1880) &amp; Martha Coombs (1811–1880) (4):</strong>
+    <strong style="color:#0c2340;font-size:0.88em;">All Properties Held by William Sprouse (b. 1822) &amp; Melinda (1):</strong>
     <table style="width:100%;border-collapse:collapse;margin-top:4px;font-size:0.82em;border:1px solid #e5e7eb;">
       <thead><tr style="background:#0c2340;color:#fff;"><th style="text-align:left;padding:3px 4px;">ID</th><th style="text-align:left;padding:3px 4px;">Property / Locus</th><th style="text-align:left;padding:3px 4px;">Lat, Lon</th></tr></thead>
-      <tbody><tr style="background:#ffffff;border-bottom:1px solid #e5e7eb;">
-      <td style="padding:3px 4px;font-family:Consolas,monospace;font-size:0.8em;color:#7a5b1e;white-space:nowrap;">P-191</td>
-      <td style="padding:3px 4px;font-weight:normal;color:#0c2340;">Springfield / Sangamon Co., IL — Marriage (1830), Black Hawk War (1832) &amp; 1840 Census</td>
-      <td style="padding:3px 4px;color:#555;white-space:nowrap;font-family:Consolas,monospace;font-size:0.82em;">39.7817, -89.6501</td>
-    </tr>
-<tr style="background:#ffffff;border-bottom:1px solid #e5e7eb;">
-      <td style="padding:3px 4px;font-family:Consolas,monospace;font-size:0.8em;color:#7a5b1e;white-space:nowrap;">P-192</td>
-      <td style="padding:3px 4px;font-weight:normal;color:#0c2340;">Petersburg, Menard Co., IL — Blacksmith Homestead, Plow &amp; 1840 Plat</td>
-      <td style="padding:3px 4px;color:#555;white-space:nowrap;font-family:Consolas,monospace;font-size:0.82em;">40.0142, -89.8453</td>
-    </tr>
-<tr style="background:#ffffff;border-bottom:1px solid #e5e7eb;">
-      <td style="padding:3px 4px;font-family:Consolas,monospace;font-size:0.8em;color:#7a5b1e;white-space:nowrap;">P-193</td>
-      <td style="padding:3px 4px;font-weight:normal;color:#0c2340;">DeKalb County, MO — Military Land Bounty Warrant #18825</td>
-      <td style="padding:3px 4px;color:#555;white-space:nowrap;font-family:Consolas,monospace;font-size:0.82em;">39.8858, -94.3633</td>
-    </tr>
-<tr style="background:#fdf6e3;border-bottom:1px solid #e5e7eb;">
+      <tbody><tr style="background:#fdf6e3;border-bottom:1px solid #e5e7eb;">
       <td style="padding:3px 4px;font-family:Consolas,monospace;font-size:0.8em;color:#7a5b1e;white-space:nowrap;">P-194</td>
       <td style="padding:3px 4px;font-weight:bold;color:#0c2340;">★ Kinmundy, Marion Co., IL (Railroad Corridor Anchor)</td>
       <td style="padding:3px 4px;color:#555;white-space:nowrap;font-family:Consolas,monospace;font-size:0.82em;">38.7710, -88.8460</td>
@@ -21759,7 +21733,7 @@
     <div style="margin-top:4px;padding:5px 7px;background:#f2f5f7;border-left:3px solid #0c2340;font-size:0.86em;color:#222;"><strong>Source 1:</strong> Repository src/data/maps.ts (attach specific Marion Co. deed/census record in next edition)</div>
   </div>
   <div style="margin-top:7px;padding:4px 7px;background:#f3f4f6;border-radius:2px;font-size:0.79em;color:#4b5563;">
-    <strong>v3.0.3 Audit Status:</strong> UPDATED in v3.0.1 — inserted Springfield / Sangamon Co., IL (1830–1840, Papers of Abraham Lincoln) FIRST before Petersburg, Menard Co., IL (erected 1839, corrected ~23 km west to -89.8453), plus DeKalb Co. MO &amp; Kinmundy IL.
+    <strong>v3.0.3 Audit Status:</strong> UPDATED in v3.0.3 — separated Kinmundy, Marion Co., IL (P-194) from H-61 (William T. Sprouse, 1802–1880 &amp; Martha Coombs) to its own holder profile H-76: William Sprouse (b. 1822) &amp; wife Melinda.
   </div>
   <div style="margin-top:9px;text-align:center;">
     <a href="https://jasonsprouse.github.io/Pirou-Probus-Prouz-Sprouse-Research-Archive/pirou-probus-prous-prouz-prouse-sprouse/index.html#doc=bonus1" target="_blank" style="background:#0c2340;color:#fff;text-decoration:none;padding:5px 11px;font-weight:bold;font-size:0.84em;border-radius:4px;display:inline-block;border:1px solid #c5a059;">Read Bonus Read I Era IX</a>
