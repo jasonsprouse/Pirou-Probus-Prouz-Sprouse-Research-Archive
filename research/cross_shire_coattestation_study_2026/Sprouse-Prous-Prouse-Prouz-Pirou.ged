@@ -20414,11 +20414,11 @@
 1 NAME Willelmus /le Pruz/
 2 TYPE aka
 1 SEX M
-1 FAMC @F9003@
+1 FAMC @F9005@
 1 FAMS @F23@
 1 BIRT
-2 DATE ABT 1195
-2 PLAC Devon, England
+2 DATE ABT 1193
+2 PLAC Gidleigh, Devon, England
 1 DEAT
 2 DATE AFT 3 DEC 1242
 2 PLAC Gidleigh, Devon, England
@@ -20644,20 +20644,29 @@
 2 PLAC Manche, Normandy, France
 1 SOUR @S990004@
 2 PAGE CDF Nos. 921, 923; GC XI:233
-1 NOTE 0c. Ranulf the Seneschal (Ranulfus senescallus Roberti comitis Moritonii, fl. c. 1056-1090s, d. ante Feb. 1098): Younger son of 0a. Turstin Haldup and Steward to Count Robert
-2 CONT of Mortain.
-2 CONT Proven father of 0d. Robert de la Haye (1105 Boxgrove/Lessay charter CDF 921; 1126 CDF 923 Ricardi et Eudonis nepos).
+1 NOTE 0c. Ranulf the Seneschal (Ranulfus senescallus Roberti comitis Moritonii, fl. c. 1056-1090s, d. ante Feb. 1098): Younger son of 0a. Turstin Haldup and Emma de Normandie
+2 CONT (@F186@), and Steward to Count Robert of Mortain.
+2 CONT Proven father of 0d. Robert de la Haye (1105 Boxgrove/Lessay charter CDF 921; 1126 CDF 923 Ricardi et Eudonis nepos). Ranulf was NOT married to Emma de Normandie (daughter of
+2 CONT Duke Richard II & Judith of Brittany — she was his mother, wife of Turstin Haldup); his consort is unrecorded by charter (later tradition names an Emma de Saint-Sauveur).
 2 CONT IMPORTANT ARCHIVAL NOTE: 1. William de Pirou I, dapifer and 2. Richard de Pirou held Chateau de Pirou sub honore de Haya in parage; they are grouped under @F111@ for tree
 2 CONT continuity, but NO surviving Lessay/CDF charter proves biological paternity from Ranulf the Seneschal.
 0 @I362804357048@ INDI
 1 NAME Emma /de Normandie/
 2 GIVN Emma
 2 SURN de Normandie
+1 NAME Anna /de Normandie/
+2 TYPE aka
 1 SEX F
 1 FAMC @F3@
-1 FAMS @F111@
+1 FAMS @F186@
 1 BIRT
-2 DATE Abt. 1000
+2 DATE ABT 1005
+2 PLAC Normandy, France
+1 SOUR @S990004@
+2 PAGE GC XI:917 ("Anna, al. Amia seu Emma"); 20 Jul 1398 Parlement Arret
+1 NOTE Emma / Anna de Normandie: Daughter of Duke Richard II "the Good" of Normandy and Judith of Brittany (@F3@) per the 20 July 1398 Arret du Parlement de Paris (corroborated by
+2 CONT Boxgrove consanguineo eius, Eudo genus regum, RRAN II:1441, RADN 167; silent in GND V.13/VIII.36). Moved from @F111@ (Ranulf) up to her true husband 0a. Turstin Haldup
+2 CONT (@F186@), bringing all of Judith of Brittany and Duke Richard II ancestry onto Turstin Haldup.
 0 @I362804379567@ INDI
 1 NAME Duke Richard II "the Good" /de Normandie/
 2 GIVN Duke Richard II "the Good"
@@ -20676,24 +20685,22 @@
 2 _APID 312367021536:1030:152446671
 2 _APID 322724056719:1030:118500868
 0 @I362804379797@ INDI
-1 NAME Princess Judith of /OF BRITTANY/
-2 GIVN Princess Judith of
-2 SURN OF BRITTANY
-2 SOUR @S1424377132@
-3 PAGE Ancestry Family Tree
+1 NAME Judith /of Brittany/
+2 GIVN Judith
+2 SURN of Brittany
 1 SEX F
 1 FAMC @F14@
 1 FAMS @F3@
 1 BIRT
-2 DATE 1522
-2 PLAC Kent, England
+2 DATE ABT 982
+2 PLAC Brittany, France
 1 DEAT
-2 DATE Abt. 12 May 1586
-2 PLAC Chartham, Kent, England
-1 SOUR @S1424377132@
-2 PAGE Ancestry Family Tree
-2 _APID 312367022580:1030:152446671
-2 _APID 322724056659:1030:118500868
+2 DATE 16 JUN 1017
+2 PLAC Normandy, France
+1 BURI
+2 PLAC Bernay Abbey, Eure, Normandy, France
+1 NOTE Judith of Brittany (c. 982 - 16 June 1017): Daughter of Conan I, Duke of Brittany and Ermengarde of Anjou (@F14@); married Duke Richard II of Normandy c. 1000 (@F3@). Her
+2 CONT ancestry now flows through daughter Emma de Normandie directly to 0a. Turstin Haldup (@F186@). Corrected erroneous 1522-1586 Kent dates from earlier Ancestry import.
 0 @I362804379862@ INDI
 1 NAME Conan I "Le Tort" /OF RENNES, DUKE OF BRITTANY/
 2 GIVN Conan I "Le Tort"
@@ -21641,33 +21648,18 @@
 1 FAMC @F239@
 1 FAMS @F186@
 1 BIRT
-2 DATE ABT 1020
+2 DATE ABT 1005
 2 PLAC Cotentin, Manche, Normandy, France
 1 DEAT
 2 DATE AFT 14 JUL 1080
 2 PLAC Abbaye Sainte-Trinite de Lessay, Manche, Normandy, France
 1 SOUR @S990004@
 2 PAGE CDF Nos. 919-923; GC XI:224, 917
-1 NOTE 0a. Turstin Haldup (Ricardus qui vocatur Turstinus Haldup, fl. c. 1040-1080): Cotentin magnate holding Mont-Castre, La Haye-du-Puits, Creances, and paramount suzerainty over
-2 CONT Chateau de Pirou (ecclesiam Sancti Martini de Pireio, RRAN II:1441; CDF 922-923).
-2 CONT Founded Abbaye Sainte-Trinite de Lessay c. 1056 (confirmed 14 July 1080, CDF 919). Wife Emma/Anna styled daughter of Duke Richard II in the 20 July 1398 Arret du Parlement de
-2 CONT Paris (corroborated by Boxgrove consanguineo eius, Eudo genus regum, RRAN II:1441, RADN 167; silent in GND V.13/VIII.36).
-0 @I362805720877@ INDI
-1 NAME Emma /de Normandie/
-2 GIVN Emma
-2 SURN de Normandie
-1 SEX F
-1 FAMC @F238@
-1 FAMS @F186@
-0 @I362805720892@ INDI
-1 NAME Richard II Duke /de Normandie/
-2 GIVN Richard II Duke
-2 SURN de Normandie
-1 SEX M
-1 FAMS @F238@
-1 SOUR @S1424377132@
-2 PAGE Ancestry Family Tree
-2 _APID 312367021536:1030:152446671
+1 NOTE 0a. Turstin Haldup (Ricardus qui vocatur Turstinus Haldup, b. c. 1005, fl. c. 1040-1080): Cotentin magnate holding Mont-Castre, La Haye-du-Puits, Creances, and paramount
+2 CONT suzerainty over Chateau de Pirou (ecclesiam Sancti Martini de Pireio, RRAN II:1441; CDF 922-923).
+2 CONT Founded Abbaye Sainte-Trinite de Lessay c. 1056 (confirmed 14 July 1080, CDF 919). Married Emma / Anna de Normandie (@I362804357048@), daughter of Duke Richard II of Normandy
+2 CONT and Judith of Brittany per the 20 July 1398 Arret du Parlement de Paris (corroborated by Boxgrove consanguineo eius, Eudo genus regum, RRAN II:1441, RADN 167; silent in GND
+2 CONT V.13/VIII.36). All of Judith of Brittany & Duke Richard II ancestry is anchored here on Turstin Haldup, NOT on his son Ranulf.
 0 @I362805720933@ INDI
 1 NAME ALICE /OF NORMANDY./
 2 GIVN ALICE
@@ -21725,6 +21717,16 @@
 1 SOUR @S1424377132@
 2 PAGE Ancestry Family Tree
 2 _APID -1378691514:1030:4816064
+0 @I990004@ INDI
+1 NAME [Unrecorded Wife of Ranulf the Seneschal] //
+2 GIVN [Unrecorded Wife of Ranulf the Seneschal]
+1 SEX F
+1 FAMS @F111@
+1 BIRT
+2 DATE ABT 1032
+2 PLAC Manche, Normandy, France
+1 NOTE Wife of 0c. Ranulf the Seneschal is unrecorded by surviving 11th-century charter (unverified later consort tradition names Emma de Saint-Sauveur). Emma de Normandie (daughter
+2 CONT of Duke Richard II & Judith of Brittany) was Ranulf mother, wife of 0a. Turstin Haldup (@F186@).
 0 @I990001@ INDI
 1 NAME Eudo /au Capel/
 2 GIVN Eudo
@@ -21929,31 +21931,15 @@
 2 CONT Position #8 directly after #7 Ricardus probus in Totnes Priory Deed XXII (c. 1140, Galmatum, Watkin I:38-39): "7 Ricardus probus. 8 Galterus his brother." Primary-proved
 2 CONT brother of 6a. Ricardus probus; establishes the earliest Devon Richard + Walter fraternal naming pair (~70 yrs before 1210-12 12. Walterus Probus). Parentage in @F9001@ is
 2 CONT working hypothesis only.
-0 @I990200@ INDI
-1 NAME [Unproved Pre-1212 Seam — Devon Probus Pool] /Probus/
-2 GIVN [Unproved Pre-1212 Seam — Devon Probus Pool]
-2 SURN Probus
-1 SEX M
-1 FAMC @F9002@
-1 FAMS @F9003@
-1 BIRT
-2 DATE BET 1140 AND 1175
-2 PLAC Gidleigh, Devon, England
-1 SOUR @S990002@
-2 PAGE PRS Vols. 1, 25-27, 32-34, 36 (1158-1186 Gidleigh accounts)
-1 SOUR @S990010@
-2 PAGE Red Book of the Exchequer II:559 (1210-12 Walterus Probus)
-1 NOTE STRUCTURAL BRIDGE PLACEHOLDER — UNPROVED PRE-1212 ARCHIVAL SEAM: No surviving primary charter proves exact biological father-to-son paternity between 6a. Ricardus probus
-2 CONT (fl. 1133-1165) and 11. Willelmus Probus de Giddelegh / Sir William I le Prouz (fl. 1212-1242+).
-2 CONT This node honestly marks the unrecorded intermediate generation(s) (c. 1155-1212) connecting the 1158-1186 Gidleigh Mortain Pipe Roll farmers (9a. Sim de Gedelega, 9b.
-2 CONT Reginaldus, 9c. Ricardus, 9d. Osbertus in @F9002@) and the 1180s-1212 Devon Probus pool (10a. Daccombe brothers, 10b. Osbert Probi de Credia, 10c. Amiot le Proz, 10d. Adam
-2 CONT Probus, 12. Walterus Probus, 11a. Ricardus Pruech in @F9003@) to the unbroken post-1212 patriline starting with 11. Sir William I le Prouz.
 0 @I990203@ INDI
 1 NAME Sim̃ /de Gedelega/
 2 GIVN Sim̃
 2 SURN de Gedelega
 1 SEX M
 1 FAMC @F9002@
+1 BIRT
+2 DATE ABT 1134
+2 PLAC Devon, England
 1 EVEN
 2 TYPE Pipe Roll Account (12 Bezants)
 2 DATE BET 1158 AND 1159
@@ -21962,28 +21948,34 @@
 2 PAGE Pipe Roll 5 Hen II, PRS Vol. 1 pp. 41-42 (Rot. 6, m. 2d)
 1 SOUR @S990005@
 2 PAGE Reichel TDA Vol. 44 pp. 349-350 (72s. 1d. Mortain farm)
-1 NOTE 9a. Sim̃ de Gedelega (fl. 1158-1159, Gidleigh, Devon): Origin Classification (e1) Anglo-Norman Fee of Mortain mesne tenant. Exact orthography: Sim̃ de Gedelega (5 Henry II).
+1 NOTE 9a. Sim̃ de Gedelega (b. est. c. 1134, fl. 1158-1159, Gidleigh, Devon): Origin Classification (e1) Anglo-Norman Fee of Mortain mesne tenant. Exact orthography: Sim̃ de
+2 CONT Gedelega (5 Henry II).
 2 CONT Earliest named post-1086 Gidleigh holder (Pipe Roll 5 Hen II, PRS 1:41-42; following 1086 Godwinus presbiter 5s. and reversion to Henry II 72s. 1d. farm per Reichel TDA
 2 CONT 44:349-350). On Rot. 6, membr. 2 in dorso (between Rob de Viezponte & Rog de Nonant): "Sim̃ de Gedelega redd Comp. de .XX. s. p. .XII. Bizanciis. In th libauit. Et Quiet
 2 CONT est." — sole gold-bezant (Bizanciis, 20d. silver each) settlement on the entire national 5 Hen II roll (followed 14 Hen II p. 132 by Hoies de Giddeleia, 2m.).
-2 CONT UNPROVED PRE-1212 POOL: Grouped in @F9002@ for chronological visibility; direct biological kinship to 6a. Ricardus probus or 11. Willelmus Probus is unproved by charter.
+2 CONT CHRONOLOGICAL WORKING PROFILE (GEN II, b. c. 1134-1148 — UNPROVED BY CHARTER): Placed in the 1158-1186 Gidleigh cohort beneath 6a. Ricardus probus (b. c. 1112, +22-28 yr
+2 CONT generational spacing); exact biological paternity is unproved by surviving charter.
 0 @I990204@ INDI
 1 NAME Reginaldus /de Giddelega/
 2 GIVN Reginaldus
 2 SURN de Giddelega
 1 SEX M
 1 FAMC @F9002@
+1 BIRT
+2 DATE ABT 1142
+2 PLAC Gidleigh, Devon, England
 1 EVEN
 2 TYPE Dartmoor Forest Eyre
 2 DATE BET 1175 AND 1178
 2 PLAC Gidleigh, Devon, England
 1 SOUR @S990002@
 2 PAGE Pipe Rolls 22-24 Hen II: PRS 25:147, 26:6, 27:13-14
-1 NOTE 9b. Reginaldus de Giddelega (fl. 1175-1178, Gidleigh, Devon): Origin Classification (e1) Anglo-Norman Fee of Mortain / Dartmoor mesne tenant. Exact orthography: Reginaldus de
-2 CONT Giddelega (22-24 Henry II).
+1 NOTE 9b. Reginaldus de Giddelega (b. est. c. 1142, fl. 1175-1178, Gidleigh, Devon): Origin Classification (e1) Anglo-Norman Fee of Mortain / Dartmoor mesne tenant. Exact
+2 CONT orthography: Reginaldus de Giddelega (22-24 Henry II).
 2 CONT Amerced 2 marks in the Dartmoor royal forest eyre (PRS 25:147, 26:6, 27:13-14), 2 lines below Antonius de Brueria (20m.) and immediately above Ricardus homo Heruei de Helion
 2 CONT and Otri Henrici de Pomereio on the same account as Gillebertus de Ferrariis (10m.).
-2 CONT UNPROVED PRE-1212 POOL: Succeeds 9a on Gidleigh Dartmoor forest account, overlapping with 9c (1176-78) and followed by 9d (1182-86). Exact parentage unproved by charter.
+2 CONT CHRONOLOGICAL WORKING PROFILE (GEN II — UNPROVED BY CHARTER): Overlaps directly with 9c. Ricardus de Geddelega (1176-78) and precedes 9d. Osbertus (1182-86); exact parentage
+2 CONT unproved by charter.
 0 @I990205@ INDI
 1 NAME Ricardus /de Geddelega/
 2 GIVN Ricardus
@@ -21992,6 +21984,10 @@
 2 TYPE aka
 1 SEX M
 1 FAMC @F9002@
+1 FAMS @F9003@
+1 BIRT
+2 DATE ABT 1140
+2 PLAC Gidleigh, Devon, England
 1 EVEN
 2 TYPE Personal Royal Vill Farmer
 2 DATE BET 1176 AND 1178
@@ -22000,12 +21996,14 @@
 2 PAGE Pipe Rolls 23-24 Hen II: PRS 26:8, 27:13-14
 1 SOUR @S990017@
 2 PAGE Lees, Records of the Templars (1185) p. 60 (Walle = Ricardus presbiter control)
-1 NOTE 9c. Ricardus de Geddelega / Giddelega (fl. 1176-1178, Gidleigh, Devon): Origin Classification (e1) Anglo-Norman Fee of Mortain personal vill farmer. Exact orthography:
-2 CONT Ricardus de Geddelega, Ricardus de Giddelega (23-24 Henry II).
+1 NOTE 9c. Ricardus de Geddelega / Giddelega (b. est. c. 1140, fl. 1176-1178, Gidleigh, Devon): Origin Classification (e1) Anglo-Norman Fee of Mortain personal vill farmer. Exact
+2 CONT orthography: Ricardus de Geddelega, Ricardus de Giddelega (23-24 Henry II).
 2 CONT Rendered dim. m. under De auxilio burgorum et villarum (PRS 26:8, 27:13-14) — 1 of only 2 personally named Devon vill farmers (Nicholaus Rugga de Fenotri & Ricardus de
 2 CONT Geddelega) out of 17 royal vills, proving direct personal lordship/farming responsibility at Gidleigh.
-2 CONT CONTROL NOTE: The 1185 Templar rent at Walle was held by Ricardus presbiter (Lees p. 60, correcting Dugdale "Ricardus Probus"), NOT this man. Exact kinship to 6a, 9d, and 11
-2 CONT unproved by charter.
+2 CONT CHRONOLOGICAL WORKING PROFILE (GEN II SPINE ANCHOR — UNPROVED BY CHARTER): Fits the exact ~28-year generational slot below 6a. Ricardus probus (b. c. 1112, fl. 1133-1165)
+2 CONT and ~27 years above 12. Walterus Probus (b. c. 1167, fl. 1210-12), bearing the repeated forename Ricardus and personal custody of Gidleigh. Alternative Gen II candidates in
+2 CONT the same cohort are 9a. Sim (1158-59), 9b. Reginaldus (1175-78), and 9d. Osbertus (1182-86).
+2 CONT CONTROL NOTE: The 1185 Templar rent at Walle was held by Ricardus presbiter (Lees p. 60, correcting Dugdale "Ricardus Probus"), NOT this man.
 0 @I990206@ INDI
 1 NAME Osbertus /de Giddelega/
 2 GIVN Osbertus
@@ -22014,18 +22012,21 @@
 2 TYPE aka
 1 SEX M
 1 FAMC @F9002@
+1 BIRT
+2 DATE ABT 1148
+2 PLAC Gidleigh, Devon, England
 1 EVEN
 2 TYPE Glanvill Eyre Account
 2 DATE BET 1182 AND 1186
 2 PLAC Gidleigh, Devon, England
 1 SOUR @S990002@
 2 PAGE Pipe Rolls 29-32 Hen II: PRS 32:116, 33:77, 34:158-159, 36:153
-1 NOTE 9d. Osbertus de Giddelega / Geddelega (fl. 1182-1186, Gidleigh, Devon): Origin Classification (e1) Anglo-Norman Fee of Mortain / Helion milieu mesne tenant. Exact orthography:
-2 CONT Osbertus de Giddelega, Osbertus de Geddelega (29-32 Henry II).
+1 NOTE 9d. Osbertus de Giddelega / Geddelega (b. est. c. 1148, fl. 1182-1186, Gidleigh, Devon): Origin Classification (e1) Anglo-Norman Fee of Mortain / Helion milieu mesne tenant.
+2 CONT Exact orthography: Osbertus de Giddelega, Osbertus de Geddelega (29-32 Henry II).
 2 CONT Owed & cleared dim. m. (pro nammis injuste excussis) under Ranulf de Glanvill eyre across 4 consecutive rolls (PRS 32:116, 33:77, 34:158-159, 36:153), accounted ex officio by
 2 CONT Devon Sheriff Willelmus Briewerre (1179-1190), standing directly beneath Herueus de Helyon and beside Willelmus Bastard de Traci, Elyas Cofin, and Stephanus de Crues.
 2 CONT Last named Henry II Gidleigh Pipe Roll tenant; chronologically precedes 10b. Osbert Probi de Credia, 10a. Osberto Probo (kept unmerged per anti-conflation standard), Gidleigh
-2 CONT 1196/99 tallages, and 1210-1212 Walterus / Willelmus Probus (12/11). Exact paternity unproved by charter.
+2 CONT 1196/99 tallages, and 1210-1212 Walterus / Willelmus Probus (12/11). Alternative Gen II spine candidate; exact paternity unproved by charter.
 0 @I990207@ INDI
 1 NAME [Unnamed Father — pater eor., Daccombe & Wille] /Probus/
 2 GIVN [Unnamed Father — pater eor., Daccombe & Wille]
@@ -22033,10 +22034,13 @@
 1 SEX M
 1 FAMC @F9002@
 1 FAMS @F9004@
+1 BIRT
+2 DATE ABT 1142
+2 PLAC Devon, England
 1 SOUR @S990007@
 2 PAGE TNA E 164/19 fo. 96 (Torre Cartulary); BL Add. MS 28,649 p. 485; TDA 27:180
-1 NOTE Unnamed father (pater eor.) attested in Torre Abbey Cartulary TNA E 164/19 fo. 96 as father of three proven brothers: 10a-i. Osberto Probo, 10a-ii. Michael, and 10a-iii. Wills
-2 CONT (who departed for Jerusalem). Attached to @F9002@ solely as an unproved Devon Probus collateral.
+1 NOTE Unnamed father (pater eor., b. est. c. 1142) attested in Torre Abbey Cartulary TNA E 164/19 fo. 96 as father of three proven brothers: 10a-i. Osberto Probo, 10a-ii. Michael,
+2 CONT and 10a-iii. Wills (who departed for Jerusalem). Attached to @F9002@ solely as a Gen II Devon Probus collateral.
 0 @I990208@ INDI
 1 NAME Osberto /Probo/
 2 GIVN Osberto
@@ -22096,6 +22100,9 @@
 2 SURN Probi de Credia
 1 SEX M
 1 FAMC @F9003@
+1 BIRT
+2 DATE ABT 1162
+2 PLAC Devon, England
 1 EVEN
 2 TYPE Grant to St. Mary of Upton
 2 DATE BET 1180 AND 1199
@@ -22104,29 +22111,32 @@
 2 PAGE Pole p. 221; Risdon 1714/1723 p. 136
 1 SOUR @S990011@
 2 PAGE Book of Fees II:761-762, 791 (Berry Pomeroy / Helion Creedy complex)
-1 NOTE 10b. Osbert Probi de Credia (Creedy / Upton Helions, Devon, c. 1180s-1190s): Origin Classification (e1) Anglo-Norman knightly / freeholder retinue in the Berry Pomeroy-Helion
-2 CONT Creedy corridor. Exact orthography: Osbert Probi de Credia.
+1 NOTE 10b. Osbert Probi de Credia (b. est. c. 1162, fl. c. 1180s-1190s, Creedy / Upton Helions, Devon): Origin Classification (e1) Anglo-Norman knightly / freeholder retinue in the
+2 CONT Berry Pomeroy-Helion Creedy corridor. Exact orthography: Osbert Probi de Credia.
 2 CONT BERRY POMEROY CHAIN ANCHOR: Per Pole p. 221 & Risdon 1714/1723 p. 136 (TDA 28:357-358 omits his name), granted land near the River Creedy to St. Mary of Upton (Upton Helions,
 2 CONT 1086 Ralph de Pomeroy Cridia complex) before William Helion and Nicholas de Duris (Dowrish) — echoing 9d. Osbertus de Giddelega beneath Herueus de Helyon (PR 31 Hen II).
 2 CONT Upton Helions passed to Helion (1242-43 BoF II:762), while 11a. Ricardus Pruech held adjacent Oddeworth under Robertus Pictavensis of Berry Pomeroy (BoF II:761).
-2 CONT UNPROVED PRE-1212 POOL: Grouped in @F9003@ for visibility; kept unmerged from 9d and 10a-i per anti-conflation standard.
+2 CONT CHRONOLOGICAL WORKING PROFILE (GEN III — UNPROVED BY CHARTER): Grouped in @F9003@ (c. 1162-1170 cohort); kept unmerged from 9d and 10a-i per anti-conflation standard.
 0 @I990212@ INDI
 1 NAME Amiot /le Proz/
 2 GIVN Amiot
 2 SURN le Proz
 1 SEX M
 1 FAMC @F9003@
+1 BIRT
+2 DATE ABT 1166
+2 PLAC Devon, England
 1 EVEN
 2 TYPE Legal Essoiner (Curia Regis)
 2 DATE 18 NOV 1194
 2 PLAC Hartland, Devon, England
 1 SOUR @S990008@
 2 PAGE Palgrave, Rotuli Curiae Regis Vol. I p. 108 (6 Ric I m. 15)
-1 NOTE 10c. Amiot le Proz (Hartland, West Devon, fl. 18 November 1194): Origin Classification (e1) Anglo-Norman curial / retinue figure (OF Amiot + chivalric byname le Proz). Exact
-2 CONT orthography: Amiot le Proz.
+1 NOTE 10c. Amiot le Proz (b. est. c. 1166, fl. 18 November 1194, Hartland, West Devon): Origin Classification (e1) Anglo-Norman curial / retinue figure (OF Amiot + chivalric byname
+2 CONT le Proz). Exact orthography: Amiot le Proz.
 2 CONT In Palgrave, Rotuli Curiae Regis Vol. I p. 108 (6 Ric I m. 15; Pipe Roll 6 Ric I term), acted as legal essoiner for Alanus clericus de Hertilande (Hartland) in a plea of
-2 CONT charter — earliest dated Devon vernacular le Proz (correcting earlier Dinham/5 Ric I m. 5d slip). Archival hapax with no recorded manor; grouped in unproved pre-1212 pool
-2 CONT @F9003@.
+2 CONT charter — earliest dated Devon vernacular le Proz (correcting earlier Dinham/5 Ric I m. 5d slip). Archival hapax grouped in Gen III chronological cohort @F9003@ (unproved by
+2 CONT charter).
 0 @I990213@ INDI
 1 NAME Adam /Probus/
 2 GIVN Adam
@@ -22135,27 +22145,34 @@
 2 TYPE aka
 1 SEX M
 1 FAMC @F9003@
+1 BIRT
+2 DATE ABT 1170
+2 PLAC Devon, England
 1 EVEN
 2 TYPE Devon Plympton Surety (5m.)
 2 DATE 11 DEC 1204
 2 PLAC Southampton / Plympton, Devon, England
 1 SOUR @S990009@
 2 PAGE TNA C 60/2 m. 8d (6 John); Hardy, Rot. Obl. pp. 235-236, 274
-1 NOTE 10d. Adā Ꝑb⁹ / Adam Probus (Devon Plympton Surety, fl. 11 December 1204): Origin Classification (e1) Anglo-Norman knightly surety (Redvers/Plympton + Montagu/Brewer
-2 CONT shrieval milieu). Exact MS orthography: Adā Ꝑb⁹ de v. m̃. (NO "de", indexed Probus, Adam).
+1 NOTE 10d. Adā Ꝑb⁹ / Adam Probus (b. est. c. 1170, fl. 11 December 1204, Devon Plympton Surety): Origin Classification (e1) Anglo-Norman knightly surety (Redvers/Plympton +
+2 CONT Montagu/Brewer shrieval milieu). Exact MS orthography: Adā Ꝑb⁹ de v. m̃. (NO "de", indexed Probus, Adam).
 2 CONT At Southampton (TNA C 60/2 m. 8d; Hardy, Rot. Obl. pp. 235-236, 274), Earl William de Redvers fined 500m. for Plympton Castle, Moreis/Ridlestone, Crewkerne, Norman lands, and
 2 CONT Isle of Wight. Collected by Devon Sheriff Baron Wm. Brewer (250m.) with Somerset co-sheriff Wm. de Montagu (250m.), Adā Ꝑb⁹ (5m.) stood 10th of 13 Devon sureties (summing
 2 CONT exactly to 250m.) beside Sim̃ fil̃ Rog̃ (29m.), Ric̃ Pevel̃ (40m.), Rob de Aubemarle (50m.), Ric̃ d̃ Hiduñ (10m.), Guido de Brettevill̃ (20m. — 70-year repeat of
 2 CONT 1133 Totnes Deed V!), Will̃s le Bastard (10m.), Rad le Despenser (10m.), Rob̃ de la Cnoll̃ (10m.), Sansoñ de Plimtoñ (40m.), Rog̃ de Langeford (20m.), Jord̃ fil̃ T
 2 CONT rici (3m.), and Philipp⁹ de Sede (3m.).
 2 CONT EXCLUDED HOMONYM CONTROL: Royal crossbowman 10e. Rog Pbo (balistarius, 6 Apr. 1205, TNA C 54/1, Rot. Litt. Claus. I p. 26b, class e2) is explicitly disambiguated and excluded
-2 CONT from this family tree. Unproved pre-1212 pool @F9003@.
+2 CONT from this family tree. Alternative Gen III spine candidate in @F9003@ (unproved by charter).
 0 @I990214@ INDI
 1 NAME Walterus /Probus/
 2 GIVN Walterus
 2 SURN Probus
 1 SEX M
 1 FAMC @F9003@
+1 FAMS @F9005@
+1 BIRT
+2 DATE ABT 1167
+2 PLAC Gidleigh, Devon, England
 1 EVEN
 2 TYPE Gidleigh Fee-Farm (72s.)
 2 DATE BET 1210 AND 1212
@@ -22168,9 +22185,13 @@
 2 PAGE CIPM II File 12 (1275-76 Westraddon collateral Walter le Pruz)
 1 SOUR @S990013@
 2 PAGE Reg. Quivil p. 345 (26 Dec 1284 Gidleigh Rector Walter Prus)
-1 NOTE 12. Walterus Probus (fl. 1210-1212, Gidleigh, Devon): Origin Classification (e1) Anglo-Norman knightly / Fee of Mortain milieu. Exact orthography: Walterus Probus.
-2 CONT Red Book of the Exchequer II:559 (1210-1212, DEVONESIRA — TERRAE NORMANNORUM): "Walterus Probus, Giddelegam, per lxxij solidos ad Scaccarium" — immediate predecessor of
-2 CONT 11. Willelmus Probus de Giddelegh (1 July 1212 BoF I:98) or scribal expansion of W. Probus.
+1 NOTE 12. Walterus Probus (b. est. c. 1167, fl. 1210-1212, Gidleigh, Devon): Origin Classification (e1) Anglo-Norman knightly / Fee of Mortain milieu. Exact orthography: Walterus
+2 CONT Probus.
+2 CONT Red Book of the Exchequer II:559 (1210-1212, DEVONESIRA — TERRAE NORMANNORUM): "Walterus Probus, Giddelegam, per lxxij solidos ad Scaccarium" — directly precedes 11.
+2 CONT Willelmus Probus de Giddelegh (1 July 1212 BoF I:98) on Gidleigh 72s. Mortain fee-farm.
+2 CONT CHRONOLOGICAL WORKING PROFILE (GEN III SPINE ANCHOR — UNPROVED BY CHARTER): Fits the exact ~27-year slot below 9c. Ricardus de Geddelega (b. c. 1140) and ~26 years above 11.
+2 CONT Sir William I le Prouz (b. c. 1193), echoing the Richard + Walter naming pair from 6a. Ricardus probus & 6b. Galterus. Caveat: RBE II:559 Walterus could alternatively be a
+2 CONT scribal expansion of W. Probus (= 11 himself), in which case an unnamed son of 9c/9d or 10d. Adam Probus fills Gen III.
 2 CONT CORRECTS OLD GEDCOM ERROR: Tudor antiquaries (Pole/Vivian) misread this entry when inserting a misplaced Gen VI "Sir Walter le Prouz m. Sarah Dinham" between Sir William I and
 2 CONT Sir William II — disproved by 13. Sir William II 1270 IPM showing heir 14 born c. 1245 and 1242 Willelmo le Pruz, juniore. Distinct later 1255-1284 bearers (1255-56 Walter
 2 CONT le Pruz & wife Alice at Chilthorne, Som. FoF I:171; 1275-76 Walter le Pruz at Westraddon of John de Maundevill, CIPM II File 12; 26 Dec. 1284 subdeacon Walter Prus instituted
@@ -22182,8 +22203,11 @@
 1 NAME Ricardus /Pruech/
 2 TYPE aka
 1 SEX M
-1 FAMC @F9003@
+1 FAMC @F9005@
 1 FAMS @F9010@
+1 BIRT
+2 DATE ABT 1197
+2 PLAC Devon, England
 1 EVEN
 2 TYPE Mesne Lord of Oddeworth (Berry Pomeroy)
 2 DATE BET 1242 AND 1243
@@ -22864,14 +22888,15 @@
 1 CHIL @I362690704632@
 0 @F111@ FAM
 1 HUSB @I362804356998@
-1 WIFE @I362804357048@
+1 WIFE @I990004@
 1 CHIL @I990002@
 1 CHIL @I990003@
 1 CHIL @I362804356940@
 1 SOUR @S990004@
 2 PAGE CDF Nos. 921-923; GC XI:227, 233
 1 NOTE 0d. Robert de la Haye is a charter-proved son of Ranulf the Seneschal (CDF 921). 1. William de Pirou I, dapifer and 2. Richard de Pirou held Pirou sub honore de Haya in
-2 CONT parage; biological paternity from Ranulf is UNPROVED by surviving Lessay charters.
+2 CONT parage; biological paternity from Ranulf is UNPROVED by surviving Lessay charters. Emma de Normandie (dau. of Duke Richard II & Judith of Brittany) has been moved up to 0a.
+2 CONT Turstin Haldup (@F186@).
 0 @F112@ FAM
 1 HUSB @I362690704730@
 1 WIFE @I362690704731@
@@ -23178,11 +23203,11 @@
 1 CHIL @I362690704715@
 0 @F186@ FAM
 1 HUSB @I362805720849@
-1 WIFE @I362805720877@
+1 WIFE @I362804357048@
 1 CHIL @I990001@
 1 CHIL @I362804356998@
 1 SOUR @S990004@
-2 PAGE CDF Nos. 919-923
+2 PAGE CDF Nos. 919-923; 20 Jul 1398 Parlement Arret
 0 @F187@ FAM
 1 HUSB @I362690704792@
 1 WIFE @I362690704793@
@@ -23363,9 +23388,6 @@
 0 @F237@ FAM
 1 HUSB @I362767476109@
 1 CHIL @I362697616810@
-0 @F238@ FAM
-1 HUSB @I362805720892@
-1 CHIL @I362805720877@
 0 @F239@ FAM
 1 HUSB @I362805722288@
 1 CHIL @I362805720849@
@@ -23404,31 +23426,39 @@
 0 @F9002@ FAM
 1 HUSB @I990201@
 1 CHIL @I990203@
-1 CHIL @I990204@
 1 CHIL @I990205@
+1 CHIL @I990204@
 1 CHIL @I990206@
 1 CHIL @I990207@
-1 CHIL @I990200@
 1 SOUR @S990002@
 2 PAGE PRS Vols. 1, 25-27, 32-34, 36 (1158-1186 Gidleigh accounts)
-1 NOTE UNPROVED PRE-1212 CHRONOLOGICAL POOL (NO SURVIVING PATERNITY CHARTER): Groups the sequential 1158-1186 Gidleigh Mortain Pipe Roll farmers (9a. Sim de Gedelega, 9b. Reginaldus,
-2 CONT 9c. Ricardus, 9d. Osbertus), the unnamed father of the 10a Daccombe brothers, and the structural bridge node beneath 6a. Ricardus probus (1133-1165) to keep all early Devon
-2 CONT Probus/Gidleigh records visible without asserting unproven father-child paternity.
+1 NOTE CHRONOLOGICAL WORKING PROFILE (GEN I -> GEN II, +28 YRS — UNPROVED BY CHARTER): Connects 6a. Ricardus probus (b. c. 1112, fl. 1133-1165) to the 1158-1186 Gidleigh Mortain
+2 CONT Pipe Roll generation (b. c. 1134-1148): 9a. Sim de Gedelega (1158-59), 9c. Ricardus de Geddelega (1176-78, personal Gidleigh vill farmer — spine anchor), 9b. Reginaldus
+2 CONT (1175-78), 9d. Osbertus (1182-86), and 10a father pater eor. No surviving charter proves biological paternity.
 0 @F9003@ FAM
-1 HUSB @I990200@
+1 HUSB @I990205@
 1 CHIL @I990211@
 1 CHIL @I990212@
-1 CHIL @I990213@
 1 CHIL @I990214@
+1 CHIL @I990213@
+1 SOUR @S990002@
+2 PAGE Pipe Rolls 23-24 Hen II (PRS 26:8, 27:13-14: Ricardus de Geddelega)
+1 SOUR @S990010@
+2 PAGE Red Book of the Exchequer II:559 (1210-12 Walterus Probus)
+1 NOTE CHRONOLOGICAL WORKING PROFILE (GEN II -> GEN III, +27 YRS — UNPROVED BY CHARTER): Connects Gidleigh personal vill farmer 9c. Ricardus de Geddelega (b. c. 1140, fl. 1176-78)
+2 CONT to the c. 1162-1170 Devon Probus generation: 12. Walterus Probus (b. c. 1167, fl. 1210-12 Gidleigh 72s. fee-farm — spine anchor), 10b. Osbert Probi de Credia, 10c. Amiot le
+2 CONT Proz (1194), and 10d. Adam Probus (1204). Exact paternity unproved by surviving charter.
+0 @F9005@ FAM
+1 HUSB @I990214@
 1 CHIL @I362768098966@
 1 CHIL @I990215@
 1 SOUR @S990010@
-2 PAGE Red Book of the Exchequer II:559 (1210-12 Walterus Probus)
+2 PAGE Red Book of the Exchequer II:559 (1210-12 Walterus Probus, Giddelegam 72s.)
 1 SOUR @S990011@
-2 PAGE Book of Fees I:98 (1 Jul 1212 Willelmus Probus de Giddelegh)
-1 NOTE UNPROVED PRE-1212 CHRONOLOGICAL POOL (c. 1180-1212): Groups 10b. Osbert Probi de Credia, 10c. Amiot le Proz (1194), 10d. Adam Probus (1204), 12. Walterus Probus (1210-12), 11.
-2 CONT Willelmus Probus de Giddelegh / Sir William I (1212-42+), and 11a. Ricardus Pruech (1242-43) beneath the unproved pre-1212 seam placeholder. Direct fraternal/filial
-2 CONT relationships among these men are unproved by surviving charters; unbroken charter-proved patriline begins at 11 -> 13.
+2 PAGE Book of Fees I:98 (1 Jul 1212 Willelmus Probus de Giddelegh, 72s. 1d.)
+1 NOTE CHRONOLOGICAL WORKING PROFILE (GEN III -> GEN IV, +26 YRS — UNPROVED BY CHARTER): Connects 12. Walterus Probus (b. c. 1167, holding Gidleigh 1210-12) directly to 11.
+2 CONT Willelmus Probus de Giddelegh / Sir William I le Prouz (b. c. 1193, holding Gidleigh 1 July 1212 - 1242+) and collateral 11a. Richard le Prous / Ricardus Pruech (b. c. 1197).
+2 CONT Unbroken charter-proved paternity starts below 11 -> 13 (1242 Willelmo le Pruz, juniore). Note scribal alternative that 1210-12 Walterus was an expansion of W. Probus (= 11).
 0 @F9004@ FAM
 1 HUSB @I990207@
 1 CHIL @I990208@
