@@ -66,7 +66,7 @@ graph LR
 1. **Medieval Stone Architecture:** Colchester Castle (`1087`), Château de Pirou, Gidleigh granite keep (`c. 1300`), and West Challacombe Manor (`c. 1450`).
 2. **Stannary Tin Courts:** Anchored at **Waye Barton** in Chagford along the River Teign.
 3. **The 1638 Printing Press Catalyst:** **Elizabeth Harris Glover** (widow of Rev. Josse Glover) brought British North America's first printing press to Massachusetts aboard the *John of London*, marrying **Henry Dunster**, 1st President of Harvard College; her daughter **Priscilla Glover** married **John Appleton** of Ipswich. *(Caveat: The proposed marriage of **`Margaret Appleton`** [bapt. `1771`, Gloucester VRs] to **`47. George Sprouse` (`1757–1845`)** awaits direct primary FamilySearch image/ARK verification; note also that the `Oct. 1749` Talbot Co. jury entry [`MSA C1875`] belongs to **`44. George Prouse IV`** [`d. 1758`], eight years before `47`'s birth.)*
-4. **Frontier Mechanics:** **William T. Sprouse (1802–1880)** settled **first in Springfield / Sangamon County, Illinois** (`m. 9 Sept. 1830`, enlisted `21 Apr. 1832` in Captain Abraham Lincoln's Black Hawk War company, promoted `2 May 1832` to regimental gunsmith, `1840` Sangamon Co. Census — *Papers of Abraham Lincoln*) before moving to **Petersburg, Menard County** (`1839` county split, `1850` Census, `1853` Warrant `#52182`); patented the **Occidental Plow (`#1293 / #0006179`, reconciling `1839` vs. `13 Mar. 1849`)**; son **Robert Sprouse** served as chain-man on the April 1840 Petersburg survey plat (*FamilySearch `3Q9M-C3QY-L9C3-P`*).
+4. **Frontier Mechanics:** **William T. Sprouse (1802–1880)** settled **first in Springfield / Sangamon County, Illinois** (`m. 9 Sept. 1830`, enlisted `21 Apr. 1832` in Captain Abraham Lincoln's Black Hawk War company, promoted `2 May 1832` to regimental gunsmith, `1840` Sangamon Co. Census — *Papers of Abraham Lincoln*) before moving to **Petersburg, Menard County** (`1839` county split, `1850` Census, `1853` Warrant `#52182`); patented the **Occidental Plow (`#1293 / #0006179`, reconciling `1839` vs. `13 Mar. 1849`)**; son **Robert Sprouse** served as chain-man on the April 1849 Petersburg survey plat (*FamilySearch `3Q9M-C3QY-L9C3-P`*).
 
 ### 2.2 The Long-Arc Hill / Brewster / Sprouse Marital Loop (Interpretive Model)
 
@@ -177,6 +177,6 @@ graph TD
 | Individual | Historical Office / Role | Strategic Function in Network | Reference |
 | :--- | :--- | :--- | :--- |
 | **William T. Sprouse (`1802–1880`)** | Gunsmith, Capt. Lincoln's Co. | Industrial Patent Holder (`#0006179 / #1293`) | `1832` Black Hawk Muster Rolls; `1839` USPTO |
-| **Robert Sprouse (`b. 1832`)** | Survey Chain-man | Physical Measurement of Petersburg Plat (`Apr. 1840`) | FamilySearch `3Q9M-C3QY-L9C3-P` |
+| **Robert Sprouse (`b. 1832`)** | Survey Chain-man | Physical Measurement of Petersburg Plat (`Apr. 1849`) | FamilySearch `3Q9M-C3QY-L9C3-P` |
 | **Thomas Langrell Harris (`1816–1858`)** | U.S. Congressman (IL) | Illinois Political & Legal Circle | U.S. Congressional Globe / Census |
 | **George F. Sprouse (`b. c. 1835`)** | Midwest Agriculturalist | Married `Elizabeth Hill` (`Squire Hill` in household) | `1880` U.S. Population Census |
