@@ -317,6 +317,7 @@
         <button data-view="workbench" class="nav-tab active px-3.5 py-2.5">V. Interactive Apparatus (Figs. 1–7)</button>
         <button data-view="doc" data-doc="readme" class="nav-tab px-3.5 py-2.5">VI. Editorial &amp; Falsification Note</button>
         <button data-view="doc" data-doc="corpus" class="nav-tab px-3.5 py-2.5">VII. Master Wills Report</button>
+        <button data-view="doc" data-doc="pomeroy_audit" class="nav-tab px-3.5 py-2.5">VIII. Pomeroy–Probus Audit</button>
       </nav>
     </header>
 
@@ -467,6 +468,12 @@
             <a href="./Sprouse-Prous-Prouse-Prouz-Pirou.ged" download="Sprouse-Prous-Prouse-Prouz-Pirou.ged" class="fig-tab px-3 py-1.5 rounded-md inline-flex items-center gap-1 no-underline">
               Download GEDCOM 5.5.1 (Devon Probus &amp; Berry Pomeroy) ↓
             </a>
+            <button type="button" data-open-doc="pomeroy_hypo" class="fig-tab px-3 py-1.5 rounded-md cursor-pointer">
+              Berry Pomeroy–Probus Working Hypothesis (1086–1355)
+            </button>
+            <button type="button" data-open-doc="descent_options" class="fig-tab px-3 py-1.5 rounded-md cursor-pointer">
+              Pre-1212 Probus Descent Options Matrix (Models O1–O3 &amp; A1–D)
+            </button>
           </div>
         </details>
 
@@ -536,8 +543,11 @@
     paper:     { file: './pomeroy_brewer_de_la_haye_coattestation_paper.md', title: 'II. Full 42-Record Cross-Shire Co-Attestation Monograph (1056–1355)' },
     ancestral: { file: './ancestral_chart_william_prouz_chagford_to_turstin_haldup.md', title: 'III. Evidence-Tiered Genealogical Register (0a. Turstin Haldup ↔ 16. William le Prouz)' },
     readme:    { file: './README.md', title: 'VI. Editorial Note, Apparatus Index & Falsification Protocol' },
-    corpus:    { file: './master_probate_charter_lineage_report.md', title: 'VII. Master Probate, Charter & Lineage Report (≤ 996–1880 · Ed. 1.0)' },
-    bonus1:    { file: './bonus_eye_of_providence_synthesis.md', title: 'Bonus Read I — The Eye of Providence: Ducal, Geopolitical & Transatlantic Synthesis (≤ 996–1880 · Ed. 2.2)' },
+    corpus:          { file: './master_probate_charter_lineage_report.md', title: 'VII. Master Probate, Charter & Lineage Report (≤ 996–1880 · Ed. 1.0)' },
+    pomeroy_audit:   { file: './pomeroy_probus_cartulary_dunneworth_audit_report.md', title: 'VIII. Berry Pomeroy–Probus Cartulary Witness Lists (1120–1212) & Dunneworth\' Mesne-Tenure Audit (1086–1242)' },
+    pomeroy_hypo:    { file: './pomeroy_probus_maternal_kinship_hypothesis.md', title: 'Working Hypothesis: Berry Pomeroy–Probus Maternal Kinship Chain (1086–1355)' },
+    descent_options: { file: './probus_descent_options.md', title: 'Pre-1212 Devon Probus Descent Options Matrix (O1–O3 & Models A1–D)' },
+    bonus1:          { file: './bonus_eye_of_providence_synthesis.md', title: 'Bonus Read I — The Eye of Providence: Ducal, Geopolitical & Transatlantic Synthesis (≤ 996–1880 · Ed. 2.2)' },
     bonus2:    { file: './bonus_eye_of_providence_esoteric_statecraft.md', title: 'Bonus Read II — The Eye of Providence: Esoteric Statecraft, Guilds & Transatlantic Networks (1066–1880)' }
   };
 
